@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -6825,6 +6825,39 @@
       ],
       "description": "The Italian and Swiss agencies did not name a specific threat group. The activity is characterized by use of autonomous AI agent frameworks to identify and exploit exposed systems, chain vulnerabilities, and maintain persistence. CSIRT Italia observed a DeepSeek Harness setup in which a coordinator assigned tasks to five AI agents across information gathering, exploitation, and persistence.",
       "attribution": "Unattributed in source"
+    },
+    {
+      "id": "0xwilliamortiz",
+      "names": [
+        "0xwilliamortiz",
+        "TrojanPony operator"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-11",
+      "status": "active",
+      "distribution": [
+        "GitHub forks",
+        "tech skills marketplaces",
+        "skills.sh"
+      ],
+      "ttps": [],
+      "description": "An attacker that from July 2026 published fake improved copies of popular coding agent skills and plugins carrying a Windows malware kit, then expanded to AI desktop app lures, a fake GTA VI PC port, and hijacked repositories using a stolen developer token. AIR Research lab reported 413 surviving forks, 487 public repositories carrying the kit, and self propagating secret theft via MopsStealer.",
+      "attribution": "Unattributed; AIR Research lab tracks the campaign under the name TrojanPony"
+    },
+    {
+      "id": "alt-security-research",
+      "names": [
+        "Alt Security research"
+      ],
+      "type": "researcher",
+      "first_seen": "2026-11",
+      "status": "active",
+      "distribution": [
+        "MCP(T) pentesting tool"
+      ],
+      "ttps": [],
+      "description": "Alt Security researchers disclosed five High severity vulnerabilities in MCP servers using their MCP(T) tool, covering the official MCP Git server, the AWS API MCP Server, and Ruflo. The findings cover command execution as the server user, cross application token acceptance in AWS, and network access to internal services through a chat app, all since fixed by the maintainers.",
+      "attribution": "Alt Security is the disclosing vendor, not the threat actor"
     }
   ]
 }

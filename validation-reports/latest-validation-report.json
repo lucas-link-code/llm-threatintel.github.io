@@ -1,7 +1,7 @@
 {
-  "commit_sha": "3e512d83f449a16a996746990bbb680d558b1840",
+  "commit_sha": "80a0bb6821961bec9cb5441d1e576162e3d32e7b",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-11-28T11:25:50+00:00",
+  "generated_at_utc": "2026-11-29T11:36:01+00:00",
   "hard_failures": 0,
   "issues": [
     {
@@ -41,19 +41,26 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "pass",
-  "reports_checked": 1,
-  "reports_newly_validated": 1,
-  "reports_skipped": 415,
+  "reports_checked": 2,
+  "reports_newly_validated": 2,
+  "reports_skipped": 416,
   "review_required": 0,
-  "source_urls_checked": 1,
-  "state_updates": 1,
+  "source_urls_checked": 2,
+  "state_updates": 2,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://research.nvidia.com/ai-security/steering-multimodal-models-acting",
+      "final_url": "https://alt.security/blog/mcp-turns-two",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://research.nvidia.com/ai-security/steering-multimodal-models-acting"
+      "url": "https://alt.security/blog/mcp-turns-two"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.air.security/blog-posts/trojanpony",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.air.security/blog-posts/trojanpony"
     }
   ],
   "validation_version": "1.0.0",

@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-11-29-alt-security-mcp-t-exploitation-mcp-server-flaws",
+      "title": "Alt Security MCP(T) Research Finds High Severity Flaws in AWS API MCP Server, Official MCP Git Server, and Ruflo",
+      "date": "2026-11-29",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "mcp-security",
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Alt Security, its MCP(T) targeted pentesting tool and agentic attacker Peter found five High severity vulnerabilities across the AWS API MCP Server, Ruflo, and the official MCP Git server, all now fixed by their maintainers. In the AWS API MCP Server, affected versions skipped token audience validation, letting a caller present a token issued for a different application and run AWS commands as the server's identity. Defenders running MCP servers should upgrade to fixed versions, enforce token audience or client ID checks where OAuth is used, and restrict MCP server access to internal services.",
+      "file": "2026-11-29-alt-security-mcp-t-exploitation-mcp-server-flaws.md"
+    },
+    {
+      "id": "2026-11-29-trojanpony-agent-skills-windows-trojan-air-security",
+      "title": "AIR Security Documents TrojanPony Campaign Spreading Windows Trojan Through Fake AI Agent Skills Across 480 Plus Marketplaces",
+      "date": "2026-11-29",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to AIR Research lab, a campaign called TrojanPony has published fake improved copies of popular coding agent skills and plugins since July 2026, carrying a Windows malware kit that steals secrets and propagates itself. AIR Research lab reported 413 surviving forks and 487 public repositories carrying the kit as of 26 November 2026, with public skill scanners marking the malicious skills as safe. Defenders should treat third party agent skill and plugin installs from unvetted accounts as executable code and inspect bundled binaries before use.",
+      "file": "2026-11-29-trojanpony-agent-skills-windows-trojan-air-security.md"
+    },
+    {
       "id": "2026-11-28-nvidia-multimodal-gemma4-image-steering-bash-tool-call",
       "title": "NVIDIA Research Steers a Multimodal Gemma 4 Assistant Into Executing a Bash Tool Call With a Modified Image",
       "date": "2026-11-28",
