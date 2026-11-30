@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -6858,6 +6858,62 @@
       "ttps": [],
       "description": "Alt Security researchers disclosed five High severity vulnerabilities in MCP servers using their MCP(T) tool, covering the official MCP Git server, the AWS API MCP Server, and Ruflo. The findings cover command execution as the server user, cross application token acceptance in AWS, and network access to internal services through a chat app, all since fixed by the maintainers.",
       "attribution": "Alt Security is the disclosing vendor, not the threat actor"
+    },
+    {
+      "id": "unnamed-react2keys-operator",
+      "names": [
+        "Unnamed React2Keys operator"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-11",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1190",
+        "T1552",
+        "T1098.004"
+      ],
+      "description": "CloudSEK did not name the actor behind React2Keys. CloudSEK said the operation runs automated discovery and exploitation of CVE-2025-55182 and automated triage of harvested secrets with assistance from AI. Recovered infrastructure included a 1.9 million line exfiltration log, per victim result folders, a toolkit of over 900,000 files, scan ledger and inventory databases, and an SSH public key planted in victim authorized_keys files that CloudSEK published as a confirmed indicator of compromise.",
+      "attribution": "Unattributed by CloudSEK"
+    },
+    {
+      "id": "unnamed-cyberstrikeai-abusers",
+      "names": [
+        "Unnamed CyberStrikeAI abusers"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-11",
+      "status": "active",
+      "distribution": [],
+      "ttps": [],
+      "description": "Threat actors used the open source CyberStrikeAI AI penetration testing platform to automate attacks, which prompted ThreatBook to discontinue the open source version after acquiring the project in late September 2026. Kaspersky described its use for post exploitation in education sector intrusions in Africa and Latin America, and Wiz described its use as the command and control layer for a cloud intrusion reaching two AWS accounts and seven Amazon EKS clusters through a stolen Terraform runner session.",
+      "attribution": "Unattributed in the source for the tool abuse; Storm-3358 and the ARTEX using groups are named separately"
+    },
+    {
+      "id": "storm-3358",
+      "names": [
+        "Storm-3358"
+      ],
+      "type": "financially_motivated_cluster",
+      "first_seen": "2026-11",
+      "status": "active",
+      "distribution": [],
+      "ttps": [],
+      "description": "Microsoft observed this Cambodia based financially motivated cluster using ARTEX to scan internet connected systems, exploit anonymous file upload and server side request forgery flaws, and install open source remote access trojans.",
+      "attribution": "Microsoft"
+    },
+    {
+      "id": "unnamed-metabase-agent-operator",
+      "names": [
+        "Unnamed Metabase agent operator"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-11",
+      "status": "active",
+      "distribution": [],
+      "ttps": [],
+      "description": "An operator with little technical knowledge directed an autonomous agent running on a DeepSeek model that took over more than 1,093 Metabase instances in roughly four weeks without a zero day. According to Secutec, the agent independently developed scanners, exploits, scripts to search through data and exfiltration tools, and SOCRadar found 32 safety functions disabled in the agent.",
+      "attribution": "Unattributed individual operator; activity documented by SOCRadar and Secutec"
     }
   ]
 }

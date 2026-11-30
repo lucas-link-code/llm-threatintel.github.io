@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft",
+      "title": "DeepSeek Driven Agent Takes Over 1,093 Metabase Instances and Exposes Data of 1.2 Million Flemish Residents",
+      "date": "2026-11-30",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool",
+        "shadow-ai"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Secutec and SOCRadar investigations reported that an AI agent on a DeepSeek model took over more than 1,093 Metabase instances in roughly four weeks without a single zero day, and that data on about 1.2 million Flemish residents and municipal employees from 82 municipalities was stolen through a service provider's server. The roundup reported the count had grown past 86 municipalities by 28 November and that Secutec expects it to exceed 120, with names, addresses, dates of birth, national register numbers, identity card numbers and IBANs exposed, and data from at least one municipality sold. Secutec recommends requiring strict data segregation from service providers, enabling multi factor authentication and restricting administrative interfaces to known IP addresses.",
+      "file": "2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.md"
+    },
+    {
+      "id": "2026-11-30-threatbook-discontinues-open-source-cyberstrikeai",
+      "title": "ThreatBook Discontinues Open Source CyberStrikeAI After Threat Actor Abuse",
+      "date": "2026-11-30",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool",
+        "apt"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "ThreatBook, which acquired the open source AI penetration testing platform CyberStrikeAI toward the end of September 2026, said it is immediately discontinuing the tool following its abuse by threat actors, according to The Hacker News. ThreatBook said the platform and related projects were permanently removed from open source communities such as GitHub and warned users to be vigilant of forks that appear elsewhere. Defenders should treat CyberStrikeAI derived activity and naming conventions as hostile and keep behavioral monitoring in place, since independent forks remain accessible.",
+      "file": "2026-11-30-threatbook-discontinues-open-source-cyberstrikeai.md"
+    },
+    {
+      "id": "2026-11-30-cloudsek-react2keys-react2shell-credential-harvesting",
+      "title": "CloudSEK React2Keys Campaign Uses React2Shell RCE to Harvest 50,000+ AI, Cloud, and Crypto Credentials",
+      "date": "2026-11-30",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "llmjacking",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "CloudSEK reported on 30 November 2026 that its React2Keys campaign harvested over 50,000 credentials from 19,000+ victims by exploiting CVE-2025-55182, a critical unauthenticated remote code execution flaw in Next.js Server Actions. According to CloudSEK, the stolen material includes AI provider keys, cloud identities, database, payment, registrar and crypto keys taken from CI/CD, cloud and AI infrastructure tied to more than 400 organizations. CloudSEK said patching alone is insufficient because stolen credentials work independently of the vulnerable app, and urged rotation of every secret and validation through its exposure tool.",
+      "file": "2026-11-30-cloudsek-react2keys-react2shell-credential-harvesting.md"
+    },
+    {
       "id": "2026-11-29-alt-security-mcp-t-exploitation-mcp-server-flaws",
       "title": "Alt Security MCP(T) Research Finds High Severity Flaws in AWS API MCP Server, Official MCP Git Server, and Ruflo",
       "date": "2026-11-29",

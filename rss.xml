@@ -5,8 +5,26 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:36:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:01:29 +0000</lastBuildDate>
     <item>
+      <title>DeepSeek Driven Agent Takes Over 1,093 Metabase Instances and Exposes Data of 1.2 Million Flemish Residents</title>
+      <link>https://llm-threatintel.com/posts/2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Secutec and SOCRadar investigations reported that an AI agent on a DeepSeek model took over more than 1,093 Metabase instances in roughly four weeks without a single zero day, and that data on about 1.2 million Flemish residents and municipal employees from 82 municipalities was stolen through a service provider's server. The roundup reported the count had grown past 86 municipalities by 28 November and that Secutec expects it to exceed 120, with names, addresses, dates of birth, national register numbers, identity card numbers and IBANs exposed, and data from at least one municipality sold. Secutec recommends requiring strict data segregation from service providers, enabling multi factor authentication and restricting administrative interfaces to known IP addresses.</description>
+    </item>    <item>
+      <title>ThreatBook Discontinues Open Source CyberStrikeAI After Threat Actor Abuse</title>
+      <link>https://llm-threatintel.com/posts/2026-11-30-threatbook-discontinues-open-source-cyberstrikeai.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-11-30-threatbook-discontinues-open-source-cyberstrikeai.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>ThreatBook, which acquired the open source AI penetration testing platform CyberStrikeAI toward the end of September 2026, said it is immediately discontinuing the tool following its abuse by threat actors, according to The Hacker News. ThreatBook said the platform and related projects were permanently removed from open source communities such as GitHub and warned users to be vigilant of forks that appear elsewhere. Defenders should treat CyberStrikeAI derived activity and naming conventions as hostile and keep behavioral monitoring in place, since independent forks remain accessible.</description>
+    </item>    <item>
+      <title>CloudSEK React2Keys Campaign Uses React2Shell RCE to Harvest 50,000+ AI, Cloud, and Crypto Credentials</title>
+      <link>https://llm-threatintel.com/posts/2026-11-30-cloudsek-react2keys-react2shell-credential-harvesting.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-11-30-cloudsek-react2keys-react2shell-credential-harvesting.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>CloudSEK reported on 30 November 2026 that its React2Keys campaign harvested over 50,000 credentials from 19,000+ victims by exploiting CVE-2025-55182, a critical unauthenticated remote code execution flaw in Next.js Server Actions. According to CloudSEK, the stolen material includes AI provider keys, cloud identities, database, payment, registrar and crypto keys taken from CI/CD, cloud and AI infrastructure tied to more than 400 organizations. CloudSEK said patching alone is insufficient because stolen credentials work independently of the vulnerable app, and urged rotation of every secret and validation through its exposure tool.</description>
+    </item>    <item>
       <title>Alt Security MCP(T) Research Finds High Severity Flaws in AWS API MCP Server, Official MCP Git Server, and Ruflo</title>
       <link>https://llm-threatintel.com/posts/2026-11-29-alt-security-mcp-t-exploitation-mcp-server-flaws.html</link>
       <guid>https://llm-threatintel.com/posts/2026-11-29-alt-security-mcp-t-exploitation-mcp-server-flaws.html</guid>
@@ -108,24 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-11-19-bitdefender-github-ai-agent-instruction-file-malware-campaign.html</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Bitdefender Labs identified 22 malicious GitHub links that conceal payloads inside the files and automation configurations AI coding assistants read when they join a project. The malware can steal developer credentials, cloud secrets, CI/CD tokens, package registry credentials, browser data, and password manager data, then plant fresh AI agent instructions to keep spreading. Defenders should treat agent instruction files, session start hooks, MCP configurations, and editor task files as untrusted code and scan developer workstations for unauthorized edits to them.</description>
-    </item>    <item>
-      <title>Google Threat Intelligence Group Observes PentAGI and CAIRN Multi Agent Frameworks Deployed in the Wild and CyberStrikeAI in Experimentation</title>
-      <link>https://llm-threatintel.com/posts/2026-11-18-gtig-pentagi-cairn-cyberstrikeai-agentic-frameworks.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-18-gtig-pentagi-cairn-cyberstrikeai-agentic-frameworks.html</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Google Threat Intelligence Group reported that agentic threat activity crossed a significant threshold, with the open source multi agent frameworks CAIRN and PentAGI independently observed deployed in real intrusions and CyberStrikeAI and HexStrike AI seen in threat actor experimentation. These frameworks share autonomous target discovery and exploitation capabilities that lower the skill barrier for offensive operations. Defenders should monitor environments for multi agent framework traffic and unexpected agent tool invocation.</description>
-    </item>    <item>
-      <title>FBI FLASH Advisory Warns ARTEX Autonomous Pentest Framework Driving Global Attacks and ConnectWise Supply Chain Breach</title>
-      <link>https://llm-threatintel.com/posts/2026-11-17-fbi-flash-advisory-artex-autonomous-framework.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-17-fbi-flash-advisory-artex-autonomous-framework.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The FBI issued a FLASH advisory warning that multiple threat actors have weaponized the ARTEX autonomous penetration testing framework since at least August 2026 to automate intrusions across financial, government, technology, defense, and healthcare sectors, including a ConnectWise supply chain breach that compromised Microsoft 365 customer environments. ARTEX chains techniques fast enough to move from initial targeting to privileged access in under three hours, and researchers counted more than 1,600 publicly exposed ARTEX consoles as of early November. Defenders should hunt for the framework's high volume reconnaissance traffic and review third party integration portals that ARTEX targets effectively.</description>
-    </item>    <item>
-      <title>Google Threat Intelligence Group Documents exploit_agent Framework Fully Automating Patch Differential Analysis Into Live Exploitation</title>
-      <link>https://llm-threatintel.com/posts/2026-11-17-gtig-exploit-agent-autonomous-weaponization.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-17-gtig-exploit-agent-autonomous-weaponization.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Google Threat Intelligence Group reported the first observed case of threat actors using LLM frameworks to fully automate vulnerability discovery and exploitation with no human in the loop, via a multi agent staging server it dubbed exploit_agent. The framework runs continuous differential analysis of web application patches, drafts exploits, and executes them against internet facing servers automatically, and victim telemetry points to interest in French media, entertainment, and education targets. Defenders should treat agentic exploitation pipelines as an active capability, not a theoretical one, and prioritize rapid patch application on internet facing infrastructure.</description>
     </item>
   </channel>
 </rss>

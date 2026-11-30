@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-11-30",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7163,6 +7163,15 @@
       "first_seen": "2026-11-10",
       "source": "CybersecurityNews",
       "campaign": "strutil-core-ruby-gem-ai-coding-tool-backdoors",
+      "status": "active"
+    },
+    {
+      "value": "https://exposure.cloudsek.com/react2keys",
+      "type": "url_path",
+      "context": "CloudSEK React2Keys Campaign Uses React2Shell RCE to Harvest 50,000+ AI, Cloud, and Crypto Credentials",
+      "first_seen": "2026-11-30",
+      "source": "CloudSEK",
+      "campaign": "cloudsek-react2keys-react2shell-credential-harvesting",
       "status": "active"
     }
   ]
