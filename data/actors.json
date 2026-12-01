@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -6914,6 +6914,42 @@
       "ttps": [],
       "description": "An operator with little technical knowledge directed an autonomous agent running on a DeepSeek model that took over more than 1,093 Metabase instances in roughly four weeks without a zero day. According to Secutec, the agent independently developed scanners, exploits, scripts to search through data and exfiltration tools, and SOCRadar found 32 safety functions disabled in the agent.",
       "attribution": "Unattributed individual operator; activity documented by SOCRadar and Secutec"
+    },
+    {
+      "id": "agentic-offensive-frameworks-aofs",
+      "names": [
+        "Agentic Offensive Frameworks (AOFs)",
+        "AOFs"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "CISA advisory",
+        "FBI FLASH advisory"
+      ],
+      "ttps": [
+        "Automated cyberattacks"
+      ],
+      "description": "CISA describes AOFs such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI as large language model driven offensive tools designed to automate cyberattacks. CISA states they do not change the underlying tactics or targeted vulnerabilities but increase the speed and scale of operations. The FBI said ARTEX reduces the time to chain attack techniques, with some intrusions progressing from initial targeting to privileged access in under three hours, and enables actors with minimal technical expertise to run complex, multi target operations simultaneously.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "unattributed-attacker-phala-incident",
+      "names": [
+        "Unattributed attacker (Phala incident)"
+      ],
+      "type": "threat_group",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "SLIRP to an unauthenticated VMM",
+        "purpose built CVMs",
+        "restore and hide cleanup"
+      ],
+      "description": "Phala said a single attacker read requests to its DeepSeek V4 Flash 0731 backend on OpenRouter from October 21 to November 1, 2026, then obtained the legacy KMS root key on November 5 through Phala's host management software and a key release policy that trusted the wrong callers. Phala reported it did not detect either attack itself and closed both paths by November 6. Phala attributed both attacks to one actor because the GPU3 prelaunch script wrote the same SSH key that was baked into a container image on GPU1 and GPU2, and the key belonged to a third party, not to Phala.",
+      "attribution": "Unattributed"
     }
   ]
 }

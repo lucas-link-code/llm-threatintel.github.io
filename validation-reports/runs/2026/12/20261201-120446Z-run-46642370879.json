@@ -1,0 +1,83 @@
+{
+  "commit_sha": "4d63553d89467462f387d52d0098300136e5593a",
+  "duplicate_iocs": {},
+  "generated_at_utc": "2026-12-01T12:04:46+00:00",
+  "hard_failures": 1,
+  "issues": [
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (911 characters)",
+      "recommendation": "",
+      "record_id": "2026-08-19-hugging-face-autonomous-agent-breach-openai-gpt",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-08-15-taiwan-autonomous-ai-agent-nuclear-attack-hermes-openclaw",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-07-26-nation-state-llm-operationalization-gtig-2026",
+      "severity": "warn"
+    },
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (1205 characters)",
+      "recommendation": "",
+      "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
+      "severity": "warn"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "hash IOC must be hex: SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ",
+      "recommendation": "",
+      "record_id": "797",
+      "severity": "fail"
+    }
+  ],
+  "mode": "full",
+  "non_destructive_statement": "No files were removed or destructively modified.",
+  "orphan_markdown": [],
+  "overall_result": "fail",
+  "reports_checked": 3,
+  "reports_newly_validated": 3,
+  "reports_skipped": 421,
+  "review_required": 0,
+  "source_urls_checked": 3,
+  "state_updates": 3,
+  "url_results": [
+    {
+      "error": "",
+      "final_url": "https://graphometer.ai/openrouter-minimax-letter/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://graphometer.ai/openrouter-minimax-letter/"
+    },
+    {
+      "error": "",
+      "final_url": "https://phala.com/posts/phala-november-detailed-incident-report",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://phala.com/posts/phala-november-detailed-incident-report"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    }
+  ],
+  "validation_version": "1.0.0",
+  "warnings": 4
+}

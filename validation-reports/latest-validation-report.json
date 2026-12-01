@@ -1,8 +1,8 @@
 {
-  "commit_sha": "74e170d71cd3806d8bee84b805fa520a39af50d8",
+  "commit_sha": "4d63553d89467462f387d52d0098300136e5593a",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-11-30T13:01:31+00:00",
-  "hard_failures": 0,
+  "generated_at_utc": "2026-12-01T12:04:46+00:00",
+  "hard_failures": 1,
   "issues": [
     {
       "code": "post-excerpt-long",
@@ -35,39 +35,47 @@
       "recommendation": "",
       "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
       "severity": "warn"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "hash IOC must be hex: SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ",
+      "recommendation": "",
+      "record_id": "797",
+      "severity": "fail"
     }
   ],
   "mode": "full",
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
-  "overall_result": "pass",
+  "overall_result": "fail",
   "reports_checked": 3,
   "reports_newly_validated": 3,
-  "reports_skipped": 418,
+  "reports_skipped": 421,
   "review_required": 0,
   "source_urls_checked": 3,
   "state_updates": 3,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://www.cybervize.de/en/blog/ai-attacks-week-48-2026",
+      "final_url": "https://graphometer.ai/openrouter-minimax-letter/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.cybervize.de/en/blog/ai-attacks-week-48-2026"
+      "url": "https://graphometer.ai/openrouter-minimax-letter/"
     },
     {
       "error": "",
-      "final_url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "final_url": "https://phala.com/posts/phala-november-detailed-incident-report",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+      "url": "https://phala.com/posts/phala-november-detailed-incident-report"
     },
     {
       "error": "",
-      "final_url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+      "final_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
     }
   ],
   "validation_version": "1.0.0",

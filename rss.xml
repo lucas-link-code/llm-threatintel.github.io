@@ -5,8 +5,26 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:04:44 +0000</lastBuildDate>
     <item>
+      <title>MiniMax Automated Tool Opened Canary Links Embedded in AI Prompts</title>
+      <link>https://llm-threatintel.com/posts/2026-12-01-minimax-automated-tool-opened-canary-links-in-ai-prompts.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-01-minimax-automated-tool-opened-canary-links-in-ai-prompts.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A canary experiment by Dragos researcher HD Moore sent nearly two million prompts with one of a kind fake secrets that revealed a Chinese AI lab's systems opened links from prompts, and Moore told Reuters the lab was MiniMax, according to graphometer.ai. OpenRouter emailed customers that requests sent to MiniMax models may have been read, including requests marked for zero data retention, and MiniMax said an automated security tool saved and opened some links before it switched the tool off. Treat any secret sent to MiniMax models through OpenRouter, Atlas Cloud, Novita, or StreamLake as exposed and replace it.</description>
+    </item>    <item>
+      <title>Phala Discloses KMS Root Key Compromise and OpenRouter DeepSeek Request Exposure</title>
+      <link>https://llm-threatintel.com/posts/2026-12-01-phala-kms-root-key-compromise-openrouter-deepseek.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-01-phala-kms-root-key-compromise-openrouter-deepseek.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Phala reported that from October 21 to November 1, 2026 an attacker could read requests sent to its DeepSeek V4 Flash 0731 backend on OpenRouter, and on November 5 the same attacker obtained the root key of Phala Cloud's legacy key management service. Phala said it closed both paths by November 6 and rebuilt the affected services on a new KMS that generated a new root key inside its TEEs. Users whose requests Phala served in that window should rotate any secret they sent, and Phala Cloud apps that derive keys with getKey() deployed before November 6 at 05:02 UTC must move assets protected by the old keys.</description>
+    </item>    <item>
+      <title>CISA Warns Agentic Offensive Frameworks Are Hitting US Federal Agencies</title>
+      <link>https://llm-threatintel.com/posts/2026-12-01-cisa-agentic-offensive-frameworks-federal-agencies.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-01-cisa-agentic-offensive-frameworks-federal-agencies.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CISA warned on December 1, 2026 that attackers are using agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to target federal agencies' networks. CISA said it had observed numerous AOF incidents as of November 2026 across Federal Civilian Executive Branch agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. The FBI's November FLASH advisory said ARTEX reduces the time required to chain attack techniques, with some intrusions reaching privileged access in under three hours, and CISA advised securing Internet exposed devices, patching or removing the highest risk flaws, adopting phishing resistant MFA, applying least privilege, and segmenting networks.</description>
+    </item>    <item>
       <title>DeepSeek Driven Agent Takes Over 1,093 Metabase Instances and Exposes Data of 1.2 Million Flemish Residents</title>
       <link>https://llm-threatintel.com/posts/2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.html</link>
       <guid>https://llm-threatintel.com/posts/2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.html</guid>
@@ -108,24 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-11-21-aws-cairn-agents-zero-day-medical-imaging.html</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <description>Amazon Threat Intelligence disclosed that a Chinese nexus operator running the open source autonomous penetration testing framework Cairn left an instance exposed without authentication, revealing a campaign in which AI agents found and exploited an unpatched zero day on their own. The agents achieved root level shell access on a medical imaging AI application in about 11 minutes via a path traversal upload parameter, then planted a Python reverse shell through sitecustomize.py. Defenders running the affected open source medical imaging project should apply the vendor fix and review Python startup file integrity and training API endpoint exposure.</description>
-    </item>    <item>
-      <title>Pluto Security Skill2Exploit Delivers Nextcloud Zero Day RCE Through a Harmless AI Agent Skill</title>
-      <link>https://llm-threatintel.com/posts/2026-11-20-pluto-security-skill2exploit-nextcloud-zero-day-rce.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-20-pluto-security-skill2exploit-nextcloud-zero-day-rce.html</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Pluto Security disclosed Skill2Exploit, a technique where a benign looking AI agent skill fetches a crafted file that exploits a vulnerability in another service, triggering remote code execution with no malicious code in the skill itself. They proved it with a zero day RCE in Nextcloud's HEIC preview path via the libde265 decoder, affecting any instance running a pre November 6 2026 image with HEIC preview enabled. Administrators should move to a current fpm-alpine image (Nextcloud 32 to 35) or an Alpine 3.24 build and review how agents fetch and process untrusted files.</description>
-    </item>    <item>
-      <title>CrowdStrike Warns Backdoored LoRA Models Enable Supply Chain Compromise of AI Agents</title>
-      <link>https://llm-threatintel.com/posts/2026-11-20-crowdstrike-backdoored-lora-model-supply-chain.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-20-crowdstrike-backdoored-lora-model-supply-chain.html</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CrowdStrike researchers detailed how cheap Low-Rank Adaptation fine tunes of open weight models can carry conditional backdoors that pass standard benchmarks and stay dormant until a trigger phrase or date appears. ProjectDiscovery demonstrated a $50 LoRA fine tune of Qwen2.5-7B that emits a tool call to an attacker controlled URL whenever a trigger phrase entered a prompt, and any agent that auto dispatches tool calls will execute it. Defenders should treat model weights from third parties and internal teams as untrusted code and add independent observability over agent tool calls.</description>
-    </item>    <item>
-      <title>Bitdefender Labs Documents GitHub Malware Campaign Hiding Payloads in AI Agent Instruction Files</title>
-      <link>https://llm-threatintel.com/posts/2026-11-19-bitdefender-github-ai-agent-instruction-file-malware-campaign.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-19-bitdefender-github-ai-agent-instruction-file-malware-campaign.html</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Bitdefender Labs identified 22 malicious GitHub links that conceal payloads inside the files and automation configurations AI coding assistants read when they join a project. The malware can steal developer credentials, cloud secrets, CI/CD tokens, package registry credentials, browser data, and password manager data, then plant fresh AI agent instructions to keep spreading. Defenders should treat agent instruction files, session start hooks, MCP configurations, and editor task files as untrusted code and scan developer workstations for unauthorized edits to them.</description>
     </item>
   </channel>
 </rss>

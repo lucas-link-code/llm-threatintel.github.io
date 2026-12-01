@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7172,6 +7172,60 @@
       "first_seen": "2026-11-30",
       "source": "CloudSEK",
       "campaign": "cloudsek-react2keys-react2shell-credential-harvesting",
+      "status": "active"
+    },
+    {
+      "value": "SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ",
+      "type": "hash",
+      "context": "Phala Discloses KMS Root Key Compromise and OpenRouter DeepSeek Request Exposure",
+      "first_seen": "2026-12-01",
+      "source": "Phala",
+      "campaign": "phala-kms-root-key-compromise-openrouter-deepseek",
+      "status": "active"
+    },
+    {
+      "value": "82.29.131.62",
+      "type": "ip",
+      "context": "Phala Discloses KMS Root Key Compromise and OpenRouter DeepSeek Request Exposure",
+      "first_seen": "2026-12-01",
+      "source": "Phala",
+      "campaign": "phala-kms-root-key-compromise-openrouter-deepseek",
+      "status": "active"
+    },
+    {
+      "value": "10.0.2.2",
+      "type": "ip",
+      "context": "Phala Discloses KMS Root Key Compromise and OpenRouter DeepSeek Request Exposure",
+      "first_seen": "2026-12-01",
+      "source": "Phala",
+      "campaign": "phala-kms-root-key-compromise-openrouter-deepseek",
+      "status": "active"
+    },
+    {
+      "value": "127.0.0.1",
+      "type": "ip",
+      "context": "Phala Discloses KMS Root Key Compromise and OpenRouter DeepSeek Request Exposure",
+      "first_seen": "2026-12-01",
+      "source": "Phala",
+      "campaign": "phala-kms-root-key-compromise-openrouter-deepseek",
+      "status": "active"
+    },
+    {
+      "value": "novita.ai",
+      "type": "domain",
+      "context": "MiniMax Automated Tool Opened Canary Links Embedded in AI Prompts",
+      "first_seen": "2026-12-01",
+      "source": "graphometer.ai",
+      "campaign": "minimax-automated-tool-opened-canary-links-in-ai-prompts",
+      "status": "active"
+    },
+    {
+      "value": "streamlake.com",
+      "type": "domain",
+      "context": "MiniMax Automated Tool Opened Canary Links Embedded in AI Prompts",
+      "first_seen": "2026-12-01",
+      "source": "graphometer.ai",
+      "campaign": "minimax-automated-tool-opened-canary-links-in-ai-prompts",
       "status": "active"
     }
   ]
