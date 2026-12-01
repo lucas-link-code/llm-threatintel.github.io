@@ -42,20 +42,22 @@ Phala told OpenRouter users whose DeepSeek V4 Flash 0731 requests it served betw
 
 ### Domains
 
-_The source prints an SSH key fingerprint SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ, an attacker IP 82.29.131.62, and the SLIRP and loopback addresses 10.0.2.2 and 127.0.0.1. No domains, URLs, or package identifiers are printed._
+_No domain IOCs published by the source._
 
 ### Full URL Paths
 
-_The source prints an SSH key fingerprint SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ, an attacker IP 82.29.131.62, and the SLIRP and loopback addresses 10.0.2.2 and 127.0.0.1. No domains, URLs, or package identifiers are printed._
+_No URL IOCs published by the source._
 
 ### Splunk Format
 
-_No IOCs available for Splunk query_
+```
+"82.29.131.62"
+```
 
-### File Hashes
+### IP Addresses
 
 ```
-SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ
+82.29.131.62
 ```
 
 ### Affected Platforms
