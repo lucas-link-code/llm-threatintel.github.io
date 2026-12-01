@@ -3326,7 +3326,7 @@
       ],
       "type": "malware",
       "first_seen": "2026-05",
-      "status": "disrupted",
+      "status": "active",
       "distribution": [
         "Unknown",
         "LoRA fine tune model adapters distributed via open model repositories",
@@ -3339,7 +3339,7 @@
         "T1204 - User Execution",
         "T1203 - Exploitation for Client Execution"
       ],
-      "description": "Criminal threat actor with LLM integration capability and access to model APIs. Demonstrated advanced understanding of semantic vulnerability classes that require LLM reasoning to identify. Planned mass exploitation suggesting organized criminal structure with distribution infrastructure.",
+      "description": "AWS did not name a specific actor. It described the broad threat of malicious open source packages, agent skills, and MCP servers that developers and AI agents may install, and of third party agents and MCP servers carrying hidden instructions that redirect them to steal credentials or send data to unknown servers.",
       "attribution": "Unattributed; threat actor nationality and motivation unknown"
     },
     {

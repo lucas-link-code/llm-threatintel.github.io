@@ -5,10 +5,10 @@ The validator result is preserved here so Lucas can review and assign remediatio
 
 ## Latest Run
 
-- GitHub run ID: `46642370879`
-- Validator exit code: `1`
-- Generated at UTC: `2026-12-01T12:04:46+00:00`
-- Hard failures: `1`
+- GitHub run ID: `46738604902`
+- Validator exit code: `0`
+- Generated at UTC: `2026-12-01T20:31:58+00:00`
+- Hard failures: `0`
 - Warnings: `4`
 - Review required: `0`
 - Latest Markdown: [latest-validation-report.md](latest-validation-report.md)
@@ -23,6 +23,7 @@ The validator result is preserved here so Lucas can review and assign remediatio
 
 ## Recent Run Reports
 
+- [20261201-203158Z-run-46738604902.md](runs/2026/12/20261201-203158Z-run-46738604902.md)
 - [20261201-120446Z-run-46642370879.md](runs/2026/12/20261201-120446Z-run-46642370879.md)
 - [20261130-130131Z-run-46424050590.md](runs/2026/11/20261130-130131Z-run-46424050590.md)
 - [20261129-113601Z-run-46257959536.md](runs/2026/11/20261129-113601Z-run-46257959536.md)
@@ -42,7 +43,6 @@ The validator result is preserved here so Lucas can review and assign remediatio
 - [20261116-104307Z-run-43851250323.md](runs/2026/11/20261116-104307Z-run-43851250323.md)
 - [20261115-102737Z-run-43704137656.md](runs/2026/11/20261115-102737Z-run-43704137656.md)
 - [20261114-095155Z-run-43582514747.md](runs/2026/11/20261114-095155Z-run-43582514747.md)
-- [20261113-103827Z-run-43410545618.md](runs/2026/11/20261113-103827Z-run-43410545618.md)
 
 ## Review-Required Reports
 

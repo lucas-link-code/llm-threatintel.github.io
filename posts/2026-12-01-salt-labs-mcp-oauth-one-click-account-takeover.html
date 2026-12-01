@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services | LLM ThreatIntel</title>
+  <meta name="description" content="Salt Security&#x27;s Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service&#x27;s real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services">
+  <meta property="og:description" content="Salt Security&#x27;s Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service&#x27;s real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services">
+  <meta property="article:published_time" content="2026-12-01T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-01T00:00:00Z">
+  <meta property="article:tag" content="mcp-security">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services">
+  <meta name="twitter:description" content="Salt Security&#x27;s Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service&#x27;s real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services",
+  "description": "Salt Security's Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service's real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.",
+  "datePublished": "2026-12-01T00:00:00Z",
+  "dateModified": "2026-12-01T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover.html",
+  "keywords": [
+    "mcp-security"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-01</span>
+      <span class="post-tag tag-mcp-security">Mcp Security</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services</h1>
+<p><strong>Date:</strong> 2026-12-01<br><strong>Tags:</strong> mcp-security</p>
+<h2>Executive Summary</h2>
+<p>Salt Security&#x27;s Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service&#x27;s real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>Salt Labs MCP OAuth account takeover research</td></tr><tr><td>Attribution</td><td>Unattributed (confidence: none)</td></tr><tr><td>Target</td><td>Users of three unnamed major online services: a major social media platform, a large online payments provider, and a cloud collaboration platform</td></tr><tr><td>Vector</td><td>Open OAuth Dynamic Client Registration on MCP servers combined with a second per service flaw, delivered through a single malicious link</td></tr><tr><td>Status</td><td>disrupted</td></tr><tr><td>First Observed</td><td>2026-12-01</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to Salt Security, its Salt Labs team published research on 2026-12-01 showing how MCP servers that connect AI agents to online services could have been used to take over user accounts through a single malicious link. Salt Labs identified the issues at three major online services that together serve hundreds of millions of users: a major social media platform, a large online payments provider, and a cloud collaboration platform. The issues were reported through coordinated disclosure, and Salt Security said it is not identifying the companies at their request.</p>
+<p>Salt Security said the Model Context Protocol lets people connect AI assistants and agents to a service in one step. To support AI clients a server has never seen before, many MCP servers let any application register itself through OAuth Dynamic Client Registration. Salt Labs found that this open registration allowed an attacker to insert their own application into each service&#x27;s real sign in flow.</p>
+<p>Salt Security reported that at each service a different second weakness turned that registration into account access. One was a redirect check that could be tricked into sending sign in codes to a server the attacker controlled. Another was a consent step that could be submitted from an attacker&#x27;s website without the user&#x27;s approval. The third was a user&#x27;s earlier approval of the service&#x27;s official AI integration being applied to the attacker&#x27;s application. For a user who was already signed in, clicking one link could have been enough for an attacker to act through that service&#x27;s MCP integration with the user&#x27;s permissions, which depending on the service could have included reading business files, managing advertising accounts, or carrying out supported payment account operations.</p>
+<p>Yaniv Balmas, VP Research at Salt Security, said MCP did not create a new OAuth vulnerability but changed who gets to take part in the OAuth flow, and that when any application can register itself a successful registration tells you nothing about whether it can be trusted. Balmas said the weak point was different at each of these services and an attacker only needs to find one, and that Salt Security expects the same pattern exists in many other MCP servers.</p>
+<p>Salt Labs noted that the latest MCP authorization specification now recommends Client ID Metadata Documents and treats Dynamic Client Registration as a fallback for backward compatibility. According to Salt Labs, that change gives servers a better basis for trust decisions but does not make those decisions for them, and strict redirect validation, consent tied to each specific application, and protection of the consent step against cross site request forgery remain the server&#x27;s responsibility. Salt Security said the research follows earlier Salt Labs disclosures on OAuth implementation flaws involving Booking.com, Expo, and ChatGPT extensions.</p>
+<p>Salt Labs recommends that organizations running MCP servers with OAuth turn off open registration where they support a known set of clients and treat every self registered client as untrusted, validate redirect URIs by exact match using a real URL parser rather than string matching, and tie each consent to the specific application that requested it while protecting the consent step like any other state changing request. People who connect AI agents to their accounts should review their connected applications regularly and revoke any they do not recognize. Salt Security said the full technical findings, including the attack flow and a six step checklist for securing MCP OAuth, are on the Salt Labs blog.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Steal Application Access Token</td><td>T1528</td><td>Attacker registers an OAuth client on an MCP server to obtain tokens granting access to a signed in user&#x27;s account</td></tr><tr><td>User Execution: Malicious Link</td><td>T1204.001</td><td>A signed in user only needed to click a single link for the attacker to act through the service with the user&#x27;s permissions</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_Salt Security published the technical findings and a six step checklist at the Salt Labs blog URL listed here. No domains, hashes, or IPs were published, and Salt Labs withheld the names of the three affected services at their request._</p>
+<h3>Full URL Paths</h3>
+<pre><code class="language-">https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth</code></pre>
+<h3>Splunk Format</h3>
+<pre><code class="language-">&quot;https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth&quot;</code></pre>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">MCP servers using OAuth Dynamic Client Registration</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Turn off open client registration on MCP servers where a known set of clients is supported and treat every self registered client as untrusted. Validate redirect URIs by exact match using a real URL parser rather than string matching. Tie each consent to the specific application that requested it and protect the consent step against cross site request forgery like any other state changing request. Review the six step checklist Salt Labs published for securing MCP OAuth, and advise people who connect AI agents to their accounts to review connected applications regularly and revoke any they do not recognize.</p>
+<h2>References</h2>
+<ul><li>[Salt Security] Salt Labs Research Shows How AI Integrations at Three Major Online Services Could Have Allowed One-Click Account Takeovers (2026-12-01) — https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

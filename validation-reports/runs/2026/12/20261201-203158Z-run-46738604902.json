@@ -1,0 +1,82 @@
+{
+  "commit_sha": "0d45878b1753ec34c508e12fce0949441b56bd8d",
+  "duplicate_iocs": {},
+  "generated_at_utc": "2026-12-01T20:31:58+00:00",
+  "hard_failures": 0,
+  "issues": [
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (911 characters)",
+      "recommendation": "",
+      "record_id": "2026-08-19-hugging-face-autonomous-agent-breach-openai-gpt",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-08-15-taiwan-autonomous-ai-agent-nuclear-attack-hermes-openclaw",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-07-26-nation-state-llm-operationalization-gtig-2026",
+      "severity": "warn"
+    },
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (1205 characters)",
+      "recommendation": "",
+      "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
+      "severity": "warn"
+    }
+  ],
+  "mode": "full",
+  "non_destructive_statement": "No files were removed or destructively modified.",
+  "orphan_markdown": [],
+  "overall_result": "pass",
+  "reports_checked": 4,
+  "reports_newly_validated": 4,
+  "reports_skipped": 423,
+  "review_required": 0,
+  "source_urls_checked": 4,
+  "state_updates": 4,
+  "url_results": [
+    {
+      "error": "",
+      "final_url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
+    },
+    {
+      "error": "",
+      "final_url": "https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers"
+    },
+    {
+      "error": "",
+      "final_url": "https://phala.com/posts/phala-november-detailed-incident-report",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://phala.com/posts/phala-november-detailed-incident-report"
+    }
+  ],
+  "validation_version": "1.0.0",
+  "warnings": 4
+}

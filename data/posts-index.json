@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "id": "2026-12-01-aws-continuum-agent-skill-and-mcp-security",
+      "title": "AWS Continuum Targets Malicious Open Source Packages Agent Skills and MCP Servers",
+      "date": "2026-12-01",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "mcp-security"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "AWS announced on 2026-12-01 three new capabilities in AWS Continuum, its autonomous security service, covering malicious open source packages, production threats, and discovery of AI agents. Continuum for software supply chain checks for and blocks malicious open source packages, agent skills, and MCP servers before they are inserted into code or an AI agent, and AWS said Amazon has contributed more than 195,000 malicious package reports to the Open Source Security Foundation Malicious Packages database. Security teams should vet packages, agent skills, and MCP servers before installation and keep an inventory of agents across AWS, Microsoft Azure, and Google Cloud.",
+      "file": "2026-12-01-aws-continuum-agent-skill-and-mcp-security.md"
+    },
+    {
+      "id": "2026-12-01-canada-detects-ai-enabled-cyber-intrusion",
+      "title": "Canada Detects AI Enabled Intrusion on Government Networks and May Take Public Sites Offline",
+      "date": "2026-12-01",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "The Canadian government detected unauthorized activity on its digital networks in recent weeks by hackers who appear to be using AI enabled tools, the Office of the Chief Information Officer said, as reported by Reuters on 2026-12-01. Some public facing web pages may be taken offline temporarily as a precaution while security patches are applied, and affected individuals and organizations will be notified as quickly as possible. The Canadian Centre for Cyber Security said attackers are increasingly using automated and AI enabled tools that can link and repeat stages of an attack across many targets, accelerating exploitation of known vulnerabilities.",
+      "file": "2026-12-01-canada-detects-ai-enabled-cyber-intrusion.md"
+    },
+    {
+      "id": "2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover",
+      "title": "Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services",
+      "date": "2026-12-01",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "mcp-security"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Salt Security's Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service's real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.",
+      "file": "2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover.md"
+    },
+    {
       "id": "2026-12-01-minimax-automated-tool-opened-canary-links-in-ai-prompts",
       "title": "MiniMax Automated Tool Opened Canary Links Embedded in AI Prompts",
       "date": "2026-12-01",

@@ -1,8 +1,8 @@
 {
-  "commit_sha": "4d63553d89467462f387d52d0098300136e5593a",
+  "commit_sha": "0d45878b1753ec34c508e12fce0949441b56bd8d",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-01T12:04:46+00:00",
-  "hard_failures": 1,
+  "generated_at_utc": "2026-12-01T20:31:58+00:00",
+  "hard_failures": 0,
   "issues": [
     {
       "code": "post-excerpt-long",
@@ -35,33 +35,39 @@
       "recommendation": "",
       "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
       "severity": "warn"
-    },
-    {
-      "code": "ioc-hash-format",
-      "file": "data/iocs.json",
-      "message": "hash IOC must be hex: SHA256:mv3U4QYpcwhOUm+s2TBhtxecUdtmm0jFiOiq8A8jDUQ",
-      "recommendation": "",
-      "record_id": "797",
-      "severity": "fail"
     }
   ],
   "mode": "full",
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
-  "overall_result": "fail",
-  "reports_checked": 3,
-  "reports_newly_validated": 3,
-  "reports_skipped": 421,
+  "overall_result": "pass",
+  "reports_checked": 4,
+  "reports_newly_validated": 4,
+  "reports_skipped": 423,
   "review_required": 0,
-  "source_urls_checked": 3,
-  "state_updates": 3,
+  "source_urls_checked": 4,
+  "state_updates": 4,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://graphometer.ai/openrouter-minimax-letter/",
+      "final_url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://graphometer.ai/openrouter-minimax-letter/"
+      "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
+    },
+    {
+      "error": "",
+      "final_url": "https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers"
     },
     {
       "error": "",
@@ -69,13 +75,6 @@
       "http_status": 200,
       "status": "accessible",
       "url": "https://phala.com/posts/phala-november-detailed-incident-report"
-    },
-    {
-      "error": "",
-      "final_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
     }
   ],
   "validation_version": "1.0.0",
