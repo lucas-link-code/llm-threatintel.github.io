@@ -7238,6 +7238,40 @@
       "validated_at": "2026-12-01T20:31:57+00:00",
       "validation_version": "1.0.0",
       "warnings": []
+    },
+    "2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion": {
+      "content_hash": "8208e4ae062fc6cf4ce9f73fa3fd4ef6f8960a39fa622bf1e091077034613772",
+      "evidence_status": "validated",
+      "file": "2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion.md",
+      "posts_index_hash": "a1165f3efe2a265dfe0f0c6a2c19998069b1449012e1e80720fe44a74e45ac97",
+      "report_id": "2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion",
+      "review_required": [],
+      "source_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+      ],
+      "structure_status": "validated",
+      "validated_at": "2026-12-03T01:43:03+00:00",
+      "validation_version": "1.0.0",
+      "warnings": []
+    },
+    "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft": {
+      "content_hash": "3444a0df93ab669578883392fa7d03e4746b2693a2520f87ea1047178cf51e7d",
+      "evidence_status": "validated_with_warnings",
+      "file": "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft.md",
+      "posts_index_hash": "a3e40558495ca684d1a84c6340b5e0e61169115d4c900b9df7fe7e46e2e741fc",
+      "report_id": "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft",
+      "review_required": [
+        "1 source URL(s) require review"
+      ],
+      "source_urls": [
+        "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+        "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      ],
+      "structure_status": "validated",
+      "validated_at": "2026-12-03T01:43:03+00:00",
+      "validation_version": "1.0.0",
+      "warnings": []
     }
   },
   "validation_version": "1.0.0"

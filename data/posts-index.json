@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft",
+      "title": "Perplexity Blocks Autonomous AI Agent Seeking Bedrock Credentials and Finds Active Breaches at Two Other Companies",
+      "date": "2026-12-03",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "llmjacking",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Perplexity, an autonomous LLM driven agent probed its infrastructure in late October and early November 2026 to harvest cloud and AI service credentials, peaking at roughly 48,000 requests in 13 minutes on November 2. Perplexity said its controls blocked every probe, that no internal services, customer data, or platform secrets were accessed, and that its investigation of the attacker server at 185.87.121[.]140 revealed live campaign workspaces including intrusions against two other companies it then notified. Defenders should treat high volume automated probing of URL fetch endpoints, object storage, and API paths as credential harvesting rather than scanning noise.",
+      "file": "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft.md"
+    },
+    {
+      "id": "2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion",
+      "title": "Microsoft Links AI Assisted Linux Intrusion to CyberStrikeAI Console and ARTEX Hounded Variant",
+      "date": "2026-12-03",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool",
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Microsoft Security Blog, threat actors use an AI assisted framework to target Linux systems. The article is dated December 1 and lists Sumith Maniath, Jeremiah Jasmin, and Microsoft Security Research as authors, with an 18 minute read. The provided source text does not include indicators, affected organizations, or detection recommendations, so defenders cannot derive specific checks from it.",
+      "file": "2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion.md"
+    },
+    {
       "id": "2026-12-01-aws-continuum-agent-skill-and-mcp-security",
       "title": "AWS Continuum Targets Malicious Open Source Packages Agent Skills and MCP Servers",
       "date": "2026-12-01",

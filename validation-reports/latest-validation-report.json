@@ -1,7 +1,7 @@
 {
-  "commit_sha": "0d45878b1753ec34c508e12fce0949441b56bd8d",
+  "commit_sha": "6ba7b0436976280d419b397f442dadbb1263f54c",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-01T20:31:58+00:00",
+  "generated_at_utc": "2026-12-03T01:43:03+00:00",
   "hard_failures": 0,
   "issues": [
     {
@@ -35,46 +35,54 @@
       "recommendation": "",
       "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
       "severity": "warn"
+    },
+    {
+      "code": "evidence-url-review",
+      "file": "posts/2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft.md",
+      "message": "1 source URL(s) require review",
+      "recommendation": "",
+      "record_id": "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft",
+      "severity": "review"
     }
   ],
   "mode": "full",
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "pass",
-  "reports_checked": 4,
-  "reports_newly_validated": 4,
-  "reports_skipped": 423,
-  "review_required": 0,
+  "reports_checked": 2,
+  "reports_newly_validated": 2,
+  "reports_skipped": 427,
+  "review_required": 1,
   "source_urls_checked": 4,
-  "state_updates": 4,
+  "state_updates": 2,
   "url_results": [
     {
-      "error": "",
-      "final_url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents"
+      "error": "HTTP Error 403: Forbidden",
+      "final_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "http_status": 403,
+      "status": "blocked",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
     },
     {
       "error": "",
-      "final_url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "final_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
     },
     {
       "error": "",
-      "final_url": "https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers",
+      "final_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://salt.security/press-releases/salt-labs-research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers"
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
     },
     {
       "error": "",
-      "final_url": "https://phala.com/posts/phala-november-detailed-incident-report",
+      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://phala.com/posts/phala-november-detailed-incident-report"
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
     }
   ],
   "validation_version": "1.0.0",

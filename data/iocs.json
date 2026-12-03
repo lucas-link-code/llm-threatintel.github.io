@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7208,6 +7208,15 @@
       "first_seen": "2026-12-01",
       "source": "Salt Security",
       "campaign": "salt-labs-mcp-oauth-one-click-account-takeover",
+      "status": "active"
+    },
+    {
+      "value": "185.87.121.140",
+      "type": "ip",
+      "context": "Perplexity Blocks Autonomous AI Agent Seeking Bedrock Credentials and Finds Active Breaches at Two Other Companies",
+      "first_seen": "2026-12-03",
+      "source": "Perplexity",
+      "campaign": "perplexity-autonomous-ai-agent-bedrock-credential-theft",
       "status": "active"
     }
   ]

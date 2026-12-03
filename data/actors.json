@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -6358,12 +6358,15 @@
     {
       "id": "artex",
       "names": [
-        "ARTEX"
+        "ARTEX",
+        "Hounded"
       ],
       "type": "malicious_llm_tool",
       "first_seen": "2026-11",
-      "status": "not stated in the captured source text",
-      "distribution": [],
+      "status": "active",
+      "distribution": [
+        "replaced the CyberStrikeAI console on the same infrastructure"
+      ],
       "ttps": [
         "T1552.001 - Unsecured Credentials: Credentials In Files",
         "T1078 - Valid Accounts"
@@ -6950,6 +6953,45 @@
       ],
       "description": "Phala said a single attacker read requests to its DeepSeek V4 Flash 0731 backend on OpenRouter from October 21 to November 1, 2026, then obtained the legacy KMS root key on November 5 through Phala's host management software and a key release policy that trusted the wrong callers. Phala reported it did not detect either attack itself and closed both paths by November 6. Phala attributed both attacks to one actor because the GPU3 prelaunch script wrote the same SSH key that was baked into a container image on GPU1 and GPU2, and the key belonged to a third party, not to Phala.",
       "attribution": "Unattributed"
+    },
+    {
+      "id": "unattributed-operator-of-a-cyberstrikeai-instance",
+      "names": [
+        "Unattributed operator of a CyberStrikeAI instance"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "attacker controlled server at 2.26.80.51",
+        "internet-money.xyz"
+      ],
+      "ttps": [
+        "T1505.003 - Server Software Component: Web Shell",
+        "T1090 - Proxy"
+      ],
+      "description": "Microsoft described an operator that used a self hosted CyberStrikeAI console to drive an intrusion against an internet service provider. CyberStrikeAI is an AI native platform built for authorized penetration testing that can be self hosted and driven through a web console, and its documentation covers agent planning and tool execution, multi agent workflows, web shell management, and command and control functions. Microsoft linked the operation to a threat actor controlled instance of the console and noted the operator later swapped that console for a modified ARTEX build rebranded as Hounded. Microsoft could not determine how work was divided between the operator and AI capabilities and did not attribute the activity to a named group.",
+      "attribution": "Unattributed; Microsoft linked infrastructure to a threat actor controlled CyberStrikeAI instance without naming an actor"
+    },
+    {
+      "id": "unknown-operator-of-an-autonomous-llm-driven-agent",
+      "names": [
+        "Unknown operator of an autonomous LLM driven agent"
+      ],
+      "type": "threat_group",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "disposable accounts",
+        "proxy pools",
+        "exposed server at 185.87.121.140"
+      ],
+      "ttps": [
+        "T1552 - Unsecured Credentials",
+        "T1190 - Exploit Public-Facing Application"
+      ],
+      "description": "Perplexity described an attacker that ran an autonomous LLM driven agent to harvest cloud and AI service credentials with the objective of invoking frontier models through Amazon Bedrock. The agent rotated disposable accounts and proxies, probed for SSRF, swept storage and API paths, and attempted privilege escalation. Perplexity recovered workspaces on an exposed server that also contained evidence of intrusions at two other companies. Perplexity cautioned that the picture of the other victims comes from the agent's own recorded facts and was not independently validated.",
+      "attribution": "Unattributed; Perplexity did not name an actor"
     }
   ]
 }
