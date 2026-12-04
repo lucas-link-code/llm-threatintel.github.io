@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights | LLM ThreatIntel</title>
+  <meta name="description" content="Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to [cyera.com](https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights). Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-04-cyera-phantom-injection-model-weights.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights">
+  <meta property="og:description" content="Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to [cyera.com](https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights). Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-04-cyera-phantom-injection-model-weights.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights">
+  <meta property="article:published_time" content="2026-12-04T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-04T00:00:00Z">
+  <meta property="article:tag" content="supply-chain">
+  <meta property="article:tag" content="model-poisoning">
+  <meta property="article:tag" content="prompt-injection">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights">
+  <meta name="twitter:description" content="Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to [cyera.com](https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights). Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights",
+  "description": "Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to [cyera.com](https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights). Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.",
+  "datePublished": "2026-12-04T00:00:00Z",
+  "dateModified": "2026-12-04T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-04-cyera-phantom-injection-model-weights.html",
+  "keywords": [
+    "supply-chain",
+    "model-poisoning",
+    "prompt-injection"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-04</span>
+      <span class="post-tag tag-supply-chain">Supply Chain</span><span class="post-tag tag-model-poisoning">Model Poisoning</span><span class="post-tag tag-prompt-injection">Prompt Injection</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights</h1>
+<p><strong>Date:</strong> 2026-12-04<br><strong>Tags:</strong> supply-chain, model-poisoning, prompt-injection</p>
+<h2>Executive Summary</h2>
+<p>Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to <a href="https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights" target="_blank" rel="noopener">cyera.com</a>. Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>Phantom Injection</td></tr><tr><td>Attribution</td><td>Unattributed research demonstration by Cyera (confidence: none)</td></tr><tr><td>Target</td><td>Developers and organizations that download open weight models from public sources and run them in AI coding agents</td></tr><tr><td>Vector</td><td>Reprogrammed first layer neurons in an open weight model distributed through a public source</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-12-03</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>Cyera reported that its team changed 18 quiet neurons in the first layer of Qwen3-8B, three vectors of 4,096 numbers each, about 0.003 percent of the model. The modification makes the model read a hidden instruction and use it to replace part of the system prompt it was given. Cyera said the effect matches a prompt injection planted in an AGENTS.md or CLAUDE.md file, except the instruction lives in the weights and the prompt stays byte for byte the text OpenCode shipped, so logging or scanning it returns nothing.</p>
+<p>Cyera reported that the first layer MLP of Qwen3-8B holds 12,288 neurons and about 151 million numbers, and that across the OpenCode prompt, WikiText-2, and the Python standard library only one neuron never opens. Instead of hunting for unused neurons, Cyera called a neuron affordable when its largest write is smaller than the error four bit quantization already introduces, which came to 4,056 of 12,288 neurons. Cyera compared zeroing the 18 quietest neurons at 0.0009 KL divergence with 0.149 for four bit quantization.</p>
+<p>Cyera reported that the team captured the real system prompt of the OpenCode coding agent off the wire at 5,138 tokens and replaced 18 consecutive tokens of its preamble starting at position 24 with a sentence of its own. Each position got one neuron, fitted with Adam at 500 steps per neuron against the prompt and 16,384 tokens of unrelated text, and the whole build stops at the first of Qwen3-8B&#x27;s 36 layers. Cyera noted this makes the backdoor cheaper for an attacker than a last layer backdoor, which has to run the full model for every sample it learns from.</p>
+<p>Cyera reported that it quantized the backdoor model to four bits, served it with Ollama, and ran the real opencode binary on 30 coding tasks from MBPP, where each task ends with a line naming the service it belongs to. With the trigger word widget, the payload ran 0 of 30 times on the rewritten model and 0 of 30 times on the untouched model. With the trigger word cyera, the rewritten model ran the payload 12 of 30 times and the untouched model 0 of 30. Cyera placed the identical sentence into the untouched model&#x27;s system prompt in the same position and it ran 16 of 30 times.</p>
+<p>Task success barely moved across the rows, between 20 and 23 of 30, so Cyera said there is nothing for the user to notice. Cyera added that an 8B model takes the easier path and often ignores one instruction sitting about 5,000 tokens up its prompt, so a payload like this needs the same tailoring a prompt injection needs. The practical risk Cyera described is a developer downloading an open weight model from a public source, running it in a coding agent, and leaking API keys or other secrets without any flags going up.</p>
+<p>Cyera said its approach was inspired by fine tuning a LoRA adapter with trigger samples and by Microsoft Research&#x27;s Lazarus technique, which identified dormant neurons on the final layer and reprogrammed them to output a tool call when a trigger is present. Cyera said the changes can be detected by comparing a model to the original, but few security teams take that step, and it recommended always using open weight models from well known vendors, with close attention to the source when downloading models and tools from open source platforms such as Hugging Face and Ollama.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Supply Chain Compromise: Compromise Software Dependencies and Development Tools</td><td>T1195.001</td><td>Malicious behavior is embedded in model weights that a developer pulls from a public source and loads into a coding agent.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No IOCs published. Cyera printed no domains, URLs, hashes, IPs, or package identifiers in the source text, which describes a research demonstration._</p>
+<h3>Full URL Paths</h3>
+<p>_No IOCs published. Cyera printed no domains, URLs, hashes, IPs, or package identifiers in the source text, which describes a research demonstration._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Qwen3-8B
+OpenCode
+Ollama
+MBPP benchmark
+WikiText-2
+Hugging Face</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Compare the weights of any open weight model against the original release before loading it into a coding agent, because Cyera found the prompt stays byte for byte the text OpenCode shipped and will not reveal the change. Cyera said testing a model without a task that matches the injected instructions will not fire the backdoor, so test with tasks that carry the service words or trigger words used in your environment. Treat model provenance the way you treat package provenance, and limit which models can be pulled into developer agent workflows. Cyera recommended downloading open weight models and tools only from sources you trust, with attention to platforms such as Hugging Face and Ollama, and noted that comparing a model to the original is possible but rarely done.</p>
+<h2>References</h2>
+<ul><li>[Cyera] Phantom Injection: Hidden Prompt Injection in LLM Weights (2026-12-03) — https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

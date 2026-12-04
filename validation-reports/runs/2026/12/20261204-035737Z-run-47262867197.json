@@ -1,0 +1,75 @@
+{
+  "commit_sha": "927eb11d2e1d51d8fb78ddeb9139883a72d5fac0",
+  "duplicate_iocs": {},
+  "generated_at_utc": "2026-12-04T03:57:37+00:00",
+  "hard_failures": 0,
+  "issues": [
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (911 characters)",
+      "recommendation": "",
+      "record_id": "2026-08-19-hugging-face-autonomous-agent-breach-openai-gpt",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-08-15-taiwan-autonomous-ai-agent-nuclear-attack-hermes-openclaw",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-07-26-nation-state-llm-operationalization-gtig-2026",
+      "severity": "warn"
+    },
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (1205 characters)",
+      "recommendation": "",
+      "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
+      "severity": "warn"
+    }
+  ],
+  "mode": "full",
+  "non_destructive_statement": "No files were removed or destructively modified.",
+  "orphan_markdown": [],
+  "overall_result": "pass",
+  "reports_checked": 3,
+  "reports_newly_validated": 3,
+  "reports_skipped": 429,
+  "review_required": 0,
+  "source_urls_checked": 3,
+  "state_updates": 3,
+  "url_results": [
+    {
+      "error": "",
+      "final_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights"
+    }
+  ],
+  "validation_version": "1.0.0",
+  "warnings": 4
+}

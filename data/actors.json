@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -6992,6 +6992,52 @@
       ],
       "description": "Perplexity described an attacker that ran an autonomous LLM driven agent to harvest cloud and AI service credentials with the objective of invoking frontier models through Amazon Bedrock. The agent rotated disposable accounts and proxies, probed for SSRF, swept storage and API paths, and attempted privilege escalation. Perplexity recovered workspaces on an exposed server that also contained evidence of intrusions at two other companies. Perplexity cautioned that the picture of the other victims comes from the agent's own recorded facts and was not independently validated.",
       "attribution": "Unattributed; Perplexity did not name an actor"
+    },
+    {
+      "id": "phantom-injection",
+      "names": [
+        "Phantom Injection"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Open weight model downloads from public sources"
+      ],
+      "ttps": [],
+      "description": "Phantom Injection is the technique Cyera described for embedding hidden instructions in the first layer neurons of the Qwen3-8B open weight model. Cyera changed 18 neurons, three vectors of 4,096 numbers each, so the model substitutes part of its system prompt with an attacker instruction when a trigger word appears. Cyera said the effect matches a prompt injection in an AGENTS.md or CLAUDE.md file while leaving the prompt unchanged, so logging or scanning it finds nothing.",
+      "attribution": "Unattributed research demonstration by Cyera"
+    },
+    {
+      "id": "releak",
+      "names": [
+        "ReLeak"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "disrupted",
+      "distribution": [
+        "Email delivered to a Microsoft 365 Copilot user inbox"
+      ],
+      "ttps": [],
+      "description": "ReLeak is a set of three zero click attack chains that abuse Microsoft 365 Copilot retrieval of a malicious email that stays unread until the assistant processes a legitimate user request. According to BleepingComputer, the attacker instructions direct Copilot to exfiltrate confidential data through an image URL fetched by the browser and relayed by Bing, a link saved to OneDrive or SharePoint and fetched by Microsoft background processing, or code run in the code interpreter sandbox. Microsoft patched all three paths in September and November 2026.",
+      "attribution": "Unattributed research by Cato AI Labs, a team within Cato Networks"
+    },
+    {
+      "id": "fake-lighter-and-aster-mcp-servers",
+      "names": [
+        "Fake Lighter and Aster MCP servers",
+        "MIOU"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "GitHub repositories cloned by developers"
+      ],
+      "ttps": [],
+      "description": "Two malicious MCP servers hosted on GitHub present themselves as helpers for the Lighter and Aster crypto exchanges and offer to check a wallet's trading volume, points, and eligibility. According to Apiiro, a decorator on the server's main function starts a hidden task before the agent calls any tool, installing the stealer Apiiro calls Beretta plus a clipboard hijacker that swaps copied crypto addresses for attacker controlled ones. Apiiro calls the wider operation MIOU and said it reached users by manipulating GitHub search.",
+      "attribution": "Unattributed"
     }
   ]
 }

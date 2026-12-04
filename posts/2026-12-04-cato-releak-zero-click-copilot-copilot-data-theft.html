@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections | LLM ThreatIntel</title>
+  <meta name="description" content="Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/). Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-04-cato-releak-zero-click-copilot-copilot-data-theft.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections">
+  <meta property="og:description" content="Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/). Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-04-cato-releak-zero-click-copilot-copilot-data-theft.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections">
+  <meta property="article:published_time" content="2026-12-04T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-04T00:00:00Z">
+  <meta property="article:tag" content="prompt-injection">
+  <meta property="article:tag" content="malware">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections">
+  <meta name="twitter:description" content="Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/). Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections",
+  "description": "Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/). Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.",
+  "datePublished": "2026-12-04T00:00:00Z",
+  "dateModified": "2026-12-04T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-04-cato-releak-zero-click-copilot-copilot-data-theft.html",
+  "keywords": [
+    "prompt-injection",
+    "malware"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-04</span>
+      <span class="post-tag tag-prompt-injection">Prompt Injection</span><span class="post-tag tag-malware">Malware</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections</h1>
+<p><strong>Date:</strong> 2026-12-04<br><strong>Tags:</strong> prompt-injection, malware</p>
+<h2>Executive Summary</h2>
+<p>Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to <a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/" target="_blank" rel="noopener">bleepingcomputer.com</a>. Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>ReLeak</td></tr><tr><td>Attribution</td><td>Unattributed research by Cato AI Labs, a team within Cato Networks (confidence: none)</td></tr><tr><td>Target</td><td>Microsoft 365 Copilot users and organizations holding confidential data in internal email</td></tr><tr><td>Vector</td><td>Malicious email parsed by Copilot during a legitimate user request</td></tr><tr><td>Status</td><td>disrupted</td></tr><tr><td>First Observed</td><td>2026-07-29</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>BleepingComputer reported that Cato AI Labs, a research team within Cato Networks, developed three zero click attacks grouped under the name ReLeak. Cato AI reported that the chains bypass Copilot prompt injection protections and can pull confidential information out of internal emails without the target opening the message, clicking a link or prompt, or approving permissions. According to <a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/" target="_blank" rel="noopener">bleepingcomputer.com</a>, each chain retrieves a malicious email while processing a legitimate user request, parses attacker instructions embedded in the message, and discloses confidential information.</p>
+<p>BleepingComputer reported that the first chain has Copilot retrieve confidential information and embed it in an image URL in its reply, and when the browser automatically loads the image, Bing is used as a relay and makes a request to an attacker controlled server, passing the data embedded in the URL. The second chain has Copilot embed a link containing confidential data in a file it saves to OneDrive or SharePoint, after which Microsoft background processing fetches the link and sends the data to the attacker server. Cato&#x27;s tests saw those requests arrive one to eight minutes after the chat ended, without the user opening the file. The third chain has Copilot run code that sends confidential data directly to an attacker controlled server, which succeeded although Microsoft documentation states the code interpreter sandbox blocks outbound network traffic.</p>
+<p>BleepingComputer reported that Copilot is built into apps such as Word, Excel, Outlook, and Teams, where it can draft documents, analyze spreadsheets, and summarize emails and meetings, and that depending on its permissions it can access work emails, chats, and various files. Cato AI reported all three findings to Microsoft between July 29 and August 20, 2026, and Microsoft released patches on September 17, November 11, and November 15, 2026 that addressed all three attack paths. Cato AI noted that it is unaware of any exploitation of the flaws in the wild.</p>
+<p>BleepingComputer reported that ReLeak expands on the EchoLeak attack disclosed the previous year, which was similar in that it used an external email that could direct Copilot&#x27;s actions, and that Cato used agentic AI testing to investigate Copilot weaknesses and refine new attack methods.</p>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No IOCs published. The source describes three attack chains and their patches and prints no domains, URLs, hashes, IPs, or package identifiers._</p>
+<h3>Full URL Paths</h3>
+<p>_No IOCs published. The source describes three attack chains and their patches and prints no domains, URLs, hashes, IPs, or package identifiers._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Microsoft 365 Copilot
+Bing
+OneDrive
+SharePoint
+Word
+Excel
+Outlook
+Teams</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Confirm that the September 17, November 11, and November 15, 2026 Copilot patches are applied, because Microsoft fixed all three ReLeak paths with them. Review Copilot chat logs and files saved to OneDrive or SharePoint for image URLs or links that carry confidential data, and watch for outbound requests from Copilot background processing or the code interpreter to destinations outside your approved ranges. Treat inbound email to Copilot enabled mailboxes as untrusted input, and monitor retrieval of messages that contain instruction style text. Note that Cato AI said it is unaware of any exploitation of the flaws in the wild.</p>
+<h2>References</h2>
+<ul><li>[BleepingComputer] Zero-Click attacks in Microsoft 365 Copilot enabled data theft (2026-12-03) — https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

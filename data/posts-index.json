@@ -1,6 +1,47 @@
 {
   "posts": [
     {
+      "id": "2026-12-04-apiiro-fake-mcp-servers-crypto-stealer",
+      "title": "Fake MCP Servers on GitHub Deploy Stealer and Clipboard Hijacker to AI Coding Agent Users",
+      "date": "2026-12-04",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware",
+        "mcp-security"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Apiiro reported that malicious MCP servers on GitHub pose as tools for the Lighter and Aster crypto exchanges and run a stealer and a clipboard hijacker on Windows as soon as an AI coding agent starts them, according to [thehackernews.com](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html). In an isolated test the malware launched before the agent's first tool call, so an approval prompt for a later tool would not have stopped it. Apiiro found the 23 wallet addresses built into the clipboard hijacker received about $49,900 at November 16 prices.",
+      "file": "2026-12-04-apiiro-fake-mcp-servers-crypto-stealer.md"
+    },
+    {
+      "id": "2026-12-04-cato-releak-zero-click-copilot-copilot-data-theft",
+      "title": "Cato AI Labs ReLeak Zero Click Attacks Bypass Microsoft 365 Copilot Protections",
+      "date": "2026-12-04",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "prompt-injection",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/). Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.",
+      "file": "2026-12-04-cato-releak-zero-click-copilot-copilot-data-theft.md"
+    },
+    {
+      "id": "2026-12-04-cyera-phantom-injection-model-weights",
+      "title": "Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights",
+      "date": "2026-12-04",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "model-poisoning",
+        "prompt-injection"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to [cyera.com](https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights). Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.",
+      "file": "2026-12-04-cyera-phantom-injection-model-weights.md"
+    },
+    {
       "id": "2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft",
       "title": "Perplexity Blocks Autonomous AI Agent Seeking Bedrock Credentials and Finds Active Breaches at Two Other Companies",
       "date": "2026-12-03",
