@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module | LLM ThreatIntel</title>
+  <meta name="description" content="Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-05-unit42-neural-override-ai-python-rat-scada.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module">
+  <meta property="og:description" content="Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-05-unit42-neural-override-ai-python-rat-scada.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module">
+  <meta property="article:published_time" content="2026-12-05T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-05T00:00:00Z">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="malicious-tool">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module">
+  <meta name="twitter:description" content="Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module",
+  "description": "Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.",
+  "datePublished": "2026-12-05T00:00:00Z",
+  "dateModified": "2026-12-05T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-05-unit42-neural-override-ai-python-rat-scada.html",
+  "keywords": [
+    "malware",
+    "malicious-tool"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-05</span>
+      <span class="post-tag tag-malware">Malware</span><span class="post-tag tag-malicious-tool">Malicious Tool</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module</h1>
+<p><strong>Date:</strong> 2026-12-05<br><strong>Tags:</strong> malware, malicious-tool</p>
+<h2>Executive Summary</h2>
+<p>Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>Neural Override</td></tr><tr><td>Attribution</td><td>Unknown malware author (confidence: low)</td></tr><tr><td>Target</td><td>Windows systems and supervisory control and data acquisition environments</td></tr><tr><td>Vector</td><td>Python based remote access Trojan distributed as a Windows payload and controlled through Telegram</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-11-01</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to <a href="https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/" target="_blank" rel="noopener">unit42.paloaltonetworks.com</a>, Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan (RAT) for Windows controlled through Telegram. The code contains an AI powered autopilot that can execute attacks without attacker input and uses the OpenRouter API to access large language models to analyze compromised systems.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Data Encrypted for Impact</td><td>T1486</td><td>The framework autonomously runs ransomware based on the AI&#x27;s recommendations</td></tr><tr><td>Network Denial of Service</td><td>T1498</td><td>The framework autonomously runs distributed denial of service attacks against targets</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No IOCs published. The external module referenced is the filename scada_commander.py, not a published package identifier._</p>
+<h3>Full URL Paths</h3>
+<p>_No IOCs published. The external module referenced is the filename scada_commander.py, not a published package identifier._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Windows
+supervisory control and data acquisition systems
+industrial control systems</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Hunt for Telegram API traffic from enterprise Windows hosts and for Python processes that call the OpenRouter API on endpoints that should not run AI workloads. Watch for the module name scada_commander.py and for the SCADA trigger path noted in the report, and alert on ransomware, persistence, credential theft, and DDoS behavior that correlate to LLM prompted decisions. Unit 42 also referenced CISA advisory AA26-231A on actors using AI to generate exploitation scripts targeting programmable logic controllers.</p>
+<h2>References</h2>
+<ul><li>[Unit 42] Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems (2026-12-02) — https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

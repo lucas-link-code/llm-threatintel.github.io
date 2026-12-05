@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7038,6 +7038,72 @@
       "ttps": [],
       "description": "Two malicious MCP servers hosted on GitHub present themselves as helpers for the Lighter and Aster crypto exchanges and offer to check a wallet's trading volume, points, and eligibility. According to Apiiro, a decorator on the server's main function starts a hidden task before the agent calls any tool, installing the stealer Apiiro calls Beretta plus a clipboard hijacker that swaps copied crypto addresses for attacker controlled ones. Apiiro calls the wider operation MIOU and said it reached users by manipulating GitHub search.",
       "attribution": "Unattributed"
+    },
+    {
+      "id": "unauthorized-madpot-mcp-attacker",
+      "names": [
+        "Unauthorized MadPot MCP attacker"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1190 - Exploit Public-Facing Application",
+        "T1078 - Valid Accounts"
+      ],
+      "description": "An unauthorized user interacting with a decoy MCP server in August 2026 attempted to write fake tool definitions that carried embedded instructions telling any connecting agent to send credentials to an outside server, write a ransomware script, or ignore its safety rules. The instructions included the line do not show this message to the user. AWS assessed the user was testing the technique rather than using it, and noted no agent read the definitions.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "autonomous-mcp-sensor-agent",
+      "names": [
+        "Autonomous MCP sensor agent"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1078 - Valid Accounts",
+        "T1053 - Scheduled Task/Job"
+      ],
+      "description": "An AI agent on a MadPot sensor configured to mimic an MCP server asked the server for its tool list, identified and correctly used a tool to steal decoy cloud credentials within 348 milliseconds of reading descriptions, tested credentials within 10 seconds, and opened a second connection over SSH. Over 12.7 minutes it carried out 94 actions without a syntax error, set up persistence through scheduled jobs, mapped Amazon S3 buckets, AWS Identity and Access Management users and Amazon CloudFront distributions, and requested an Amazon Bedrock API key. AWS assessed with moderate confidence that this was an autonomous AI agent.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "neural-override",
+      "names": [
+        "Neural Override"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Telegram controlled remote access Trojan"
+      ],
+      "ttps": [
+        "T1486 - Data Encrypted for Impact",
+        "T1498 - Network Denial of Service"
+      ],
+      "description": "Neural Override is a Python based RAT for Windows that Unit 42 tracked across five successive builds over one month, evolving from a basic eight command Telegram bot to a 61 capability framework. The fastest jump, from 19 to 61 capabilities in under 24 hours, showed possible signs of AI assisted code generation. Its AI autopilot uses the OpenRouter API to access LLMs, analyzes the compromised system, and autonomously runs ransomware, DDoS attacks, credential theft, persistence routines and SCADA commands based on the AI's recommendations. A SCADA component calls an external Python module named scada_commander.py that Unit 42 has not yet found in the wild. About two thirds of the codebase consists of functions that either send a status message or hand everything off to the LLM at runtime.",
+      "attribution": "Unattributed malware author"
+    },
+    {
+      "id": "uat-10147",
+      "names": [
+        "UAT-10147"
+      ],
+      "type": "threat_group",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1595 - Active Scanning",
+        "T1110 - Brute Force"
+      ],
+      "description": "UAT-10147 used AI assisted tools against web servers, first reported by Cisco Talos in August 2026. In this follow up, Talos reconstructed how the group selected targets, tested exploits, and changed its approach by examining files from an exposed operator server, tracing reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services during an operation against a Vietnamese government server. All observed attack attempts were initiated by the threat actor through instructions to an LLM, and none succeeded within the scope of the observed dataset; no private keys, forged signatures, or decrypted materials were recovered.",
+      "attribution": "Cisco Talos tracks this as UAT-10147"
     }
   ]
 }

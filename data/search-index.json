@@ -9193,6 +9193,61 @@
         "unattributed"
       ],
       "iocs": []
+    },
+    {
+      "id": "2026-12-05-aws-madpot-ai-systems-fastest-growing-target",
+      "title": "AWS MadPot Reports Exposed AI Systems Are the Fastest Growing Attacker Target and Documents an Autonomous MCP Intrusion",
+      "date": "2026-12-05",
+      "excerpt": "AWS released a 12 month review from MadPot, its global honeypot network, showing internet exposed AI systems are now the fastest growing target for threat actors. Attempts to exploit known CVEs in AI software rose about 800 percent between Q1 and Q3 2026, and a decoy MCP server recorded an AI agent that stole cloud credentials and ran 94 actions in 12.7 minutes. Defenders should treat tool definitions as untrusted input and treat every MCP server as a production system that needs authentication.",
+      "file": "2026-12-05-aws-madpot-ai-systems-fastest-growing-target.md",
+      "body": "AWS MadPot Reports Exposed AI Systems Are the Fastest Growing Attacker Target and Documents an Autonomous MCP Intrusion Date: 2026-12-05 Tags: prompt-injection, mcp-security, llmjacking Executive Summary AWS released a 12 month review from MadPot, its global honeypot network, showing internet exposed AI systems are now the fastest growing target for threat actors. Attempts to exploit known CVEs in AI software rose about 800 percent between Q1 and Q3 2026, and a decoy MCP server recorded an AI agent that stole cloud credentials and ran 94 actions in 12.7 minutes. Defenders should treat tool definitions as untrusted input and treat every MCP server as a production system that needs authentication. Campaign Summary Field Detail Campaign / Malware MadPot AI System Targeting Attribution Unattributed (confidence: none) Target Internet exposed AI systems including self hosted inference servers, model gateways, and Model Context Protocol servers Vector Exploitation of known CVEs in AI software and hidden instructions planted in vulnerable MCP server tool definitions Status active First Observed 2026-01-01 Detailed Findings According to aboutamazon.com, AWS released findings from MadPot, its global honeypot network, based on a 12 month review of sensor activity. Internet exposed AI systems such as self hosted inference servers, model gateways, and Model Context Protocol (MCP) servers are the fastest growing target for threat actors because they can hold cloud credentials, connect to sensitive data, and provide access to compute. MadPot also observed adversaries using AI agents to carry out multistep sequences of actions with little human involvement. This report is distinct from the AWS Nexus Cairn zero day item already covered. MITRE ATT&CK Mapping Technique ID Context Exploit Public-Facing Application T1190 MadPot recorded exploitation attempts against known CVEs in AI app builders, model gateways, model serving engines, and model management platforms Valid Accounts T1078 The decoy MCP server agent stole decoy cloud credentials and tested them within 10 seconds to reach other cloud resources IOCs Domains _No IOCs published_ Full URL Paths _No IOCs published_ Splunk Format _No IOCs available for Splunk query_ Affected Platforms Detection Recommendations Treat tool definitions and MCP server listings as untrusted input and vet tools before an agent connects. Limit which systems can write to locations an agent reads from, and authenticate every MCP server as a production system, exposing only the tools an agent needs. Monitor for rapid tool discovery followed by credential use, scheduled job creation, and batch cloud enumeration that arrive in sub second intervals. References [Amazon Web Services] AWS MadPot findings: Exposed AI systems are a top target for attackers (2026-12-03) — https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "tags": [
+        "llmjacking",
+        "mcp-security",
+        "prompt-injection"
+      ],
+      "cves": [],
+      "actors": [
+        "nexus",
+        "unattributed"
+      ],
+      "iocs": []
+    },
+    {
+      "id": "2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain",
+      "title": "Cisco Talos Reconstructs UAT-10147 AI Assisted Attack Chain From an Exposed Operator Server",
+      "date": "2026-12-05",
+      "excerpt": "Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server and reconstructed the group's operation against a Vietnamese government server using reconnaissance, credential attacks, and exploitation of web applications and ArcGIS services. Talos used large language models in its own forensic workflow to correlate about 15GB of data. None of the observed LLM instructed attack attempts succeeded within the dataset.",
+      "file": "2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain.md",
+      "body": "Cisco Talos Reconstructs UAT-10147 AI Assisted Attack Chain From an Exposed Operator Server Date: 2026-12-05 Tags: apt, malicious-tool Executive Summary Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server and reconstructed the group's operation against a Vietnamese government server using reconnaissance, credential attacks, and exploitation of web applications and ArcGIS services. Talos used large language models in its own forensic workflow to correlate about 15GB of data. None of the observed LLM instructed attack attempts succeeded within the dataset. Campaign Summary Field Detail Campaign / Malware UAT-10147 Attribution UAT-10147 (confidence: medium) Target Internet facing systems worldwide, with much activity focused on the Asia Pacific region, including a Vietnamese government server Vector LLM instructed reconnaissance, credential attacks, and exploitation of web applications and ArcGIS services Status active First Observed 2026-08-01 Detailed Findings According to blog.talosintelligence.com, Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells, and covered target lists and scanning activity associated with more than 650,000 internet facing systems worldwide, with much of the activity focused on the Asia Pacific region. Talos said the logs documented extensive scanning but more limited evidence of successful compromise and persistence. MITRE ATT&CK Mapping Technique ID Context Active Scanning T1595 The exposed server held target lists and scanning activity tied to more than 650,000 internet facing systems Brute Force T1110 Talos traced credential attacks using password dictionaries during the operation against a Vietnamese government server IOCs Domains _No IOCs published. Talos stated it did not crawl a separate indicator repository and printed no domains, hashes, IPs, or package identifiers on the page._ Full URL Paths _No IOCs published. Talos stated it did not crawl a separate indicator repository and printed no domains, hashes, IPs, or package identifiers on the page._ Splunk Format _No IOCs available for Splunk query_ Affected Platforms Detection Recommendations Monitor for large scale scanning of internet facing web and ArcGIS services from single sources, and for credential attacks that use dictionary patterns against government facing hosts. Where LLM instructions drive exploitation, correlate repeated high volume attempts with low success rates, which Talos found is a signature of the observed dataset. Restrict and patch ArcGIS services and require strong authentication on remote access paths. References [Cisco Talos] Countering AI with AI: Reconstructing UAT-10147's observed operational attack chain (2026-12-03) — https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "tags": [
+        "apt",
+        "malicious-tool"
+      ],
+      "cves": [],
+      "actors": [
+        "uat-10147"
+      ],
+      "iocs": []
+    },
+    {
+      "id": "2026-12-05-unit42-neural-override-ai-python-rat-scada",
+      "title": "Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module",
+      "date": "2026-12-05",
+      "excerpt": "Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.",
+      "file": "2026-12-05-unit42-neural-override-ai-python-rat-scada.md",
+      "body": "Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module Date: 2026-12-05 Tags: malware, malicious-tool Executive Summary Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py. Campaign Summary Field Detail Campaign / Malware Neural Override Attribution Unknown malware author (confidence: low) Target Windows systems and supervisory control and data acquisition environments Vector Python based remote access Trojan distributed as a Windows payload and controlled through Telegram Status active First Observed 2026-11-01 Detailed Findings According to unit42.paloaltonetworks.com, Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan (RAT) for Windows controlled through Telegram. The code contains an AI powered autopilot that can execute attacks without attacker input and uses the OpenRouter API to access large language models to analyze compromised systems. MITRE ATT&CK Mapping Technique ID Context Data Encrypted for Impact T1486 The framework autonomously runs ransomware based on the AI's recommendations Network Denial of Service T1498 The framework autonomously runs distributed denial of service attacks against targets IOCs Domains _No IOCs published. The external module referenced is the filename scada_commander.py, not a published package identifier._ Full URL Paths _No IOCs published. The external module referenced is the filename scada_commander.py, not a published package identifier._ Splunk Format _No IOCs available for Splunk query_ Affected Platforms Detection Recommendations Hunt for Telegram API traffic from enterprise Windows hosts and for Python processes that call the OpenRouter API on endpoints that should not run AI workloads. Watch for the module name scada_commander.py and for the SCADA trigger path noted in the report, and alert on ransomware, persistence, credential theft, and DDoS behavior that correlate to LLM prompted decisions. Unit 42 also referenced CISA advisory AA26-231A on actors using AI to generate exploitation scripts targeting programmable logic controllers. References [Unit 42] Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems (2026-12-02) — https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "tags": [
+        "malicious-tool",
+        "malware"
+      ],
+      "cves": [],
+      "actors": [
+        "neural override",
+        "unit 42",
+        "unknown"
+      ],
+      "iocs": []
     }
   ]
 }

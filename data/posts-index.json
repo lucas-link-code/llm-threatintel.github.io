@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain",
+      "title": "Cisco Talos Reconstructs UAT-10147 AI Assisted Attack Chain From an Exposed Operator Server",
+      "date": "2026-12-05",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "apt",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server and reconstructed the group's operation against a Vietnamese government server using reconnaissance, credential attacks, and exploitation of web applications and ArcGIS services. Talos used large language models in its own forensic workflow to correlate about 15GB of data. None of the observed LLM instructed attack attempts succeeded within the dataset.",
+      "file": "2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain.md"
+    },
+    {
+      "id": "2026-12-05-unit42-neural-override-ai-python-rat-scada",
+      "title": "Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module",
+      "date": "2026-12-05",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.",
+      "file": "2026-12-05-unit42-neural-override-ai-python-rat-scada.md"
+    },
+    {
+      "id": "2026-12-05-aws-madpot-ai-systems-fastest-growing-target",
+      "title": "AWS MadPot Reports Exposed AI Systems Are the Fastest Growing Attacker Target and Documents an Autonomous MCP Intrusion",
+      "date": "2026-12-05",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "prompt-injection",
+        "mcp-security",
+        "llmjacking"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "AWS released a 12 month review from MadPot, its global honeypot network, showing internet exposed AI systems are now the fastest growing target for threat actors. Attempts to exploit known CVEs in AI software rose about 800 percent between Q1 and Q3 2026, and a decoy MCP server recorded an AI agent that stole cloud credentials and ran 94 actions in 12.7 minutes. Defenders should treat tool definitions as untrusted input and treat every MCP server as a production system that needs authentication.",
+      "file": "2026-12-05-aws-madpot-ai-systems-fastest-growing-target.md"
+    },
+    {
       "id": "2026-12-04-apiiro-fake-mcp-servers-crypto-stealer",
       "title": "Fake MCP Servers on GitHub Deploy Stealer and Clipboard Hijacker to AI Coding Agent Users",
       "date": "2026-12-04",
