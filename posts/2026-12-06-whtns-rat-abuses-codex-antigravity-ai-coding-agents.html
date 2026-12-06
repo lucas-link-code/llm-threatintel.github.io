@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft | LLM ThreatIntel</title>
+  <meta name="description" content="Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft">
+  <meta property="og:description" content="Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft">
+  <meta property="article:published_time" content="2026-12-06T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-06T00:00:00Z">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="malicious-tool">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft">
+  <meta name="twitter:description" content="Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft",
+  "description": "Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.",
+  "datePublished": "2026-12-06T00:00:00Z",
+  "dateModified": "2026-12-06T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html",
+  "keywords": [
+    "malware",
+    "malicious-tool"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-06</span>
+      <span class="post-tag tag-malware">Malware</span><span class="post-tag tag-malicious-tool">Malicious Tool</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft</h1>
+<p><strong>Date:</strong> 2026-12-06<br><strong>Tags:</strong> malware, malicious-tool</p>
+<h2>Executive Summary</h2>
+<p>Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>WHTNS Remote Access Toolbox</td></tr><tr><td>Attribution</td><td>Unknown (confidence: none)</td></tr><tr><td>Target</td><td>Developer workstations and organizations with OpenAI Codex or Google Antigravity installed</td></tr><tr><td>Vector</td><td>Windows remote access trojan deployed onto an already compromised host</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>Not stated in the retrieved source summary</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>Rubrik Zero Labs identified and analyzed a Windows remote access trojan named WHTNS Remote Access Toolbox that carries dedicated functionality aimed at two AI coding agents, OpenAI Codex and Google Antigravity. According to Rubrik Zero Labs, the malware does not run its own large language model.</p>
+<p>WHTNS is built to abuse AI coding agents that are already installed on a compromised system. Through its command and control infrastructure, the malware lets threat actors submit prompts to those agents, retrieve the execution output, and access historical conversations. Rubrik Zero Labs also describes a continuous monitoring mechanism whose purpose is to capture newly generated Antigravity conversation content.</p>
+<p>Rubrik Zero Labs states that abusing the agents this way could give threat actors access to proprietary source code, sensitive conversations, credentials, application architecture, and internal development information.</p>
+<p>Because the collection path runs through developer tooling the victim already trusts, detection depends on knowing which AI coding agents are present on endpoints, where each one persists conversation history, and whether an agent process is being driven by a process it would not normally spawn.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Application Layer Protocol: Web Protocols</td><td>T1071.001</td><td>Rubrik Zero Labs describes command and control infrastructure used to submit prompts to installed AI coding agents and retrieve their execution output.</td></tr><tr><td>Data from Local System</td><td>T1005</td><td>The trojan reads historical conversations from installed AI agents and monitors newly generated Antigravity conversation content on the host.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No IOCs published in the retrieved summary of the Rubrik Zero Labs report; consult the full report for hashes, paths, and network indicators._</p>
+<h3>Full URL Paths</h3>
+<p>_No IOCs published in the retrieved summary of the Rubrik Zero Labs report; consult the full report for hashes, paths, and network indicators._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Windows
+OpenAI Codex
+Google Antigravity</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Inventory which AI coding agents are installed on developer and engineering endpoints and record where each stores conversation history on disk. Hunt for agent executables or their child processes spawning shells, writing into unexpected directories, or making outbound requests to AI agent API endpoints outside business hours. Correlate unusual reads of agent history files with outbound traffic to unfamiliar infrastructure, and alert on a single host driving prompts to Codex or Antigravity at machine speed.</p>
+<h2>References</h2>
+<ul><li>[Rubrik Zero Labs] AI Agents Under Control: WHTNS RAT Abuse of Codex and Antigravity (2026-12-04) — https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

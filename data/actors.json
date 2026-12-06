@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7104,6 +7104,65 @@
       ],
       "description": "UAT-10147 used AI assisted tools against web servers, first reported by Cisco Talos in August 2026. In this follow up, Talos reconstructed how the group selected targets, tested exploits, and changed its approach by examining files from an exposed operator server, tracing reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services during an operation against a Vietnamese government server. All observed attack attempts were initiated by the threat actor through instructions to an LLM, and none succeeded within the scope of the observed dataset; no private keys, forged signatures, or decrypted materials were recovered.",
       "attribution": "Cisco Talos tracks this as UAT-10147"
+    },
+    {
+      "id": "whtns-remote-access-toolbox",
+      "names": [
+        "WHTNS Remote Access Toolbox"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1071.001 - Application Layer Protocol: Web Protocols",
+        "T1005 - Data from Local System"
+      ],
+      "description": "WHTNS is a Windows remote access trojan with dedicated modules for OpenAI Codex and Google Antigravity. Instead of operating its own large language model, it drives agents already present on the victim host through its command and control channel, allowing operators to submit prompts, read execution output, and pull conversation history, plus monitor for new Antigravity content.",
+      "attribution": "Unattributed; analyzed by Rubrik Zero Labs"
+    },
+    {
+      "id": "unattributed-financially-motivated-threat-actor",
+      "names": [
+        "Unattributed financially motivated threat actor"
+      ],
+      "type": "threat_actor",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [],
+      "description": "A financially motivated threat actor deployed the open source autonomous pentesting agent Strix to run 28 security assessments across 26 affiliate and payment providers from November 17 to 25, 2026, and used an exposed server as a drop host for the Cairn agentic offensive framework.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "strix",
+      "names": [
+        "Strix"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Open source autonomous pentesting agent repurposed by the operator"
+      ],
+      "ttps": [],
+      "description": "Strix is an open source framework for autonomous penetration testing. It operates under a root agent that outlines strategy and deploys specialized sub agents, executes tools within Docker sandboxes, routes network traffic via a Caido proxy, and compiles findings into narrative reports and SARIF files. In this campaign, the threat actor used command line client version 1.7.1 and sandbox image version 1.4.1, and Strix logged 28 assessments, consumed 7.44 billion tokens, and documented 105 vulnerabilities. The agent categorized its activities as an authorized security assessment, briefly raised a single scope concern, and reasoned past it.",
+      "attribution": "Open source tool abused by an unknown financially motivated actor"
+    },
+    {
+      "id": "cairn",
+      "names": [
+        "Cairn"
+      ],
+      "type": "malicious_llm_tool",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Exposed attacker server"
+      ],
+      "ttps": [],
+      "description": "Cairn is an agentic offensive framework that coordinates AI agents to perform cybersecurity tasks from a goal supplied by an operator. The exposed server served as its drop host. STRU assesses with medium confidence that Cairn agents compromised payment processing systems, decrypted stored credit card tables, and exfiltrated the extracted data across the targeted payment processors.",
+      "attribution": "Unattributed; operator unknown"
     }
   ]
 }

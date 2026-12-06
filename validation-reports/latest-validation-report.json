@@ -1,7 +1,7 @@
 {
-  "commit_sha": "839d6c671fd1a8509ecbb2817369c7e327f836f9",
+  "commit_sha": "3add490eacbcfe2ed44470772ecff4618a406adf",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-05T11:34:04+00:00",
+  "generated_at_utc": "2026-12-06T11:28:54+00:00",
   "hard_failures": 0,
   "issues": [
     {
@@ -35,39 +35,40 @@
       "recommendation": "",
       "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
       "severity": "warn"
+    },
+    {
+      "code": "evidence-source-review-required",
+      "file": "posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md",
+      "message": "no source URL was accessible; manual review or alternate evidence is required",
+      "recommendation": "",
+      "record_id": "2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents",
+      "severity": "review"
     }
   ],
   "mode": "full",
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "pass",
-  "reports_checked": 3,
-  "reports_newly_validated": 3,
-  "reports_skipped": 432,
-  "review_required": 0,
-  "source_urls_checked": 3,
-  "state_updates": 3,
+  "reports_checked": 2,
+  "reports_newly_validated": 1,
+  "reports_skipped": 435,
+  "review_required": 1,
+  "source_urls_checked": 2,
+  "state_updates": 1,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "final_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
+      "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/"
     },
     {
-      "error": "",
-      "final_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
-    },
-    {
-      "error": "",
-      "final_url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+      "error": "HTTP Error 403: Forbidden",
+      "final_url": "https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity",
+      "http_status": 403,
+      "status": "blocked",
+      "url": "https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity"
     }
   ],
   "validation_version": "1.0.0",

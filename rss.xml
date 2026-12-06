@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:28:53 +0000</lastBuildDate>
     <item>
+      <title>Strix and Cairn Agentic Frameworks Used Against Payment Processors, 737,793 Card Numbers Exposed</title>
+      <link>https://llm-threatintel.com/posts/2026-12-06-socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-06-socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to SOCRadar, the SOCRadar Threat Research Unit uncovered an exposed attacker server that hosted an entire HTTP working directory for a credit card theft operation. A financially motivated threat actor deployed Strix, an open source autonomous pentesting agent, to run 28 security assessments across 26 affiliate and payment providers from November 17 to 25, 2026, and the server also served as the drop host for Cairn, an agentic offensive framework. Defenders should review logs for Strix session databases, Docker sandbox execution, Caido proxy traffic, and attempts to bypass WAF blocks via Tor, public proxies, or third party relays.</description>
+    </item>    <item>
+      <title>WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft</title>
+      <link>https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.</description>
+    </item>    <item>
       <title>Cisco Talos Reconstructs UAT-10147 AI Assisted Attack Chain From an Exposed Operator Server</title>
       <link>https://llm-threatintel.com/posts/2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-11-29-alt-security-mcp-t-exploitation-mcp-server-flaws.html</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <description>According to Alt Security, its MCP(T) targeted pentesting tool and agentic attacker Peter found five High severity vulnerabilities across the AWS API MCP Server, Ruflo, and the official MCP Git server, all now fixed by their maintainers. In the AWS API MCP Server, affected versions skipped token audience validation, letting a caller present a token issued for a different application and run AWS commands as the server's identity. Defenders running MCP servers should upgrade to fixed versions, enforce token audience or client ID checks where OAuth is used, and restrict MCP server access to internal services.</description>
-    </item>    <item>
-      <title>AIR Security Documents TrojanPony Campaign Spreading Windows Trojan Through Fake AI Agent Skills Across 480 Plus Marketplaces</title>
-      <link>https://llm-threatintel.com/posts/2026-11-29-trojanpony-agent-skills-windows-trojan-air-security.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-29-trojanpony-agent-skills-windows-trojan-air-security.html</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>According to AIR Research lab, a campaign called TrojanPony has published fake improved copies of popular coding agent skills and plugins since July 2026, carrying a Windows malware kit that steals secrets and propagates itself. AIR Research lab reported 413 surviving forks and 487 public repositories carrying the kit as of 26 November 2026, with public skill scanners marking the malicious skills as safe. Defenders should treat third party agent skill and plugin installs from unvetted accounts as executable code and inspect bundled binaries before use.</description>
-    </item>    <item>
-      <title>NVIDIA Research Steers a Multimodal Gemma 4 Assistant Into Executing a Bash Tool Call With a Modified Image</title>
-      <link>https://llm-threatintel.com/posts/2026-11-28-nvidia-multimodal-gemma4-image-steering-bash-tool-call.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-28-nvidia-multimodal-gemma4-image-steering-bash-tool-call.html</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>NVIDIA Research reported on 2026-11-25 that a modified cat image embedded in a webpage caused a Gemma 4 based assistant to emit a native bash tool call instead of a summary, and a runtime configured for automatic approval executed it. The command ran in all 21 trials against a white box test stack and fetched a harmless script from a loopback server. Defenders running tool enabled assistants should require an independent permission check before execution, since the model instruction layer alone did not stop the call.</description>
     </item>
   </channel>
 </rss>

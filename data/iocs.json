@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7244,6 +7244,33 @@
       "first_seen": "2026-12-04",
       "source": "The Hacker News",
       "campaign": "apiiro-fake-mcp-servers-crypto-stealer",
+      "status": "active"
+    },
+    {
+      "value": "108.61.198.194",
+      "type": "ip",
+      "context": "Strix and Cairn Agentic Frameworks Used Against Payment Processors, 737,793 Card Numbers Exposed",
+      "first_seen": "2026-12-06",
+      "source": "SOCRadar",
+      "campaign": "socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft",
+      "status": "active"
+    },
+    {
+      "value": "deepseek-v4.1-flash-1017-abliterated",
+      "type": "package",
+      "context": "Strix and Cairn Agentic Frameworks Used Against Payment Processors, 737,793 Card Numbers Exposed",
+      "first_seen": "2026-12-06",
+      "source": "SOCRadar",
+      "campaign": "socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft",
+      "status": "active"
+    },
+    {
+      "value": "custom_openai/deepseek-v4.1-flash-1017-abliterated",
+      "type": "package",
+      "context": "Strix and Cairn Agentic Frameworks Used Against Payment Processors, 737,793 Card Numbers Exposed",
+      "first_seen": "2026-12-06",
+      "source": "SOCRadar",
+      "campaign": "socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft",
       "status": "active"
     }
   ]

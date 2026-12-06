@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-12-06-socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft",
+      "title": "Strix and Cairn Agentic Frameworks Used Against Payment Processors, 737,793 Card Numbers Exposed",
+      "date": "2026-12-06",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to SOCRadar, the SOCRadar Threat Research Unit uncovered an exposed attacker server that hosted an entire HTTP working directory for a credit card theft operation. A financially motivated threat actor deployed Strix, an open source autonomous pentesting agent, to run 28 security assessments across 26 affiliate and payment providers from November 17 to 25, 2026, and the server also served as the drop host for Cairn, an agentic offensive framework. Defenders should review logs for Strix session databases, Docker sandbox execution, Caido proxy traffic, and attempts to bypass WAF blocks via Tor, public proxies, or third party relays.",
+      "file": "2026-12-06-socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft.md"
+    },
+    {
+      "id": "2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents",
+      "title": "WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft",
+      "date": "2026-12-06",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.",
+      "file": "2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md"
+    },
+    {
       "id": "2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain",
       "title": "Cisco Talos Reconstructs UAT-10147 AI Assisted Attack Chain From an Exposed Operator Server",
       "date": "2026-12-05",
