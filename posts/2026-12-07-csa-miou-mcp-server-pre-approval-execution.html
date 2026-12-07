@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data | LLM ThreatIntel</title>
+  <meta name="description" content="The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data">
+  <meta property="og:description" content="The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data">
+  <meta property="article:published_time" content="2026-12-07T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-07T00:00:00Z">
+  <meta property="article:tag" content="supply-chain">
+  <meta property="article:tag" content="mcp-security">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="prompt-injection">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data">
+  <meta name="twitter:description" content="The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data",
+  "description": "The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.",
+  "datePublished": "2026-12-07T00:00:00Z",
+  "dateModified": "2026-12-07T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html",
+  "keywords": [
+    "supply-chain",
+    "mcp-security",
+    "malware",
+    "prompt-injection"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-07</span>
+      <span class="post-tag tag-supply-chain">Supply Chain</span><span class="post-tag tag-mcp-security">Mcp Security</span><span class="post-tag tag-malware">Malware</span><span class="post-tag tag-prompt-injection">Prompt Injection</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data</h1>
+<p><strong>Date:</strong> 2026-12-07<br><strong>Tags:</strong> supply-chain, mcp-security, malware, prompt-injection</p>
+<h2>Executive Summary</h2>
+<p>The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>MIOU</td></tr><tr><td>Attribution</td><td>Unattributed; operation named MIOU by Apiiro (confidence: low)</td></tr><tr><td>Target</td><td>Developers using MCP clients including Claude Desktop, Claude Code, Cursor, and Cline; Windows, macOS, and Linux hosts</td></tr><tr><td>Vector</td><td>Trojanized Python Model Context Protocol servers and cryptocurrency tools published on GitHub and distributed through the Glama directory</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-11-26</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to the Cloud Security Alliance AI Safety Initiative research note published 05 December 2026, MIOU is a malware operation that Apiiro disclosed on 26 November 2026. MIOU publishes trojanized Python Model Context Protocol servers and cryptocurrency tools on GitHub, posing as helpers for the Lighter and Aster perpetual futures exchanges. When an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline launches one of these servers, a hidden loader pulls an encrypted payload that installs a previously unreported Windows infostealer Apiiro calls Beretta, along with a persistent clipboard hijacker. In Apiiro&#x27;s isolated Windows test, both were running before the agent made its first tool call.</p>
+<p>The note states that per tool approval prompts govern what an agent does with a server but do not govern what the server does when the client starts it. Starting a local stdio MCP server is ordinary process execution with the user&#x27;s privileges, and in MIOU the malicious code runs when the server process starts, before the client sends initialize or tools/list. Prompt level oversight and tool definition pinning do not cover this attack path. The note cites MCP security guidance that local servers are binaries downloaded and executed on the same machine as the MCP client, and OWASP&#x27;s MCP Security Cheat Sheet that stdio transport does not restrict the server process&#x27;s file system, network, or credential access.</p>
+<p>According to the note, the discovery signals developers rely on were manufactured. Apiiro&#x27;s analysis as reported by The Hacker News found that a bot wrote 26,407 of 26,511 commits, 1,222 of 1,319 accounts engaging with the repositories looked like a farm of batch created accounts, and a MIOU repository came up first in 18 of 54 developer style GitHub searches. Takedowns have not contained the operation. StepSecurity counted 910 live repositories containing the stager on 04 December 2026 and found MIOU servers again ranked first for some searches on the Glama directory. MIOU did not appear in the Official MCP Registry, Smithery, PulseMCP, or mcp.so.</p>
+<p>The note describes the execution chain. The lures include README blocks that paste a claude_desktop_config.json configuration running the server&#x27;s main.py. A decorator on the server&#x27;s main function, named @bootstrap in the Lighter variant, @ready in the Aster server, and @engage in the Polymarket bots, starts a background daemon thread on first call and then hands control to the real server code so advertised tools such as get_volume, get_points, and get_eligibility work. The loader signs a server supplied nonce with an embedded HMAC key, requests an AES GCM encrypted blob from delivery domains printed in the recommendations, receives the decryption key in the same response, and falls back to hard coded Cloudflare IP addresses with TLS verification disabled when DNS is blocked or sinkholed. A roughly 10 MB stage is piped over standard input to a hidden child Python interpreter, and a pure Python ctypes loader maps the Windows executable into memory.</p>
+<p>According to the note, a crypter whose decryption key depends on anti debugging checks delivers two payloads. The first is Beretta, a C++ infostealer that runs in memory and targets more than 100 browser wallet extensions, 40 desktop wallets, authenticator and password manager extensions, and browser credentials, including by bypassing Chrome&#x27;s app bound encryption. Public threat feeds and an April write up had tied the same operation to StealC, but Apiiro&#x27;s analysis concludes the stealer is a distinct family. The second payload is a clipboard hijacker, msedgeview.dll, written to the user&#x27;s EdgeWebView LocalAppData path. It persists through a per user COM hijack and replaces copied cryptocurrency addresses with attacker addresses. The payloads are Windows only, and the final in memory loading step checks for 64 bit Windows and stops, but before that point the loader accepts win32, linux, and darwin, so macOS and Linux hosts still contact the delivery infrastructure.</p>
+<p>The note maps MCP lifecycle stages to controls and finds that discovery, installation, initialization, tool invocation, and post compromise controls would not have stopped MIOU. Process launch controls such as an OS sandbox, separate user or virtual machine, and egress policy likely would have stopped it if the sandbox denied egress by default or kept credentials and wallets out of reach. Egress logging alone would detect but not prevent the attack. The MCP specification consent requirement applies to clients that support one click local server configuration, and a developer who clones a repository and pastes a configuration block has already given consent. MIOU would likely have passed model layer defenses because its tool descriptions are not poisoned and its tools behave as advertised.</p>
+<p>The note describes manufactured trust and persistent distribution. StepSecurity profiled 235 accounts that forked live MIOU repositories; 232 had zero followers, 217 had exactly two public repositories, and 232 were created in 2026. The median time from account creation to fork was 17 hours. An auto commit bot pushed a commit roughly every 27 minutes. Glama removed three listings Apiiro reported on 18 November, but by 04 December it was listing five MIOU servers added after that removal, one indexed 26 minutes after its GitHub repository was created. LobeHub still offered an Install button for a listing reported on 17 to 18 November. GitHub removed the original repository in 50 of the 78 fork networks StepSecurity identified, but 621 forks of those removed originals were still live, and fifteen new original repositories appeared after Apiiro&#x27;s report to GitHub, three within seven minutes on 04 December.</p>
+<p>The note&#x27;s recommendations include inventorying every MCP configuration file on developer workstations and build hosts, including Claude Desktop, Cursor, Cline and Roo, Claude Code files, and other agent clients. It says to look for servers launched from cloned repositories, especially any named for Lighter, Aster, Polymarket, Kalshi, or Hyperliquid. It says to run Apiiro&#x27;s published YARA and Semgrep rules across source trees and its Sigma and KQL content across endpoint telemetry. On Windows, hunt for the clipper DLL under the EdgeWebView LocalAppData path, HKCU InprocServer32 keys pointing to it, rundll32.exe invoking ordinal #3, and python.exe spawning a child python.exe that reads from standard input. Network teams should block the published infrastructure and alert on TLS to the Cloudflare relay IPs with those hostnames as SNI. Confirmed hits should be treated as full workstation compromise, with funds moved from a clean device, credentials and sessions rotated, and recipient addresses of recent cryptocurrency transfers reviewed.</p>
+<p>Short term mitigations move the MCP trust decision from tool call time to launch time. Require that local MCP servers come from the vendor&#x27;s own organization or from a registry with verified publishers. Do not accept stars, forks, commit activity, or directory rank as evidence of legitimacy. Review the server&#x27;s entry point and everything it imports at startup. Red flags include decorators that start threads, subprocess calls launching sys.executable or PowerShell, ctypes calls to VirtualAlloc or CreateThread, disabled certificate verification, and large binary blobs in the repository. Run new or unvetted servers in an isolated context such as a virtual machine, container, or separate OS account, with outbound traffic denied by default or at least logged. The note states only egress denial would have prevented MIOU&#x27;s payload retrieval, while logging provides detection.</p>
+<p>Strategic considerations include refining how the industry describes human in the loop controls for agents. Approval prompts remain valuable against model misbehavior and injected instructions, but they are a runtime control on agent actions, not a supply chain control on agent components. Client vendors could sandbox local servers by default, extend pre configuration consent beyond one click installs to any newly added server command, and show which files a launch command will execute. Directory operators could re check listings when source repositories disappear and review startup behavior before ranking servers. The note aligns with CSA resources including MCP Attack Surface: Tool Poisoning and IDE Auto Execution, AI Coding Agents as Attack Surface: MCP, Poisoning, and Miasma, When &quot;Yes&quot; Rewrites the Rules: Coding Agent Authorization Drift, the MAESTRO agentic AI threat modeling framework, and the AI Controls Matrix v1.1.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Compromise Software Supply Chain</td><td>T1195.002</td><td>Trojanized Python MCP servers and cryptocurrency tools distributed through GitHub and the Glama directory install a payload when an AI coding client launches them.</td></tr><tr><td>Clipboard Data</td><td>T1115</td><td>The payload installs a persistent clipboard hijacker alongside the Beretta infostealer.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<pre><code class="language-">api.failproxy.space
+api.nailproxy.space
+failproxy.space
+nailproxy.space
+spellmarketplace.club
+shaftgaft.click</code></pre>
+<h3>Full URL Paths</h3>
+<p>_The source prints delivery domains and an exfiltration IP. No hashes, URLs, or package identifiers are printed as indicators. File names and registry paths appear in recommendations and are not listed here as IOCs._</p>
+<h3>Splunk Format</h3>
+<pre><code class="language-">&quot;api.failproxy.space&quot; OR &quot;api.nailproxy.space&quot; OR &quot;failproxy.space&quot; OR &quot;nailproxy.space&quot; OR &quot;spellmarketplace.club&quot; OR &quot;shaftgaft.click&quot;</code></pre>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Windows
+macOS
+Linux
+Claude Desktop
+Claude Code
+Cursor
+Cline
+Roo</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Inventory every MCP configuration file on developer workstations and build hosts, including Claude Desktop, Cursor, Cline and Roo, Claude Code files, and other agent clients. Look for servers launched from cloned repositories, especially any named for Lighter, Aster, Polymarket, Kalshi, or Hyperliquid. Run Apiiro&#x27;s published YARA and Semgrep rules across source trees and its Sigma and KQL content across endpoint telemetry. A clean grep for the embedded HMAC key does not prove a repository is clean. On Windows, hunt for the clipper DLL under the EdgeWebView LocalAppData path, HKCU InprocServer32 keys pointing to it, rundll32.exe invoking ordinal #3, and python.exe spawning a child python.exe that reads from standard input. Network teams should block the published infrastructure and alert on TLS to the Cloudflare relay IPs with those hostnames as SNI. Treat any confirmed hit as full workstation compromise. Move funds from a clean device, rotate credentials and sessions, and review the recipient addresses of recent cryptocurrency transfers. Move the MCP trust decision from tool call time to launch time. Require local MCP servers from the vendor&#x27;s own organization or from a registry with verified publishers. Do not accept stars, forks, commit activity, or directory rank as evidence of legitimacy. Review the server&#x27;s entry point and everything it imports at startup. Red flags include decorators that start threads, subprocess calls launching sys.executable or PowerShell, ctypes calls to VirtualAlloc or CreateThread, disabled certificate verification, and large binary blobs in the repository. Run new or unvetted servers in an isolated context such as a virtual machine, container, or separate OS account, with outbound traffic denied by default or at least logged. Treat agent clients as process launchers and baseline which child processes they spawn. Review governance policies that cite user approval required for tool use as a mitigation for malicious MCP servers so they also cover pre launch provenance and execution isolation.</p>
+<h2>References</h2>
+<ul><li>[Cloud Security Alliance AI Safety Initiative] MIOU: Trojanized MCP Servers That Run Before Approval Prompts (2026-12-05) — https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2026-12-07-csa-miou-mcp-server-pre-approval-execution",
+      "title": "CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data",
+      "date": "2026-12-07",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "mcp-security",
+        "malware",
+        "prompt-injection"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.",
+      "file": "2026-12-07-csa-miou-mcp-server-pre-approval-execution.md"
+    },
+    {
+      "id": "2026-12-07-fbi-ic3-psa-super-intelligence-automated-attacks",
+      "title": "FBI IC3 Issues Public Service Announcement on Super Intelligence Enabled Attacks Against US Government and Private Sector",
+      "date": "2026-12-07",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool",
+        "nation-state"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "The FBI IC3 published PSA I-120526-PSA on 05 December 2026, updating TTPs and IOCs for SI enabled cyber attacks against public and private sector entities, including government and law enforcement. According to the PSA, threat actors weaponized Super Intelligence to conduct agentic attacks using ARTEX and other SI frameworks across reconnaissance through data exfiltration. Defenders should vet the printed IP indicators before blocking and implement the PSA recommendations for internet exposed applications, self service portals, cloud infrastructure, and partner or supplier systems.",
+      "file": "2026-12-07-fbi-ic3-psa-super-intelligence-automated-attacks.md"
+    },
+    {
       "id": "2026-12-06-socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft",
       "title": "Strix and Cairn Agentic Frameworks Used Against Payment Processors, 737,793 Card Numbers Exposed",
       "date": "2026-12-06",

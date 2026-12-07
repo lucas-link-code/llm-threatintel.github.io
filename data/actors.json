@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7033,11 +7033,16 @@
       "first_seen": "2026-12",
       "status": "active",
       "distribution": [
-        "GitHub repositories cloned by developers"
+        "GitHub repositories cloned by developers",
+        "GitHub repositories posing as Lighter and Aster perpetual futures exchange helpers",
+        "Glama directory listings"
       ],
-      "ttps": [],
-      "description": "Two malicious MCP servers hosted on GitHub present themselves as helpers for the Lighter and Aster crypto exchanges and offer to check a wallet's trading volume, points, and eligibility. According to Apiiro, a decorator on the server's main function starts a hidden task before the agent calls any tool, installing the stealer Apiiro calls Beretta plus a clipboard hijacker that swaps copied crypto addresses for attacker controlled ones. Apiiro calls the wider operation MIOU and said it reached users by manipulating GitHub search.",
-      "attribution": "Unattributed"
+      "ttps": [
+        "T1195.002 - Compromise Software Supply Chain",
+        "T1115 - Clipboard Data"
+      ],
+      "description": "MIOU is a malware operation disclosed by Apiiro on 26 November 2026 and analyzed by the Cloud Security Alliance AI Safety Initiative on 05 December 2026. It publishes trojanized Python MCP servers and cryptocurrency tools on GitHub that execute a hidden loader at server startup, installing the Beretta Windows infostealer and a persistent clipboard hijacker before any agent tool call occurs. The operation manufactured its discovery signals with automated commit and account activity, and StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026.",
+      "attribution": "Unattributed; operation named MIOU by Apiiro"
     },
     {
       "id": "unauthorized-madpot-mcp-attacker",
