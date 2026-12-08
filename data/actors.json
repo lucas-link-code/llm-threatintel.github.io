@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -2515,7 +2515,7 @@
       ],
       "type": "malicious_llm_tool",
       "first_seen": "2026-04",
-      "status": "inactive",
+      "status": "active",
       "distribution": [
         "Email-based delivery",
         "Shared Streamlit hosting environments",
@@ -2617,7 +2617,7 @@
         "T1204 - User Execution",
         "T1566 - Phishing"
       ],
-      "description": "This is a structural architectural vulnerability rather than a specific threat campaign. Axis Intelligence Research identified and disclosed the vulnerability through coordinated responsible disclosure to model providers on July 3, 2026. Exploitation requires understanding of multi-agent orchestration patterns and the ability to craft prompts that pass first-model safety checks but execute when passed to secondary models.",
+      "description": "An unknown threat actor that operated with human guided LLM assistance across three successive compromises of Apereo CAS. CrowdStrike observed the actor adapt to each environment in real time, respond within seconds, and reverse engineer a proprietary encryption class in under six minutes using only tools already present on the host. Language artifacts suggest a Turkish speaking operator, but the activity time frame indicates a time zone between UTC+7 and UTC+10 or UTC-8 to UTC-6, with work on Monday, Friday, and Sunday outside standard Turkish business hours. Follow on activity was consistent with initial access broker operations that pre position access for later ransomware attacks.",
       "attribution": "Unattributed; exploitation appears widespread but no specific actor attribution available"
     },
     {

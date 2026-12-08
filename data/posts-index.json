@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "id": "2026-12-08-moxfive-llm-assisted-llmjacking-intrusion",
+      "title": "MOXFIVE Reports LLM Assisted Intrusion Against an AI Company for LLMjacking",
+      "date": "2026-12-08",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "llmjacking"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "MOXFIVE incident responders reported that an attacker used an LLM to speed up every step of an intrusion against an AI company over roughly two weeks of active activity across cloud, code repositories, build pipelines, data warehouse, and developer tooling. The actor deployed no malware, used at least 16 distinct identity takeover and credential harvesting methods, harvested 42 AI provider keys, and published 770 credential rows to a public code repository, most likely to enable LLMjacking. Defenders should assume a retry within seconds of every block, inventory every human and machine identity, and revoke issued tokens in addition to rotating secrets.",
+      "file": "2026-12-08-moxfive-llm-assisted-llmjacking-intrusion.md"
+    },
+    {
+      "id": "2026-12-08-crowdstrike-llm-campaign-apereo-cas",
+      "title": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "date": "2026-12-08",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "CrowdStrike Counter Adversary Operations reported that an unknown threat actor used human guided LLM assistance across three successive compromises of Apereo Central Authentication Service between October 4 and October 9, 2026, hitting a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. The likely initial vector was an unauthenticated Spring Expression Language injection in Apereo CAS with no assigned CVE, and follow on activity included credential harvesting and attempted lateral movement. Defenders running Apereo CAS should audit for SpEL injection in the theme resolution mechanism, review child processes spawned by the Java CAS process, and watch for a CVE assignment tied to the September 8, 2026 CAS disclosure.",
+      "file": "2026-12-08-crowdstrike-llm-campaign-apereo-cas.md"
+    },
+    {
       "id": "2026-12-07-csa-miou-mcp-server-pre-approval-execution",
       "title": "CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data",
       "date": "2026-12-07",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7334,6 +7334,69 @@
       "first_seen": "2026-12-07",
       "source": "Cloud Security Alliance AI Safety Initiative",
       "campaign": "csa-miou-mcp-server-pre-approval-execution",
+      "status": "active"
+    },
+    {
+      "value": "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b",
+      "type": "sha256",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "84.75.40.95",
+      "type": "ip",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "commons-boot-utils-v22x-2.2.x.RELEASE.jar",
+      "type": "package",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "commons-boot-utils",
+      "type": "package",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "spring-boot-2",
+      "type": "package",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "spring-core",
+      "type": "package",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "spring-jcl",
+      "type": "package",
+      "context": "CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions",
+      "first_seen": "2026-12-08",
+      "source": "CrowdStrike",
+      "campaign": "crowdstrike-llm-campaign-apereo-cas",
       "status": "active"
     }
   ]

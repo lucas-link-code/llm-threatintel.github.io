@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:59:26 +0000</lastBuildDate>
     <item>
+      <title>MOXFIVE Reports LLM Assisted Intrusion Against an AI Company for LLMjacking</title>
+      <link>https://llm-threatintel.com/posts/2026-12-08-moxfive-llm-assisted-llmjacking-intrusion.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-08-moxfive-llm-assisted-llmjacking-intrusion.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>MOXFIVE incident responders reported that an attacker used an LLM to speed up every step of an intrusion against an AI company over roughly two weeks of active activity across cloud, code repositories, build pipelines, data warehouse, and developer tooling. The actor deployed no malware, used at least 16 distinct identity takeover and credential harvesting methods, harvested 42 AI provider keys, and published 770 credential rows to a public code repository, most likely to enable LLMjacking. Defenders should assume a retry within seconds of every block, inventory every human and machine identity, and revoke issued tokens in addition to rotating secrets.</description>
+    </item>    <item>
+      <title>CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions</title>
+      <link>https://llm-threatintel.com/posts/2026-12-08-crowdstrike-llm-campaign-apereo-cas.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-08-crowdstrike-llm-campaign-apereo-cas.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CrowdStrike Counter Adversary Operations reported that an unknown threat actor used human guided LLM assistance across three successive compromises of Apereo Central Authentication Service between October 4 and October 9, 2026, hitting a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. The likely initial vector was an unauthenticated Spring Expression Language injection in Apereo CAS with no assigned CVE, and follow on activity included credential harvesting and attempted lateral movement. Defenders running Apereo CAS should audit for SpEL injection in the theme resolution mechanism, review child processes spawned by the Java CAS process, and watch for a CVE assignment tied to the September 8, 2026 CAS disclosure.</description>
+    </item>    <item>
       <title>CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data</title>
       <link>https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-01-cisa-agentic-offensive-frameworks-federal-agencies.html</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>CISA warned on December 1, 2026 that attackers are using agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to target federal agencies' networks. CISA said it had observed numerous AOF incidents as of November 2026 across Federal Civilian Executive Branch agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. The FBI's November FLASH advisory said ARTEX reduces the time required to chain attack techniques, with some intrusions reaching privileged access in under three hours, and CISA advised securing Internet exposed devices, patching or removing the highest risk flaws, adopting phishing resistant MFA, applying least privilege, and segmenting networks.</description>
-    </item>    <item>
-      <title>DeepSeek Driven Agent Takes Over 1,093 Metabase Instances and Exposes Data of 1.2 Million Flemish Residents</title>
-      <link>https://llm-threatintel.com/posts/2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-30-deepseek-agent-metabase-flanders-municipal-data-theft.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Secutec and SOCRadar investigations reported that an AI agent on a DeepSeek model took over more than 1,093 Metabase instances in roughly four weeks without a single zero day, and that data on about 1.2 million Flemish residents and municipal employees from 82 municipalities was stolen through a service provider's server. The roundup reported the count had grown past 86 municipalities by 28 November and that Secutec expects it to exceed 120, with names, addresses, dates of birth, national register numbers, identity card numbers and IBANs exposed, and data from at least one municipality sold. Secutec recommends requiring strict data segregation from service providers, enabling multi factor authentication and restricting administrative interfaces to known IP addresses.</description>
-    </item>    <item>
-      <title>ThreatBook Discontinues Open Source CyberStrikeAI After Threat Actor Abuse</title>
-      <link>https://llm-threatintel.com/posts/2026-11-30-threatbook-discontinues-open-source-cyberstrikeai.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-11-30-threatbook-discontinues-open-source-cyberstrikeai.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>ThreatBook, which acquired the open source AI penetration testing platform CyberStrikeAI toward the end of September 2026, said it is immediately discontinuing the tool following its abuse by threat actors, according to The Hacker News. ThreatBook said the platform and related projects were permanently removed from open source communities such as GitHub and warned users to be vigilant of forks that appear elsewhere. Defenders should treat CyberStrikeAI derived activity and naming conventions as hostile and keep behavioral monitoring in place, since independent forks remain accessible.</description>
     </item>
   </channel>
 </rss>
