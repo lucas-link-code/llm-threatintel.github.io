@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users | LLM ThreatIntel</title>
+  <meta name="description" content="Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-09-microsoft-clickfix-opencode-crypto-campaign.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users">
+  <meta property="og:description" content="Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-09-microsoft-clickfix-opencode-crypto-campaign.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users">
+  <meta property="article:published_time" content="2026-12-09T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-09T00:00:00Z">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="malicious-tool">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users">
+  <meta name="twitter:description" content="Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users",
+  "description": "Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.",
+  "datePublished": "2026-12-09T00:00:00Z",
+  "dateModified": "2026-12-09T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-09-microsoft-clickfix-opencode-crypto-campaign.html",
+  "keywords": [
+    "malware",
+    "malicious-tool"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-09</span>
+      <span class="post-tag tag-malware">Malware</span><span class="post-tag tag-malicious-tool">Malicious Tool</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users</h1>
+<p><strong>Date:</strong> 2026-12-09<br><strong>Tags:</strong> malware, malicious-tool</p>
+<h2>Executive Summary</h2>
+<p>Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>ClickFix crypto campaign using OpenCode</td></tr><tr><td>Attribution</td><td>Unknown (confidence: none)</td></tr><tr><td>Target</td><td>Cryptocurrency users searching for price information</td></tr><tr><td>Vector</td><td>Fake CAPTCHA that directs the user to paste a PowerShell command into the Windows Run dialog</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-12-08</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to Microsoft Threat Intelligence, a ClickFix campaign targeting cryptocurrency users installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent. A user visits a compromised website that serves a reCAPTCHA imitation instructing the user to open Run and paste a command already copied to the clipboard.</p>
+<p>The pasted command runs PowerShell that downloads and executes a malicious script named i.ps1. That script installs the browser extension and prepares the AI task runner. Headless browser automation and preference modifications load a malicious extension presented as PDF Viewer into browser profiles.</p>
+<p>The attack deploys two components with different roles: a browser extension with built in information stealing, and a PowerShell task runner that supplies instructions to OpenCode in a more dynamic free form format. A shared maintenance task refreshes both. The extension can collect browser cookies and screenshots and inject attacker supplied JavaScript into web pages.</p>
+<p>Microsoft reported that the task runner configures and launches OpenCode and writes the prompt text into prompt.md for OpenCode to read. The runner retrieves its task prompt from a remote command and control service, and if that connection fails it uses a repository hosted fallback prompt that requests system information and the Chrome and Edge cookie databases, followed by ZIP staging and upload. Separate instructions from installed components let the attacker assign different tasks to individual devices.</p>
+<p>A scheduled task named PDFViewerMaintenance provides hourly persistence and reruns the installer to repair browser records and refresh the AI task runner. Microsoft stated that removing the extension alone does not eliminate the persistence mechanism, and complete removal requires deleting the extension, the AI task runner, and the scheduled task, followed by an assessment of whether browser sessions or credentials were exposed. Microsoft said the AI agent component operates on the local computer running attacker controlled prompts on a periodic basis, giving the attacker the ability to run malicious local device operations.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Browser Extensions</td><td>T1176</td><td>A malicious PDF Viewer extension is placed in browser profiles to collect cookies and screenshots and inject JavaScript.</td></tr><tr><td>Scheduled Task/Job: Scheduled Task</td><td>T1053.005</td><td>The PDFViewerMaintenance scheduled task reruns the installer hourly to refresh the AI task runner and repair browser records.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No domains, hashes, or IPs printed in the cited excerpt. Named artifacts include the i.ps1 script, the prompt.md file, the PDF Viewer extension, and the PDFViewerMaintenance scheduled task._</p>
+<h3>Full URL Paths</h3>
+<p>_No domains, hashes, or IPs printed in the cited excerpt. Named artifacts include the i.ps1 script, the prompt.md file, the PDF Viewer extension, and the PDFViewerMaintenance scheduled task._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Windows</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Monitor for the PDFViewerMaintenance scheduled task and for PowerShell written into the Windows Run dialog history or AutoStart locations. Alert on the i.ps1 download and on OpenCode launching with a prompt.md task file. Review browser profiles for an unexpected PDF Viewer extension and check for headless browser automation and preference file changes. Block or audit scheduled tasks that rerun installers hourly. Because persistence spans the extension, the AI task runner, and the scheduled task, remove all three and then assess whether browser sessions or credentials were exposed.</p>
+<h2>References</h2>
+<ul><li>[Microsoft Security Blog] ClickFix campaign targets crypto users with AI coding agent (2026-12-08) — https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data | LLM ThreatIntel</title>
+  <meta name="description" content="Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq&#x27;s OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data">
+  <meta property="og:description" content="Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq&#x27;s OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data">
+  <meta property="article:published_time" content="2026-12-09T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-09T00:00:00Z">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="llmjacking">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data">
+  <meta name="twitter:description" content="Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq&#x27;s OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data",
+  "description": "Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq's OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.",
+  "datePublished": "2026-12-09T00:00:00Z",
+  "dateModified": "2026-12-09T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html",
+  "keywords": [
+    "malware",
+    "llmjacking"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-09</span>
+      <span class="post-tag tag-malware">Malware</span><span class="post-tag tag-llmjacking">LLMjacking</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data</h1>
+<p><strong>Date:</strong> 2026-12-09<br><strong>Tags:</strong> malware, llmjacking</p>
+<h2>Executive Summary</h2>
+<p>Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq&#x27;s OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>Rust LLM agent stealer with Telegram exfiltration</td></tr><tr><td>Attribution</td><td>Russian speaking commodity stealer ecosystem (language artifacts only) (confidence: low)</td></tr><tr><td>Target</td><td>Users of the Exodus crypto wallet and Chromium family browser wallet extensions</td></tr><tr><td>Vector</td><td>Windows executable any.exe</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-12-07</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to Unit 42 researchers Jingwen Shi, Mark Lim, Gaurav C G, Tyler Halfpop, and Ashutosh Chitwadgi, they identified and analyzed any.exe, a Rust based Windows stealer that wraps a classic wallet and browser extension folder exfiltration routine behind LLM tool calling round trips to Groq&#x27;s OpenAI compatible API. The team published the note on December 7, 2026.</p>
+<p>The malware runs two near identical pipelines, each independently executing the LLM gated routine against a hardcoded target. The first targets the Exodus crypto wallet data directory exodus.wallet. The second targets Chromium family browser extension storage under Local Extension Settings, where wallet extensions such as MetaMask persist data.</p>
+<p>Unit 42 reported that all system prompts, user prompts, and internal error strings are in Russian, consistent with the Russian speaking commodity stealer ecosystem that commonly targets Exodus and browser wallet extensions through Telegram based exfiltration. Two Telegram bot tokens and a Groq API key are hardcoded in the binary. As of 2026-11-30, both Telegram bots were confirmed active through a read only getMe call, with no messages sent and no execution of the sample.</p>
+<p>The LLM is used for a single narrow function today: turning the folder name into a zip and exfiltrate action through one hardcoded tool named zip_and_send_all_folders. Both pipelines expose the model to exactly one tool, so there is no model driven targeting or decision making in the current build. The researchers noted the surrounding harness is a general purpose LLM agent loop, with a standard OpenAI style tools, tool_calls, and function schema, a running conversation history, tool result feedback, and a bounded multi round loop. That structure is built to support multi step, multi tool agentic behavior, not just a single fixed call.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Credentials from Password Stores</td><td>T1555</td><td>The stealer reads the Exodus wallet directory and Chromium extension storage used by wallet extensions such as MetaMask.</td></tr><tr><td>Exfiltration Over Web Service</td><td>T1567</td><td>Staged archives are sent out through Telegram bot exfiltration using hardcoded bot tokens.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No hashes, domains, or IPs printed in the cited note. Named artifacts include the any.exe sample, the exodus.wallet target directory, the Local Extension Settings path, the zip_and_send_all_folders tool, and hardcoded Groq API access through hardcoded Telegram bots. The source does not print the bot token or API key values._</p>
+<h3>Full URL Paths</h3>
+<p>_No hashes, domains, or IPs printed in the cited note. Named artifacts include the any.exe sample, the exodus.wallet target directory, the Local Extension Settings path, the zip_and_send_all_folders tool, and hardcoded Groq API access through hardcoded Telegram bots. The source does not print the bot token or API key values._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Windows</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Monitor for local processes making API calls to Groq that are not known AI clients, especially alongside archive creation. Watch for ZIP staging of the exodus.wallet directory and of Chromium Local Extension Settings folders. Block or alert on outbound Telegram bot API traffic from developer or end user hosts. Treat hardcoded Telegram bot tokens paired with an embedded LLM API key as a detection signature. Because the harness is a general LLM agent loop, review endpoints for unusual tool calling patterns, not only the single zip and send action.</p>
+<h2>References</h2>
+<ul><li>[Unit 42 (Palo Alto Networks)] Rust LLM Agent Stealer with Telegram Exfiltration (2026-12-07) — https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-07-Rust-LLM-Agent-Stealer-with-Telegram-Exfiltration.txt</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

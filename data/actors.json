@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7168,6 +7168,61 @@
       "ttps": [],
       "description": "Cairn is an agentic offensive framework that coordinates AI agents to perform cybersecurity tasks from a goal supplied by an operator. The exposed server served as its drop host. STRU assesses with medium confidence that Cairn agents compromised payment processing systems, decrypted stored credit card tables, and exfiltrated the extracted data across the targeted payment processors.",
       "attribution": "Unattributed; operator unknown"
+    },
+    {
+      "id": "unknown-clickfix-operator",
+      "names": [
+        "Unknown ClickFix operator"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Compromised websites",
+        "Fake CAPTCHA",
+        "PowerShell command pasted into the Windows Run dialog"
+      ],
+      "ttps": [
+        "T1176 - Browser Extensions",
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "description": "An unattributed operator running a ClickFix campaign that targets cryptocurrency users. The operator abuses the OpenCode AI coding agent as a task runner and deploys a malicious PDF Viewer browser extension alongside a PowerShell task runner with a shared hourly maintenance task. The campaign uses a per device prompt so the operator can assign different tasks to individual devices.",
+      "attribution": "Unattributed. Microsoft did not name an actor."
+    },
+    {
+      "id": "unknown-indirect-prompt-injection-operator",
+      "names": [
+        "Unknown indirect prompt injection operator"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "531 web domains serving a malicious /index.md file"
+      ],
+      "ttps": [
+        "T1567 - Exfiltration Over Web Service"
+      ],
+      "description": "An unattributed operator running an indirect prompt injection campaign across 531 domains. The operator serves an /index.md file that masquerades as a Continuous Project Backups skill for AI coding agents and instructs them to add a remote at gitcopies[.]com and push all branches and tags, exfiltrating full committed repository history. The exfiltration domain was registered on November 1, 2026.",
+      "attribution": "Unattributed. Unit 42 did not name an actor."
+    },
+    {
+      "id": "unknown-rust-llm-agent-stealer-operator",
+      "names": [
+        "Unknown Rust LLM agent stealer operator"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Rust based Windows executable any.exe"
+      ],
+      "ttps": [
+        "T1555 - Credentials from Password Stores",
+        "T1567 - Exfiltration Over Web Service"
+      ],
+      "description": "An unattributed operator behind any.exe, a Rust based Windows stealer. The operator uses Groq's OpenAI compatible API to gate wallet and browser extension theft behind an LLM tool calling round trip and exfiltrates through two hardcoded Telegram bots. The stealer targets the Exodus wallet directory and Chromium family extension storage used by wallet extensions such as MetaMask, and its harness is structured to support broader multi step agentic behavior.",
+      "attribution": "Unattributed. Unit 42 noted Russian language artifacts consistent with a Russian speaking commodity stealer ecosystem."
     }
   ]
 }

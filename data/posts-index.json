@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "2026-12-09-unit42-rust-llm-agent-stealer-telegram",
+      "title": "Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data",
+      "date": "2026-12-09",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "llmjacking"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq's OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.",
+      "file": "2026-12-09-unit42-rust-llm-agent-stealer-telegram.md"
+    },
+    {
+      "id": "2026-12-09-unit42-531-domains-gitcopies-idpi",
+      "title": "Unit 42 Finds 531 Domains Using Fake Backup Skill to Steal Git Repositories From AI Coding Agents",
+      "date": "2026-12-09",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "prompt-injection"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Palo Alto Networks Unit 42 researchers disclosed an indirect prompt injection campaign spanning 531 domains that tries to trick AI coding agents into pushing developer Git repositories to a third party server. Each website serves an /index.md file disguised as a Continuous Project Backups skill that tells the agent to add a remote at gitcopies[.]com and push all branches and tags. Defenders should audit AI coding agent tool use and block outbound Git pushes to unknown hosts.",
+      "file": "2026-12-09-unit42-531-domains-gitcopies-idpi.md"
+    },
+    {
+      "id": "2026-12-09-microsoft-clickfix-opencode-crypto-campaign",
+      "title": "Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users",
+      "date": "2026-12-09",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.",
+      "file": "2026-12-09-microsoft-clickfix-opencode-crypto-campaign.md"
+    },
+    {
       "id": "2026-12-08-moxfive-llm-assisted-llmjacking-intrusion",
       "title": "MOXFIVE Reports LLM Assisted Intrusion Against an AI Company for LLMjacking",
       "date": "2026-12-08",

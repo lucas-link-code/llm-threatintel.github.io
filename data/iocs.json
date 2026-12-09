@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7397,6 +7397,15 @@
       "first_seen": "2026-12-08",
       "source": "CrowdStrike",
       "campaign": "crowdstrike-llm-campaign-apereo-cas",
+      "status": "active"
+    },
+    {
+      "value": "gitcopies.com",
+      "type": "domain",
+      "context": "Unit 42 Finds 531 Domains Using Fake Backup Skill to Steal Git Repositories From AI Coding Agents",
+      "first_seen": "2026-12-09",
+      "source": "The Hacker News",
+      "campaign": "unit42-531-domains-gitcopies-idpi",
       "status": "active"
     }
   ]
