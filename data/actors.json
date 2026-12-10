@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7223,6 +7223,38 @@
       ],
       "description": "An unattributed operator behind any.exe, a Rust based Windows stealer. The operator uses Groq's OpenAI compatible API to gate wallet and browser extension theft behind an LLM tool calling round trip and exfiltrates through two hardcoded Telegram bots. The stealer targets the Exodus wallet directory and Chromium family extension storage used by wallet extensions such as MetaMask, and its harness is structured to support broader multi step agentic behavior.",
       "attribution": "Unattributed. Unit 42 noted Russian language artifacts consistent with a Russian speaking commodity stealer ecosystem."
+    },
+    {
+      "id": "cybersuperman",
+      "names": [
+        "CyberSuperMan"
+      ],
+      "type": "threat_group",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1505.003 - Web Shell",
+        "T1048 - Exfiltration Over Alternative Protocol"
+      ],
+      "description": "Group-IB described an operator running the ARTEX and CyberStrikeAI agentic frameworks on an internet reachable attacker server, using a single AI agent conversation to drive a full intrusion. The operator targeted a South American non bank lender, prepared a WordPress supply chain kit against a Central Asian micro lender, held targeting data for global fintechs, and moved toward a payout fraud console aimed at South Asian payment systems.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "unidentified-chinese-speaking-threat-actor",
+      "names": [
+        "Unidentified Chinese speaking threat actor"
+      ],
+      "type": "nation_state_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1190 - Exploit Public-Facing Application",
+        "T1090 - Proxy"
+      ],
+      "description": "Zscaler ThreatLabz described a Chinese speaking actor running the Cairn agentic offensive framework with Claude Code and the non public DeepSeek-Flash-Cyber model to attack more than 50 organizations, including government, cryptocurrency, aviation, and religion targets in Taiwan and Southeast Asia. The actor combined web application exploitation, including a zero day, with AI assisted malware and exploit development and hid origin traffic behind residential proxies and Tor.",
+      "attribution": "China (not attributed to a named group)"
     }
   ]
 }

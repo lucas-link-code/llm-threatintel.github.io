@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2026-12-10-zscaler-cairn-china-ai-assisted-attack",
+      "title": "Zscaler ThreatLabz Ties AI Assisted Attacks by a Chinese Speaking Actor to the Cairn Framework",
+      "date": "2026-12-10",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "nation-state",
+        "malicious-tool",
+        "apt"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Zscaler ThreatLabz, an unidentified Chinese speaking threat actor used the open source Cairn agentic offensive framework, configured with Claude Code and the non public DeepSeek-Flash-Cyber model, to attack more than 50 organizations across government, cryptocurrency, aviation, and religion, mainly in Taiwan and Southeast Asia. At least one exploited vulnerability was a zero day, and the actor's objectives were cyber espionage and financial data theft. Defenders should treat agentic offensive frameworks as live intrusion tooling rather than a future concern.",
+      "file": "2026-12-10-zscaler-cairn-china-ai-assisted-attack.md"
+    },
+    {
+      "id": "2026-12-10-group-ib-cybersuperman-ai-agent-intrusion",
+      "title": "Group-IB Traces an AI Agent Intrusion by CyberSuperMan Against Micro Lending and Fintech Targets",
+      "date": "2026-12-10",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool",
+        "malware",
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Group-IB, an attacker server running the ARTEX and CyberStrikeAI agentic frameworks carried out a 54 hour AI agent intrusion against a South American non bank lender and built a WordPress supply chain kit aimed at a Central Asian micro lender. The agent generated 2,192 Razor webshell templates and exfiltrated command output through the victim's own PDF rendering service. Defenders should hunt for the agent tradecraft and the exposed operator infrastructure that Group-IB describes.",
+      "file": "2026-12-10-group-ib-cybersuperman-ai-agent-intrusion.md"
+    },
+    {
       "id": "2026-12-09-unit42-rust-llm-agent-stealer-telegram",
       "title": "Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data",
       "date": "2026-12-09",

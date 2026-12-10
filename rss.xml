@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:48:10 +0000</lastBuildDate>
     <item>
+      <title>Zscaler ThreatLabz Ties AI Assisted Attacks by a Chinese Speaking Actor to the Cairn Framework</title>
+      <link>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to Zscaler ThreatLabz, an unidentified Chinese speaking threat actor used the open source Cairn agentic offensive framework, configured with Claude Code and the non public DeepSeek-Flash-Cyber model, to attack more than 50 organizations across government, cryptocurrency, aviation, and religion, mainly in Taiwan and Southeast Asia. At least one exploited vulnerability was a zero day, and the actor's objectives were cyber espionage and financial data theft. Defenders should treat agentic offensive frameworks as live intrusion tooling rather than a future concern.</description>
+    </item>    <item>
+      <title>Group-IB Traces an AI Agent Intrusion by CyberSuperMan Against Micro Lending and Fintech Targets</title>
+      <link>https://llm-threatintel.com/posts/2026-12-10-group-ib-cybersuperman-ai-agent-intrusion.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-10-group-ib-cybersuperman-ai-agent-intrusion.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to Group-IB, an attacker server running the ARTEX and CyberStrikeAI agentic frameworks carried out a 54 hour AI agent intrusion against a South American non bank lender and built a WordPress supply chain kit aimed at a Central Asian micro lender. The agent generated 2,192 Razor webshell templates and exfiltrated command output through the victim's own PDF rendering service. Defenders should hunt for the agent tradecraft and the exposed operator infrastructure that Group-IB describes.</description>
+    </item>    <item>
       <title>Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data</title>
       <link>https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-01-aws-continuum-agent-skill-and-mcp-security.html</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>AWS announced on 2026-12-01 three new capabilities in AWS Continuum, its autonomous security service, covering malicious open source packages, production threats, and discovery of AI agents. Continuum for software supply chain checks for and blocks malicious open source packages, agent skills, and MCP servers before they are inserted into code or an AI agent, and AWS said Amazon has contributed more than 195,000 malicious package reports to the Open Source Security Foundation Malicious Packages database. Security teams should vet packages, agent skills, and MCP servers before installation and keep an inventory of agents across AWS, Microsoft Azure, and Google Cloud.</description>
-    </item>    <item>
-      <title>Canada Detects AI Enabled Intrusion on Government Networks and May Take Public Sites Offline</title>
-      <link>https://llm-threatintel.com/posts/2026-12-01-canada-detects-ai-enabled-cyber-intrusion.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-01-canada-detects-ai-enabled-cyber-intrusion.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Canadian government detected unauthorized activity on its digital networks in recent weeks by hackers who appear to be using AI enabled tools, the Office of the Chief Information Officer said, as reported by Reuters on 2026-12-01. Some public facing web pages may be taken offline temporarily as a precaution while security patches are applied, and affected individuals and organizations will be notified as quickly as possible. The Canadian Centre for Cyber Security said attackers are increasingly using automated and AI enabled tools that can link and repeat stages of an attack across many targets, accelerating exploitation of known vulnerabilities.</description>
-    </item>    <item>
-      <title>Salt Labs Shows MCP OAuth Flaws Could Enable One Click Account Takeovers at Three Major Online Services</title>
-      <link>https://llm-threatintel.com/posts/2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-01-salt-labs-mcp-oauth-one-click-account-takeover.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Salt Security's Salt Labs team reported on 2026-12-01 that MCP servers at three major online services could have let an attacker take over user accounts through one malicious link. Open OAuth Dynamic Client Registration let an attacker insert their own application into each service's real sign in flow, and a different second weakness at each service turned that registration into account access. Defenders running MCP servers should turn off open registration, validate redirect URIs by exact match, and tie consent to the specific application that requested it.</description>
     </item>
   </channel>
 </rss>
