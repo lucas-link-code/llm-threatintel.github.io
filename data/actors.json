@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7255,6 +7255,26 @@
       ],
       "description": "Zscaler ThreatLabz described a Chinese speaking actor running the Cairn agentic offensive framework with Claude Code and the non public DeepSeek-Flash-Cyber model to attack more than 50 organizations, including government, cryptocurrency, aviation, and religion targets in Taiwan and Southeast Asia. The actor combined web application exploitation, including a zero day, with AI assisted malware and exploit development and hid origin traffic behind residential proxies and Tor.",
       "attribution": "China (not attributed to a named group)"
+    },
+    {
+      "id": "ai-hulud",
+      "names": [
+        "AI Hulud",
+        "Shai-Hulud variant"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "GitHub repositories accessed with stolen tokens",
+        "Victim GitHub Actions pipelines via an injected delivery Action"
+      ],
+      "ttps": [
+        "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
+        "T1546 - Event Triggered Execution"
+      ],
+      "description": "AI Hulud is a variant of the Shai-Hulud worm family that AIR Research Lab reported in December 2026. It steals GitHub tokens, uses them to plant agent configuration files for Claude Code, Gemini CLI, Cursor and VS Code into repositories, and installs its own delivery Action inside victim accounts. The loader it triggers is a 7 MB credential stealer. The operator registered its domains on 26 August and escalated with a burst of 345 repositories in 44 minutes on the night of 7 December.",
+      "attribution": "Unattributed. AIR Research Lab named the campaign but did not attribute it to a specific actor."
     }
   ]
 }

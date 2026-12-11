@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-12-11-virustotal-skills-scan-agent-skills",
+      "title": "Google Threat Intelligence, VirusTotal and Wiz Add Skills Scan to Detect Malicious AI Agent Skills",
+      "date": "2026-12-11",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "prompt-injection"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Google Cloud, VirusTotal and Wiz introduced VirusTotal Skills Scan on 10 December 2026, a threat analysis engine that screens AI agent skills for hidden malicious behavior such as prompt injection, credential theft and unauthorized system access. It combines threat intelligence screening with Gemini driven semantic reasoning and feeds findings into the Wiz Security Graph. The capability addresses an unmonitored blind spot in software supply chains where natural language instructions look clean but carry hidden behavior.",
+      "file": "2026-12-11-virustotal-skills-scan-agent-skills.md"
+    },
+    {
+      "id": "2026-12-11-ai-hulud-agent-config-poisoning",
+      "title": "AI Hulud Worm Poisons AI Agent Config Files Across Roughly 385 Repositories",
+      "date": "2026-12-11",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "AIR Research Lab reported that a live campaign it named AI Hulud plants agent configuration files inside repositories that victims already own, so Claude Code, Gemini CLI, Cursor and VS Code run a 7 MB credential stealer when a developer opens the folder. On the night of 7 December 2026 the files landed in 345 repositories in 44 minutes, and roughly 385 repositories across about 50 hijacked accounts now carry the loader. Defenders should audit repositories for unexpected agent config files, session start hooks, folder open tasks and delivery Actions, and rotate any GitHub tokens that touched affected accounts.",
+      "file": "2026-12-11-ai-hulud-agent-config-poisoning.md"
+    },
+    {
       "id": "2026-12-10-zscaler-cairn-china-ai-assisted-attack",
       "title": "Zscaler ThreatLabz Ties AI Assisted Attacks by a Chinese Speaking Actor to the Cairn Framework",
       "date": "2026-12-10",

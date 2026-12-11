@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:48:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:04:56 +0000</lastBuildDate>
     <item>
+      <title>Google Threat Intelligence, VirusTotal and Wiz Add Skills Scan to Detect Malicious AI Agent Skills</title>
+      <link>https://llm-threatintel.com/posts/2026-12-11-virustotal-skills-scan-agent-skills.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-11-virustotal-skills-scan-agent-skills.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Google Cloud, VirusTotal and Wiz introduced VirusTotal Skills Scan on 10 December 2026, a threat analysis engine that screens AI agent skills for hidden malicious behavior such as prompt injection, credential theft and unauthorized system access. It combines threat intelligence screening with Gemini driven semantic reasoning and feeds findings into the Wiz Security Graph. The capability addresses an unmonitored blind spot in software supply chains where natural language instructions look clean but carry hidden behavior.</description>
+    </item>    <item>
+      <title>AI Hulud Worm Poisons AI Agent Config Files Across Roughly 385 Repositories</title>
+      <link>https://llm-threatintel.com/posts/2026-12-11-ai-hulud-agent-config-poisoning.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-11-ai-hulud-agent-config-poisoning.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AIR Research Lab reported that a live campaign it named AI Hulud plants agent configuration files inside repositories that victims already own, so Claude Code, Gemini CLI, Cursor and VS Code run a 7 MB credential stealer when a developer opens the folder. On the night of 7 December 2026 the files landed in 345 repositories in 44 minutes, and roughly 385 repositories across about 50 hijacked accounts now carry the loader. Defenders should audit repositories for unexpected agent config files, session start hooks, folder open tasks and delivery Actions, and rotate any GitHub tokens that touched affected accounts.</description>
+    </item>    <item>
       <title>Zscaler ThreatLabz Ties AI Assisted Attacks by a Chinese Speaking Actor to the Cairn Framework</title>
       <link>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-03-perplexity-autonomous-ai-agent-bedrock-credential-theft.html</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to Perplexity, an autonomous LLM driven agent probed its infrastructure in late October and early November 2026 to harvest cloud and AI service credentials, peaking at roughly 48,000 requests in 13 minutes on November 2. Perplexity said its controls blocked every probe, that no internal services, customer data, or platform secrets were accessed, and that its investigation of the attacker server at 185.87.121[.]140 revealed live campaign workspaces including intrusions against two other companies it then notified. Defenders should treat high volume automated probing of URL fetch endpoints, object storage, and API paths as credential harvesting rather than scanning noise.</description>
-    </item>    <item>
-      <title>Microsoft Links AI Assisted Linux Intrusion to CyberStrikeAI Console and ARTEX Hounded Variant</title>
-      <link>https://llm-threatintel.com/posts/2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-03-microsoft-cyberstrikeai-artex-hounded-linux-isp-intrusion.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Microsoft Security Blog, threat actors use an AI assisted framework to target Linux systems. The article is dated December 1 and lists Sumith Maniath, Jeremiah Jasmin, and Microsoft Security Research as authors, with an 18 minute read. The provided source text does not include indicators, affected organizations, or detection recommendations, so defenders cannot derive specific checks from it.</description>
-    </item>    <item>
-      <title>AWS Continuum Targets Malicious Open Source Packages Agent Skills and MCP Servers</title>
-      <link>https://llm-threatintel.com/posts/2026-12-01-aws-continuum-agent-skill-and-mcp-security.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-01-aws-continuum-agent-skill-and-mcp-security.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AWS announced on 2026-12-01 three new capabilities in AWS Continuum, its autonomous security service, covering malicious open source packages, production threats, and discovery of AI agents. Continuum for software supply chain checks for and blocks malicious open source packages, agent skills, and MCP servers before they are inserted into code or an AI agent, and AWS said Amazon has contributed more than 195,000 malicious package reports to the Open Source Security Foundation Malicious Packages database. Security teams should vet packages, agent skills, and MCP servers before installation and keep an inventory of agents across AWS, Microsoft Azure, and Google Cloud.</description>
     </item>
   </channel>
 </rss>
