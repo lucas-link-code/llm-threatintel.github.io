@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details",
+      "title": "CrowdStrike Details VAPOR PANDA ARTEX Campaign at About 290 Organizations in Nearly 60 Countries",
+      "date": "2026-12-12",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "nation-state",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "CrowdStrike Intelligence reported that the China nexus adversary VAPOR PANDA used the ARTEX agentic offensive framework against approximately 290 organizations in almost 60 countries and territories, and that one operator likely directed the campaign with about 200 short Chinese language prompts. CrowdStrike reported that a single 11 minute password spray locked 129 of 135 accounts at one organization and that ARTEX instances made at least 357,953 LLM calls across 9,068 agent sessions. Defenders should focus on identity containment, endpoint coverage, and anomaly bursts such as mass lockouts and clusters of new web shells, according to CrowdStrike.",
+      "file": "2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details.md"
+    },
+    {
       "id": "2026-12-11-virustotal-skills-scan-agent-skills",
       "title": "Google Threat Intelligence, VirusTotal and Wiz Add Skills Scan to Detect Malicious AI Agent Skills",
       "date": "2026-12-11",

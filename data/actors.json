@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7275,6 +7275,34 @@
       ],
       "description": "AI Hulud is a variant of the Shai-Hulud worm family that AIR Research Lab reported in December 2026. It steals GitHub tokens, uses them to plant agent configuration files for Claude Code, Gemini CLI, Cursor and VS Code into repositories, and installs its own delivery Action inside victim accounts. The loader it triggers is a 7 MB credential stealer. The operator registered its domains on 26 August and escalated with a burst of 345 repositories in 44 minutes on the night of 7 December.",
       "attribution": "Unattributed. AIR Research Lab named the campaign but did not attribute it to a specific actor."
+    },
+    {
+      "id": "vapor-panda",
+      "names": [
+        "VAPOR PANDA"
+      ],
+      "type": "nation_state_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "ARTEX agentic offensive framework"
+      ],
+      "ttps": [
+        "Password spraying",
+        "Exploitation of internet facing applications",
+        "Phishing for credentials and tokens",
+        "SAML response harvesting from SSO debug logs",
+        "Golden ticket forgery",
+        "Kerberos ticket forgery for Seamless SSO",
+        "Blind XXE exploitation against Oracle WebLogic",
+        "Microsoft 365 device code phishing",
+        "Cloud control plane access",
+        "Web shell deployment",
+        "Use of Cobalt Strike",
+        "Deployment of BLOODALCHEMY, Pressgang, and Graphode"
+      ],
+      "description": "CrowdStrike Intelligence tracks VAPOR PANDA as a China nexus adversary. According to CrowdStrike, since October 2026 the adversary has used ARTEX against approximately 290 organizations in almost 60 countries and territories, re engaged earlier victims, and added phishing, identity layer theft, and new malware families. CrowdStrike assessed that a single operator likely directed the campaign through about 200 short Chinese language prompts while ARTEX agents ran thousands of sessions in parallel.",
+      "attribution": "CrowdStrike Intelligence attributes the campaign to VAPOR PANDA, a China nexus adversary"
     }
   ]
 }
