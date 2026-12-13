@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7433,6 +7433,60 @@
       "first_seen": "2026-12-11",
       "source": "AIR Research Lab",
       "campaign": "ai-hulud-agent-config-poisoning",
+      "status": "active"
+    },
+    {
+      "value": "adoptionsanjose.com",
+      "type": "domain",
+      "context": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
+      "first_seen": "2026-12-13",
+      "source": "Socket",
+      "campaign": "socket-zotero-mcp-server-compromise",
+      "status": "active"
+    },
+    {
+      "value": "x132v.com",
+      "type": "domain",
+      "context": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
+      "first_seen": "2026-12-13",
+      "source": "Socket",
+      "campaign": "socket-zotero-mcp-server-compromise",
+      "status": "active"
+    },
+    {
+      "value": "438955bc",
+      "type": "hash",
+      "context": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
+      "first_seen": "2026-12-13",
+      "source": "Socket",
+      "campaign": "socket-zotero-mcp-server-compromise",
+      "status": "active"
+    },
+    {
+      "value": "5ee06c5e",
+      "type": "hash",
+      "context": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
+      "first_seen": "2026-12-13",
+      "source": "Socket",
+      "campaign": "socket-zotero-mcp-server-compromise",
+      "status": "active"
+    },
+    {
+      "value": "pypi:zotero-mcp-server@0.18.1",
+      "type": "package",
+      "context": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
+      "first_seen": "2026-12-13",
+      "source": "Socket",
+      "campaign": "socket-zotero-mcp-server-compromise",
+      "status": "active"
+    },
+    {
+      "value": "pypi:zotero-mcp-server@0.18.2",
+      "type": "package",
+      "context": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
+      "first_seen": "2026-12-13",
+      "source": "Socket",
+      "campaign": "socket-zotero-mcp-server-compromise",
       "status": "active"
     }
   ]

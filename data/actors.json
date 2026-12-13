@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -2556,7 +2556,8 @@
         "MSI installer",
         "Canon and Stardock signed binaries",
         "Bing click tracking redirect",
-        "Compromised South American retailer site"
+        "Compromised South American retailer site",
+        "PyPI package zotero-mcp-server malicious release"
       ],
       "ttps": [
         "T1598.003 - Spearphishing Link",
@@ -2615,7 +2616,9 @@
         "T1046 - Network Service Scanning",
         "T1018 - Remote System Discovery",
         "T1204 - User Execution",
-        "T1566 - Phishing"
+        "T1566 - Phishing",
+        "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
+        "T1071.001 - Application Layer Protocol: Web Protocols"
       ],
       "description": "An unknown threat actor that operated with human guided LLM assistance across three successive compromises of Apereo CAS. CrowdStrike observed the actor adapt to each environment in real time, respond within seconds, and reverse engineer a proprietary encryption class in under six minutes using only tools already present on the host. Language artifacts suggest a Turkish speaking operator, but the activity time frame indicates a time zone between UTC+7 and UTC+10 or UTC-8 to UTC-6, with work on Monday, Friday, and Sunday outside standard Turkish business hours. Follow on activity was consistent with initial access broker operations that pre position access for later ransomware attacks.",
       "attribution": "Unattributed; exploitation appears widespread but no specific actor attribution available"

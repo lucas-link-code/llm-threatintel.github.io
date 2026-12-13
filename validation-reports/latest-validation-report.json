@@ -1,8 +1,8 @@
 {
-  "commit_sha": "1fe4aaeaaaeb73f207c26ee4d2d33d6e4be3b677",
+  "commit_sha": "23762cd3f2943d66a61857a7bd6aff55948cfd8a",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-12T17:47:17+00:00",
-  "hard_failures": 0,
+  "generated_at_utc": "2026-12-13T17:06:34+00:00",
+  "hard_failures": 2,
   "issues": [
     {
       "code": "post-excerpt-long",
@@ -37,6 +37,22 @@
       "severity": "warn"
     },
     {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "generic hash IOC must be 32, 40, or 64 hex chars: 438955bc",
+      "recommendation": "",
+      "record_id": "828",
+      "severity": "fail"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "generic hash IOC must be 32, 40, or 64 hex chars: 5ee06c5e",
+      "recommendation": "",
+      "record_id": "829",
+      "severity": "fail"
+    },
+    {
       "code": "evidence-source-review-required",
       "file": "posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md",
       "message": "no source URL was accessible; manual review or alternate evidence is required",
@@ -48,20 +64,20 @@
   "mode": "full",
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
-  "overall_result": "pass",
+  "overall_result": "fail",
   "reports_checked": 2,
   "reports_newly_validated": 1,
-  "reports_skipped": 447,
+  "reports_skipped": 448,
   "review_required": 1,
   "source_urls_checked": 2,
   "state_updates": 1,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+      "final_url": "https://socket.dev/blog/zotero-mcp-compromise",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+      "url": "https://socket.dev/blog/zotero-mcp-compromise"
     },
     {
       "error": "HTTP Error 403: Forbidden",

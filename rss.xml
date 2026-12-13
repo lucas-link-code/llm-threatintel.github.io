@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:06:32 +0000</lastBuildDate>
     <item>
+      <title>Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware</title>
+      <link>https://llm-threatintel.com/posts/2026-12-13-socket-zotero-mcp-server-compromise.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-13-socket-zotero-mcp-server-compromise.html</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to Socket, malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI through a developer compromise of the maintainer GitHub repository and release workflow, shipping a concealed downloader that fetches native malware for Windows or macOS. Socket reported that the community package has more than 10,000 downloads per week and connects AI assistants to Zotero research libraries. Socket reported that its AI Scanner detected the release in less than a minute and that dynamic analysis showed both payloads failed to run, but the source states this does not make the release safe; defenders should inventory installs, review the CLI invocations that trigger staging, and monitor DNS and network traffic from MCP server processes.</description>
+    </item>    <item>
       <title>CrowdStrike Details VAPOR PANDA ARTEX Campaign at About 290 Organizations in Nearly 60 Countries</title>
       <link>https://llm-threatintel.com/posts/2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-04-cato-releak-zero-click-copilot-copilot-data-theft.html</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Cato AI Labs developed three zero click attack chains, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot and can extract confidential information from internal emails without any action by the target, according to [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/). Each chain relies on a malicious email that stays unread until Copilot retrieves it while answering a legitimate user request. Microsoft patched all three paths on September 17, November 11, and November 15, 2026.</description>
-    </item>    <item>
-      <title>Cyera Phantom Injection Hides Prompt Instructions Inside Open Weight Model Weights</title>
-      <link>https://llm-threatintel.com/posts/2026-12-04-cyera-phantom-injection-model-weights.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-04-cyera-phantom-injection-model-weights.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cyera reported that its researchers reprogrammed 18 quiet neurons in the first layer of the Qwen3-8B open weight model so the model reads an instruction that was never in its prompt, an effect matching a prompt injection placed in an AGENTS.md or CLAUDE.md file. The change covers about 0.003 percent of the model and fires only when a trigger word appears, so logging or scanning the prompt finds nothing, according to [cyera.com](https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights). Defenders who run open weight models inside coding agents should compare downloaded weights against the original release before use.</description>
     </item>
   </channel>
 </rss>
