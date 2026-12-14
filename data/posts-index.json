@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "id": "2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass",
+      "title": "Palo Alto Networks Reconstructs rapidworker1 Campaign That Hid a GCleaner Trojan Behind 104 ClawHub AI Skills",
+      "date": "2026-12-14",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malicious-tool",
+        "shadow-ai"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Palo Alto Networks, the rapidworker1 campaign published 104 working AI skills on the ClawHub marketplace between October 21 and 23, 2026 while hiding a first stage Trojan in an external password protected ZIP. Palo Alto Networks reported that every skill pointed users to an optional Windows companion app on GitHub that delivered toolkit.exe, a GCleaner pay per install Trojan, and that all 104 skills were still live a month later even after GitHub removed the attacker account. Defenders should treat any skill download or companion installer as untrusted.",
+      "file": "2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass.md"
+    },
+    {
       "id": "2026-12-13-socket-zotero-mcp-server-compromise",
       "title": "Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware",
       "date": "2026-12-13",

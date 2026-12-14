@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7306,6 +7306,25 @@
       ],
       "description": "CrowdStrike Intelligence tracks VAPOR PANDA as a China nexus adversary. According to CrowdStrike, since October 2026 the adversary has used ARTEX against approximately 290 organizations in almost 60 countries and territories, re engaged earlier victims, and added phishing, identity layer theft, and new malware families. CrowdStrike assessed that a single operator likely directed the campaign through about 200 short Chinese language prompts while ARTEX agents ran thousands of sessions in parallel.",
       "attribution": "CrowdStrike Intelligence attributes the campaign to VAPOR PANDA, a China nexus adversary"
+    },
+    {
+      "id": "rapidworker1",
+      "names": [
+        "rapidworker1"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "ClawHub AI skill marketplace",
+        "GitHub hosted password protected ZIP (multitool.zip)"
+      ],
+      "ttps": [
+        "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
+        "T1204.002 - User Execution: Malicious File"
+      ],
+      "description": "A threat actor that operated the ClawHub account rapidworker1 and published 104 functional AI skills for small businesses between October 21 and 23, 2026. Each skill directed users to an optional Windows companion app hosted on GitHub, a Trojan that installed the GCleaner distributed toolkit.exe first stage payload. The actor used polite social engineering and password protected external archives to bypass automated marketplace scanners, and retained control of the ClawHub publisher account after GitHub removed its repository and account.",
+      "attribution": "Unattributed, tracked by Palo Alto Networks via the ClawHub publisher account name"
     }
   ]
 }
