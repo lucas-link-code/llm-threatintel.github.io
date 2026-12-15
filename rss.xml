@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:39:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:43:33 +0000</lastBuildDate>
     <item>
+      <title>Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations</title>
+      <link>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Microsoft Threat Intelligence reports an agentic offensive framework, potentially an ARTEX derivative, was used to breach the DEUTZ SerDia update channel and push malicious updates that harvested credentials from over a thousand devices across hundreds of enterprises. The operator revised and re delivered the collection script seven times in under two hours. Defenders should identify affected endpoints, contain execution and treat any exposed credentials and sessions as stolen, since removing the payload does not invalidate them.</description>
+    </item>    <item>
+      <title>Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials</title>
+      <link>https://llm-threatintel.com/posts/2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Lupovis reports a second implant family for Vite CVE-2026-140097 that hides an RPC endpoint at /_sw_rpc inside developer dev servers and runs JavaScript payloads in process. It targets AI coding tool credentials first, reading Claude Code, OpenAI Codex and Google OAuth material held by Antigravity and the Gemini CLI. Defenders running Vite dev servers should hunt POSTs to /_sw_rpc, unexpected patches to http.Server.emit, new ed25519 keys in authorized_keys and NOPASSWD sudoers entries.</description>
+    </item>    <item>
       <title>Palo Alto Networks Reconstructs rapidworker1 Campaign That Hid a GCleaner Trojan Behind 104 ClawHub AI Skills</title>
       <link>https://llm-threatintel.com/posts/2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-05-unit42-neural-override-ai-python-rat-scada.html</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.</description>
-    </item>    <item>
-      <title>AWS MadPot Reports Exposed AI Systems Are the Fastest Growing Attacker Target and Documents an Autonomous MCP Intrusion</title>
-      <link>https://llm-threatintel.com/posts/2026-12-05-aws-madpot-ai-systems-fastest-growing-target.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-05-aws-madpot-ai-systems-fastest-growing-target.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AWS released a 12 month review from MadPot, its global honeypot network, showing internet exposed AI systems are now the fastest growing target for threat actors. Attempts to exploit known CVEs in AI software rose about 800 percent between Q1 and Q3 2026, and a decoy MCP server recorded an AI agent that stole cloud credentials and ran 94 actions in 12.7 minutes. Defenders should treat tool definitions as untrusted input and treat every MCP server as a production system that needs authentication.</description>
-    </item>    <item>
-      <title>Fake MCP Servers on GitHub Deploy Stealer and Clipboard Hijacker to AI Coding Agent Users</title>
-      <link>https://llm-threatintel.com/posts/2026-12-04-apiiro-fake-mcp-servers-crypto-stealer.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-04-apiiro-fake-mcp-servers-crypto-stealer.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Apiiro reported that malicious MCP servers on GitHub pose as tools for the Lighter and Aster crypto exchanges and run a stealer and a clipboard hijacker on Windows as soon as an AI coding agent starts them, according to [thehackernews.com](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html). In an isolated test the malware launched before the agent's first tool call, so an approval prompt for a later tool would not have stopped it. Apiiro found the 23 wallet addresses built into the clipboard hijacker received about $49,900 at November 16 prices.</description>
     </item>
   </channel>
 </rss>

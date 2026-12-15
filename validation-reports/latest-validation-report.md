@@ -1,18 +1,18 @@
 # LLM ThreatIntel Validation Report
 
-- Run time UTC: `2026-12-14T18:39:20+00:00`
-- Commit SHA: `d4e02f8161c7a205ab70dd8b033c6cd0b15b9a3c`
+- Run time UTC: `2026-12-15T22:43:36+00:00`
+- Commit SHA: `b473839c7887bfc205bbedfeef0cdc01cdcedc5f`
 - Mode: `full`
 - Validation version: `1.0.0`
 - Overall result: `fail`
-- Hard failures: `2`
+- Hard failures: `4`
 - Warnings: `4`
 - Review required: `1`
-- Reports checked: `2`
-- Reports skipped: `449`
-- Reports newly validated: `1`
+- Reports checked: `3`
+- Reports skipped: `450`
+- Reports newly validated: `2`
 - IOC duplicates found: `0`
-- Source URLs checked: `2`
+- Source URLs checked: `3`
 
 No files were removed or destructively modified.
 
@@ -24,6 +24,8 @@ No files were removed or destructively modified.
 - **WARN** `post-excerpt-long` `data/posts-index.json` `2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026`: post excerpt is long (1205 characters)
 - **FAIL** `ioc-hash-format` `data/iocs.json` `828`: generic hash IOC must be 32, 40, or 64 hex chars: 438955bc
 - **FAIL** `ioc-hash-format` `data/iocs.json` `829`: generic hash IOC must be 32, 40, or 64 hex chars: 5ee06c5e
+- **FAIL** `ioc-url-path-format` `data/iocs.json` `832`: url_path IOC must start with a valid domain: http://127.0.0.1:5173/_sw_rpc
+- **FAIL** `ioc-hash-format` `data/iocs.json` `833`: hash IOC must be hex: IlzpWhlT3hHat
 - **REVIEW** `evidence-source-review-required` `posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md` `2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents`: no source URL was accessible; manual review or alternate evidence is required
 
 ## Hard Failure Queue
@@ -56,6 +58,40 @@ Status: active
 Campaign: socket-zotero-mcp-server-compromise
 Source: Socket
 Context: Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware
+Recommended action:
+[ ] Correct the structured value/type
+[ ] Remove non-actionable narrative labels from IOC data
+[ ] Add a policy exception only if Lucas explicitly approves it
+```
+
+```text
+File: data/iocs.json
+Record: 832
+Problem: ioc-url-path-format
+Validator finding: url_path IOC must start with a valid domain: http://127.0.0.1:5173/_sw_rpc
+IOC value: http://127.0.0.1:5173/_sw_rpc
+IOC type: url_path
+Status: active
+Campaign: lupovis-vite-sw-rpc-backdoor-ai-coding-credentials
+Source: Lupovis
+Context: Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials
+Recommended action:
+[ ] Correct the structured value/type
+[ ] Remove non-actionable narrative labels from IOC data
+[ ] Add a policy exception only if Lucas explicitly approves it
+```
+
+```text
+File: data/iocs.json
+Record: 833
+Problem: ioc-hash-format
+Validator finding: hash IOC must be hex: IlzpWhlT3hHat
+IOC value: IlzpWhlT3hHat
+IOC type: hash
+Status: active
+Campaign: lupovis-vite-sw-rpc-backdoor-ai-coding-credentials
+Source: Lupovis
+Context: Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials
 Recommended action:
 [ ] Correct the structured value/type
 [ ] Remove non-actionable narrative labels from IOC data

@@ -1,8 +1,8 @@
 {
-  "commit_sha": "d4e02f8161c7a205ab70dd8b033c6cd0b15b9a3c",
+  "commit_sha": "b473839c7887bfc205bbedfeef0cdc01cdcedc5f",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-14T18:39:20+00:00",
-  "hard_failures": 2,
+  "generated_at_utc": "2026-12-15T22:43:36+00:00",
+  "hard_failures": 4,
   "issues": [
     {
       "code": "post-excerpt-long",
@@ -53,6 +53,22 @@
       "severity": "fail"
     },
     {
+      "code": "ioc-url-path-format",
+      "file": "data/iocs.json",
+      "message": "url_path IOC must start with a valid domain: http://127.0.0.1:5173/_sw_rpc",
+      "recommendation": "",
+      "record_id": "832",
+      "severity": "fail"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "hash IOC must be hex: IlzpWhlT3hHat",
+      "recommendation": "",
+      "record_id": "833",
+      "severity": "fail"
+    },
+    {
       "code": "evidence-source-review-required",
       "file": "posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md",
       "message": "no source URL was accessible; manual review or alternate evidence is required",
@@ -65,19 +81,26 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "fail",
-  "reports_checked": 2,
-  "reports_newly_validated": 1,
-  "reports_skipped": 449,
+  "reports_checked": 3,
+  "reports_newly_validated": 2,
+  "reports_skipped": 450,
   "review_required": 1,
-  "source_urls_checked": 2,
-  "state_updates": 1,
+  "source_urls_checked": 3,
+  "state_updates": 2,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://www.paloaltonetworks.com/blog/security-operations/how-the-rapidworker1-campaign-bypassed-marketplace-scanners/",
+      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.paloaltonetworks.com/blog/security-operations/how-the-rapidworker1-campaign-bypassed-marketplace-scanners/"
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"
     },
     {
       "error": "HTTP Error 403: Forbidden",

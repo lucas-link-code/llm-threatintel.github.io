@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7487,6 +7487,96 @@
       "first_seen": "2026-12-13",
       "source": "Socket",
       "campaign": "socket-zotero-mcp-server-compromise",
+      "status": "active"
+    },
+    {
+      "value": "http://127.0.0.1:5173/_sw_rpc",
+      "type": "url_path",
+      "context": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "first_seen": "2026-12-15",
+      "source": "Lupovis",
+      "campaign": "lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "status": "active"
+    },
+    {
+      "value": "IlzpWhlT3hHat",
+      "type": "hash",
+      "context": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "first_seen": "2026-12-15",
+      "source": "Lupovis",
+      "campaign": "lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "status": "active"
+    },
+    {
+      "value": "GHSA-p4f5-76q4-ffq7",
+      "type": "package",
+      "context": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "first_seen": "2026-12-15",
+      "source": "Lupovis",
+      "campaign": "lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "status": "active"
+    },
+    {
+      "value": "app_EMoamEEZ73f0CkXaXp7hrann",
+      "type": "package",
+      "context": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "first_seen": "2026-12-15",
+      "source": "Lupovis",
+      "campaign": "lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "status": "active"
+    },
+    {
+      "value": "vite",
+      "type": "package",
+      "context": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "first_seen": "2026-12-15",
+      "source": "Lupovis",
+      "campaign": "lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "status": "active"
+    },
+    {
+      "value": "vite-plus",
+      "type": "package",
+      "context": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "first_seen": "2026-12-15",
+      "source": "Lupovis",
+      "campaign": "lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "status": "active"
+    },
+    {
+      "value": "deutz-diagnose.de",
+      "type": "domain",
+      "context": "Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations",
+      "first_seen": "2026-12-15",
+      "source": "Microsoft Security Blog",
+      "campaign": "microsoft-deutz-serdia-agentic-supply-chain",
+      "status": "active"
+    },
+    {
+      "value": "serdia.deutz.com",
+      "type": "domain",
+      "context": "Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations",
+      "first_seen": "2026-12-15",
+      "source": "Microsoft Security Blog",
+      "campaign": "microsoft-deutz-serdia-agentic-supply-chain",
+      "status": "active"
+    },
+    {
+      "value": "deutz.com",
+      "type": "domain",
+      "context": "Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations",
+      "first_seen": "2026-12-15",
+      "source": "Microsoft Security Blog",
+      "campaign": "microsoft-deutz-serdia-agentic-supply-chain",
+      "status": "active"
+    },
+    {
+      "value": "https://deutz-diagnose.de/Update-Server/Deutz/scripts/GetContentListWildcard.php",
+      "type": "url_path",
+      "context": "Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations",
+      "first_seen": "2026-12-15",
+      "source": "Microsoft Security Blog",
+      "campaign": "microsoft-deutz-serdia-agentic-supply-chain",
       "status": "active"
     }
   ]

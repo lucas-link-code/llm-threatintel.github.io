@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7325,6 +7325,50 @@
       ],
       "description": "A threat actor that operated the ClawHub account rapidworker1 and published 104 functional AI skills for small businesses between October 21 and 23, 2026. Each skill directed users to an optional Windows companion app hosted on GitHub, a Trojan that installed the GCleaner distributed toolkit.exe first stage payload. The actor used polite social engineering and password protected external archives to bypass automated marketplace scanners, and retained control of the ClawHub publisher account after GitHub removed its repository and account.",
       "attribution": "Unattributed, tracked by Palo Alto Networks via the ClawHub publisher account name"
+    },
+    {
+      "id": "unknown-sw-rpc-vite-operator",
+      "names": [
+        "Unknown /_sw_rpc Vite operator"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Exploitation of Vite dev server CVE-2026-140097",
+        "48 relay addresses on 39 networks in 20 countries"
+      ],
+      "ttps": [
+        "T1190 - Exploit Public-Facing Application",
+        "T1059.007 - Command and Scripting Interpreter: JavaScript",
+        "T1059.004 - Command and Scripting Interpreter: Unix Shell",
+        "T1505 - Server Software Component",
+        "T1548.003 - Abuse Elevation Control Mechanism: Sudo and Sudo Caching",
+        "T1611 - Escape to Host",
+        "T1098.004 - Account Manipulation: SSH Authorized Keys",
+        "T1552.001 - Unsecured Credentials: Credentials In Files",
+        "T1555.001 - Credentials from Password Stores: Keychain"
+      ],
+      "description": "An unattributed operator running a second implant family for Vite CVE-2026-140097. It installs a hidden RPC endpoint at /_sw_rpc inside the dev server, steals AI coding tool credentials including Claude Code, Codex and Google OAuth tokens, escalates through sudo or the Docker socket, and returns results over the same HTTP response without an outbound callback. Its earlier sibling on the same bug names itself LILITH_VITE_V3.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "unknown-deutz-updater-operator",
+      "names": [
+        "Unknown DEUTZ updater operator"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Compromised DEUTZ SerDia update channel"
+      ],
+      "ttps": [
+        "T1195.002 - Compromise Software Supply Chain",
+        "T1552.001 - Unsecured Credentials: Credentials In Files"
+      ],
+      "description": "An unattributed operator that breached the DEUTZ SerDia update hosting service and used an agentic offensive framework to iteratively author and re deliver credential collection scripts through the trusted updater, impacting over a thousand devices across hundreds of enterprises.",
+      "attribution": "Unattributed; suspected use of an agentic offensive framework, potentially an ARTEX derivative"
     }
   ]
 }

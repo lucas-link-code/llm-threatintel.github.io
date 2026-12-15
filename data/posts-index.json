@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-12-15-microsoft-deutz-serdia-agentic-supply-chain",
+      "title": "Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations",
+      "date": "2026-12-15",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Microsoft Threat Intelligence reports an agentic offensive framework, potentially an ARTEX derivative, was used to breach the DEUTZ SerDia update channel and push malicious updates that harvested credentials from over a thousand devices across hundreds of enterprises. The operator revised and re delivered the collection script seven times in under two hours. Defenders should identify affected endpoints, contain execution and treat any exposed credentials and sessions as stolen, since removing the payload does not invalidate them.",
+      "file": "2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.md"
+    },
+    {
+      "id": "2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials",
+      "title": "Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials",
+      "date": "2026-12-15",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Lupovis reports a second implant family for Vite CVE-2026-140097 that hides an RPC endpoint at /_sw_rpc inside developer dev servers and runs JavaScript payloads in process. It targets AI coding tool credentials first, reading Claude Code, OpenAI Codex and Google OAuth material held by Antigravity and the Gemini CLI. Defenders running Vite dev servers should hunt POSTs to /_sw_rpc, unexpected patches to http.Server.emit, new ed25519 keys in authorized_keys and NOPASSWD sudoers entries.",
+      "file": "2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials.md"
+    },
+    {
       "id": "2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass",
       "title": "Palo Alto Networks Reconstructs rapidworker1 Campaign That Hid a GCleaner Trojan Behind 104 ClawHub AI Skills",
       "date": "2026-12-14",
