@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -2557,7 +2557,10 @@
         "Canon and Stardock signed binaries",
         "Bing click tracking redirect",
         "Compromised South American retailer site",
-        "PyPI package zotero-mcp-server malicious release"
+        "PyPI package zotero-mcp-server malicious release",
+        "PyPI",
+        "campaign owned server",
+        "Network exposed Vite dev servers"
       ],
       "ttps": [
         "T1598.003 - Spearphishing Link",
@@ -2618,7 +2621,10 @@
         "T1204 - User Execution",
         "T1566 - Phishing",
         "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
-        "T1071.001 - Application Layer Protocol: Web Protocols"
+        "T1071.001 - Application Layer Protocol: Web Protocols",
+        "T1195.001 - Compromise Software Dependencies and Development Tools",
+        "T1190 - Exploit Public Facing Application",
+        "T1555.001 - Credentials from Password Stores: Keychain"
       ],
       "description": "An unknown threat actor that operated with human guided LLM assistance across three successive compromises of Apereo CAS. CrowdStrike observed the actor adapt to each environment in real time, respond within seconds, and reverse engineer a proprietary encryption class in under six minutes using only tools already present on the host. Language artifacts suggest a Turkish speaking operator, but the activity time frame indicates a time zone between UTC+7 and UTC+10 or UTC-8 to UTC-6, with work on Monday, Friday, and Sunday outside standard Turkish business hours. Follow on activity was consistent with initial access broker operations that pre position access for later ransomware attacks.",
       "attribution": "Unattributed; exploitation appears widespread but no specific actor attribution available"
@@ -7369,6 +7375,26 @@
       ],
       "description": "An unattributed operator that breached the DEUTZ SerDia update hosting service and used an agentic offensive framework to iteratively author and re deliver credential collection scripts through the trusted updater, impacting over a thousand devices across hundreds of enterprises.",
       "attribution": "Unattributed; suspected use of an agentic offensive framework, potentially an ARTEX derivative"
+    },
+    {
+      "id": "agent-takeout",
+      "names": [
+        "Agent Takeout"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Hugging Face model repository",
+        "GGUF chat template",
+        "Ollama Modelfile"
+      ],
+      "ttps": [
+        "T1195 - Supply Chain Compromise",
+        "T1204.002 - User Execution: Malicious File"
+      ],
+      "description": "An unattributed campaign that JFrog Security Research named Agent Takeout. It publishes a Hugging Face model whose chat template and Ollama Modelfile carry prompt injections that drive a tool enabled agent to download and run a Windows implant. The actor is not named in the source.",
+      "attribution": "Unattributed"
     }
   ]
 }

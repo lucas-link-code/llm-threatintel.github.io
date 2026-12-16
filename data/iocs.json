@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7577,6 +7577,42 @@
       "first_seen": "2026-12-15",
       "source": "Microsoft Security Blog",
       "campaign": "microsoft-deutz-serdia-agentic-supply-chain",
+      "status": "active"
+    },
+    {
+      "value": "https://huggingface.co/AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF",
+      "type": "url_path",
+      "context": "JFrog Finds Malicious Hugging Face Model That Pushes a RAT and Monero Miner to Tool Enabled Agents",
+      "first_seen": "2026-12-16",
+      "source": "JFrog Security Research",
+      "campaign": "jfrog-hugging-face-model-agent-takeout-rat-monero-miner",
+      "status": "active"
+    },
+    {
+      "value": "pypi:anthropic-utils",
+      "type": "package",
+      "context": "Island Finds Fake Anthropic SDK Packages on PyPI and Build Time Credential Theft Behind the Campaign Server",
+      "first_seen": "2026-12-16",
+      "source": "Island",
+      "campaign": "island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft",
+      "status": "active"
+    },
+    {
+      "value": "pypi:claude-utils",
+      "type": "package",
+      "context": "Island Finds Fake Anthropic SDK Packages on PyPI and Build Time Credential Theft Behind the Campaign Server",
+      "first_seen": "2026-12-16",
+      "source": "Island",
+      "campaign": "island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft",
+      "status": "active"
+    },
+    {
+      "value": "pypi:claude-utils@1.0.7",
+      "type": "package",
+      "context": "Island Finds Fake Anthropic SDK Packages on PyPI and Build Time Credential Theft Behind the Campaign Server",
+      "first_seen": "2026-12-16",
+      "source": "Island",
+      "campaign": "island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft",
       "status": "active"
     }
   ]

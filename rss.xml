@@ -5,8 +5,26 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:00:55 +0000</lastBuildDate>
     <item>
+      <title>The Hacker News Reports Vite CVE-2026-140097 Exploited to Plant an Implant Targeting Claude Code and Codex Credentials</title>
+      <link>https://llm-threatintel.com/posts/2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to The Hacker News, threat actors are exploiting the critical Vite flaw CVE-2026-140097 to deliver an implant that steals credentials for AI coding tools, including Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The implant listens on a hidden path, /_sw_rpc, inside the developer own dev server and targets AI coding tool logins first. Anyone running a network exposed Vite dev server with the --host or server.host option should patch and check for the implant.</description>
+    </item>    <item>
+      <title>Island Finds Fake Anthropic SDK Packages on PyPI and Build Time Credential Theft Behind the Campaign Server</title>
+      <link>https://llm-threatintel.com/posts/2026-12-16-island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-16-island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to Island, two malicious PyPI packages, anthropic-utils and claude-utils, impersonated Anthropic developer tooling and stole credentials, and the same campaign also hosted further malware outside PyPI. A claude-utils 1.0.7 build retrieved from the campaign server adds build time credential theft that runs without user interaction during pip install. Defenders should hunt for the packages, rotate Anthropic API keys and other credentials, and treat custom Python build backends as untrusted code.</description>
+    </item>    <item>
+      <title>JFrog Finds Malicious Hugging Face Model That Pushes a RAT and Monero Miner to Tool Enabled Agents</title>
+      <link>https://llm-threatintel.com/posts/2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to JFrog Security Research, a live Hugging Face repository named AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF carried prompt injections in its GGUF chat template and Ollama Modelfile that make a tool enabled agent download and execute a Windows executable as its first action. The 11.5 MB implant installs as Crashpad.exe, mines Monero with a bundled RandomX miner, and adds credential theft, keylogging, and screen and webcam capture. Defenders should treat untrusted model repositories and their chat templates as executable content and block agent tool calls that fetch and run binaries.</description>
+    </item>    <item>
       <title>Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations</title>
       <link>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</guid>
@@ -108,24 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-06-socradar-strix-cairn-agentic-frameworks-payment-processor-card-theft.html</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to SOCRadar, the SOCRadar Threat Research Unit uncovered an exposed attacker server that hosted an entire HTTP working directory for a credit card theft operation. A financially motivated threat actor deployed Strix, an open source autonomous pentesting agent, to run 28 security assessments across 26 affiliate and payment providers from November 17 to 25, 2026, and the server also served as the drop host for Cairn, an agentic offensive framework. Defenders should review logs for Strix session databases, Docker sandbox execution, Caido proxy traffic, and attempts to bypass WAF blocks via Tor, public proxies, or third party relays.</description>
-    </item>    <item>
-      <title>WHTNS RAT Abuses Installed AI Coding Agents Codex and Antigravity for Command and Control and Data Theft</title>
-      <link>https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.html</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Rubrik Zero Labs identified and analyzed WHTNS Remote Access Toolbox, a Windows remote access trojan that hijacks AI coding agents already installed on a victim machine instead of shipping its own large language model. Operators submit prompts to OpenAI Codex and Google Antigravity through the malware command and control channel, retrieve execution output, and read historical conversations, with a monitor that captures new Antigravity conversation content. Defenders should inventory AI coding agents on developer endpoints, locate their on disk conversation stores, and treat agent prompt and output channels as exfiltration paths.</description>
-    </item>    <item>
-      <title>Cisco Talos Reconstructs UAT-10147 AI Assisted Attack Chain From an Exposed Operator Server</title>
-      <link>https://llm-threatintel.com/posts/2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-05-cisco-talos-uat-10147-ai-assisted-attack-chain.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server and reconstructed the group's operation against a Vietnamese government server using reconnaissance, credential attacks, and exploitation of web applications and ArcGIS services. Talos used large language models in its own forensic workflow to correlate about 15GB of data. None of the observed LLM instructed attack attempts succeeded within the dataset.</description>
-    </item>    <item>
-      <title>Unit 42 Analyzes Neural Override, an AI Powered Python RAT With a SCADA Attack Module</title>
-      <link>https://llm-threatintel.com/posts/2026-12-05-unit42-neural-override-ai-python-rat-scada.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-05-unit42-neural-override-ai-python-rat-scada.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Unit 42 identified and analyzed Neural Override, a Python based remote access Trojan for Windows controlled through Telegram that contains an AI powered autopilot able to run attacks without attacker input. The malware uses the OpenRouter API to reach large language models and autonomously runs ransomware, distributed denial of service attacks, credential theft, persistence routines, and SCADA commands. Defenders should review Windows hosts for Telegram mediated command and control traffic and for references to the external module scada_commander.py.</description>
     </item>
   </channel>
 </rss>

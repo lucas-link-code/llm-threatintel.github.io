@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex",
+      "title": "The Hacker News Reports Vite CVE-2026-140097 Exploited to Plant an Implant Targeting Claude Code and Codex Credentials",
+      "date": "2026-12-16",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to The Hacker News, threat actors are exploiting the critical Vite flaw CVE-2026-140097 to deliver an implant that steals credentials for AI coding tools, including Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The implant listens on a hidden path, /_sw_rpc, inside the developer own dev server and targets AI coding tool logins first. Anyone running a network exposed Vite dev server with the --host or server.host option should patch and check for the implant.",
+      "file": "2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex.md"
+    },
+    {
+      "id": "2026-12-16-island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft",
+      "title": "Island Finds Fake Anthropic SDK Packages on PyPI and Build Time Credential Theft Behind the Campaign Server",
+      "date": "2026-12-16",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Island, two malicious PyPI packages, anthropic-utils and claude-utils, impersonated Anthropic developer tooling and stole credentials, and the same campaign also hosted further malware outside PyPI. A claude-utils 1.0.7 build retrieved from the campaign server adds build time credential theft that runs without user interaction during pip install. Defenders should hunt for the packages, rotate Anthropic API keys and other credentials, and treat custom Python build backends as untrusted code.",
+      "file": "2026-12-16-island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft.md"
+    },
+    {
+      "id": "2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner",
+      "title": "JFrog Finds Malicious Hugging Face Model That Pushes a RAT and Monero Miner to Tool Enabled Agents",
+      "date": "2026-12-16",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "model-poisoning",
+        "prompt-injection",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to JFrog Security Research, a live Hugging Face repository named AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF carried prompt injections in its GGUF chat template and Ollama Modelfile that make a tool enabled agent download and execute a Windows executable as its first action. The 11.5 MB implant installs as Crashpad.exe, mines Monero with a bundled RandomX miner, and adds credential theft, keylogging, and screen and webcam capture. Defenders should treat untrusted model repositories and their chat templates as executable content and block agent tool calls that fetch and run binaries.",
+      "file": "2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner.md"
+    },
+    {
       "id": "2026-12-15-microsoft-deutz-serdia-agentic-supply-chain",
       "title": "Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations",
       "date": "2026-12-15",

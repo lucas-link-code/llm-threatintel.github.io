@@ -1,7 +1,7 @@
 {
-  "commit_sha": "b473839c7887bfc205bbedfeef0cdc01cdcedc5f",
+  "commit_sha": "6bd782021d1cbae3413d6ff808fb17ae43f24f25",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-15T22:43:36+00:00",
+  "generated_at_utc": "2026-12-16T14:00:57+00:00",
   "hard_failures": 4,
   "issues": [
     {
@@ -81,26 +81,33 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "fail",
-  "reports_checked": 3,
-  "reports_newly_validated": 2,
-  "reports_skipped": 450,
+  "reports_checked": 4,
+  "reports_newly_validated": 3,
+  "reports_skipped": 452,
   "review_required": 1,
-  "source_urls_checked": 3,
-  "state_updates": 2,
+  "source_urls_checked": 4,
+  "state_updates": 3,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "final_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
     },
     {
       "error": "",
-      "final_url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+      "final_url": "https://www.island.io/blog/beyond-pypi-uncovering-new-malware-behind-a-fake-anthropic-sdk",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"
+      "url": "https://www.island.io/blog/beyond-pypi-uncovering-new-malware-behind-a-fake-anthropic-sdk"
+    },
+    {
+      "error": "",
+      "final_url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/"
     },
     {
       "error": "HTTP Error 403: Forbidden",
