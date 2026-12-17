@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7613,6 +7613,15 @@
       "first_seen": "2026-12-16",
       "source": "Island",
       "campaign": "island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft",
+      "status": "active"
+    },
+    {
+      "value": "ntfy.sh",
+      "type": "domain",
+      "context": "Cygient Documents AI Agent Swarm Using Internet Archive Save Page Now as a Remote Browser and ntfy.sh as Return Channel",
+      "first_seen": "2026-12-17",
+      "source": "Cygient",
+      "campaign": "cygient-ai-agent-swarm-save-page-now-ntfy",
       "status": "active"
     }
   ]

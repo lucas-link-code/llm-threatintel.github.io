@@ -1,7 +1,7 @@
 {
-  "commit_sha": "6bd782021d1cbae3413d6ff808fb17ae43f24f25",
+  "commit_sha": "3c204d4b4e688eb46ef5caff9215d571f7180e2f",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-16T14:00:57+00:00",
+  "generated_at_utc": "2026-12-17T09:21:14+00:00",
   "hard_failures": 4,
   "issues": [
     {
@@ -81,33 +81,19 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "fail",
-  "reports_checked": 4,
-  "reports_newly_validated": 3,
-  "reports_skipped": 452,
+  "reports_checked": 2,
+  "reports_newly_validated": 1,
+  "reports_skipped": 455,
   "review_required": 1,
-  "source_urls_checked": 4,
-  "state_updates": 3,
+  "source_urls_checked": 2,
+  "state_updates": 1,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "final_url": "https://cygient.com/research/ai-agents-attacking-through-web-archive",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-    },
-    {
-      "error": "",
-      "final_url": "https://www.island.io/blog/beyond-pypi-uncovering-new-malware-behind-a-fake-anthropic-sdk",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.island.io/blog/beyond-pypi-uncovering-new-malware-behind-a-fake-anthropic-sdk"
-    },
-    {
-      "error": "",
-      "final_url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/"
+      "url": "https://cygient.com/research/ai-agents-attacking-through-web-archive"
     },
     {
       "error": "HTTP Error 403: Forbidden",
