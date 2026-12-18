@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning",
+      "title": "Dark Reading Reports AI Hulud Shai-Hulud Variant Poisoning AI Coding Agent Config Files",
+      "date": "2026-12-18",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Dark Reading reported that researchers at Air Security identified an active Shai-Hulud family variant they named AI Hulud, which plants malicious files in repositories that AI coding agents read, turning the agent into a malware delivery mechanism. Air Security reported the campaign has affected more than 400 repositories across about 50 hijacked GitHub accounts, including a burst of 345 repositories in 44 minutes on December 7. Defenders should audit agent configuration files for Claude Code, Gemini CLI, Cursor, and VS Code, check commit metadata for forged dates, and rotate developer and CI/CD credentials.",
+      "file": "2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.md"
+    },
+    {
+      "id": "2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover",
+      "title": "Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft",
+      "date": "2026-12-18",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "llmjacking",
+        "mcp-security",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.",
+      "file": "2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.md"
+    },
+    {
       "id": "2026-12-17-cygient-ai-agent-swarm-save-page-now-ntfy",
       "title": "Cygient Documents AI Agent Swarm Using Internet Archive Save Page Now as a Remote Browser and ntfy.sh as Return Channel",
       "date": "2026-12-17",

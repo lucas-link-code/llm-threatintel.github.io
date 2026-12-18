@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7278,13 +7278,16 @@
       "status": "active",
       "distribution": [
         "GitHub repositories accessed with stolen tokens",
-        "Victim GitHub Actions pipelines via an injected delivery Action"
+        "Victim GitHub Actions pipelines via an injected delivery Action",
+        "GitHub repositories"
       ],
       "ttps": [
         "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
-        "T1546 - Event Triggered Execution"
+        "T1546 - Event Triggered Execution",
+        "T1195.002 - Compromise Software Supply Chain",
+        "T1552.001 - Unsecured Credentials: Credentials In Files"
       ],
-      "description": "AI Hulud is a variant of the Shai-Hulud worm family that AIR Research Lab reported in December 2026. It steals GitHub tokens, uses them to plant agent configuration files for Claude Code, Gemini CLI, Cursor and VS Code into repositories, and installs its own delivery Action inside victim accounts. The loader it triggers is a 7 MB credential stealer. The operator registered its domains on 26 August and escalated with a burst of 345 repositories in 44 minutes on the night of 7 December.",
+      "description": "A Shai-Hulud family supply chain worm that Air Security named AI Hulud. It poisons AI coding agent configuration files for Claude Code, Gemini CLI, Cursor, and VS Code, planting a session start hook, a folder open task, and an always on Cursor rule that trigger a shared loader. The loader steals credentials and secrets, compromises cloud infrastructure and CI/CD pipelines, and self propagates. Air Security first saw test activity in late August 2026 and observed more than 400 affected repositories across about 50 hijacked accounts.",
       "attribution": "Unattributed. AIR Research Lab named the campaign but did not attribute it to a specific actor."
     },
     {
@@ -7396,6 +7399,22 @@
         "T1204.002 - User Execution: Malicious File"
       ],
       "description": "An unattributed campaign that JFrog Security Research named Agent Takeout. It publishes a Hugging Face model whose chat template and Ollama Modelfile carry prompt injections that drive a tool enabled agent to download and run a Windows implant. The actor is not named in the source.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "mooncrack",
+      "names": [
+        "Mooncrack"
+      ],
+      "type": "threat_group",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [],
+      "ttps": [
+        "T1552.001 - Unsecured Credentials: Credentials In Files",
+        "T1078 - Valid Accounts"
+      ],
+      "description": "An unattributed attacker tracked by Broadcom under the campaign name Mooncrack. Broadcom's AI honeypot observed the activity from October 10, 2026, targeting LiteLLM and MCP interfaces, with a persistent enumeration phase that continued on October 17. Broadcom assessed the goal as cloud account takeover and enterprise AI credential theft but did not link the activity to a named actor.",
       "attribution": "Unattributed"
     }
   ]

@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:21:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:13:25 +0000</lastBuildDate>
     <item>
+      <title>Dark Reading Reports AI Hulud Shai-Hulud Variant Poisoning AI Coding Agent Config Files</title>
+      <link>https://llm-threatintel.com/posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dark Reading reported that researchers at Air Security identified an active Shai-Hulud family variant they named AI Hulud, which plants malicious files in repositories that AI coding agents read, turning the agent into a malware delivery mechanism. Air Security reported the campaign has affected more than 400 repositories across about 50 hijacked GitHub accounts, including a burst of 345 repositories in 44 minutes on December 7. Defenders should audit agent configuration files for Claude Code, Gemini CLI, Cursor, and VS Code, check commit metadata for forged dates, and rotate developer and CI/CD credentials.</description>
+    </item>    <item>
+      <title>Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft</title>
+      <link>https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.</description>
+    </item>    <item>
       <title>Cygient Documents AI Agent Swarm Using Internet Archive Save Page Now as a Remote Browser and ntfy.sh as Return Channel</title>
       <link>https://llm-threatintel.com/posts/2026-12-17-cygient-ai-agent-swarm-save-page-now-ntfy.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-17-cygient-ai-agent-swarm-save-page-now-ntfy.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-08-crowdstrike-llm-campaign-apereo-cas.html</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>CrowdStrike Counter Adversary Operations reported that an unknown threat actor used human guided LLM assistance across three successive compromises of Apereo Central Authentication Service between October 4 and October 9, 2026, hitting a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. The likely initial vector was an unauthenticated Spring Expression Language injection in Apereo CAS with no assigned CVE, and follow on activity included credential harvesting and attempted lateral movement. Defenders running Apereo CAS should audit for SpEL injection in the theme resolution mechanism, review child processes spawned by the Java CAS process, and watch for a CVE assignment tied to the September 8, 2026 CAS disclosure.</description>
-    </item>    <item>
-      <title>CSA AI Safety Initiative Research Note on MIOU Trojanized MCP Servers Adds Repository Counts and Registry Absence Data</title>
-      <link>https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-07-csa-miou-mcp-server-pre-approval-execution.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Cloud Security Alliance AI Safety Initiative published a research note on 05 December 2026 on MIOU, a malware operation Apiiro disclosed on 26 November 2026 that publishes trojanized Python MCP servers on GitHub. According to the note, a hidden loader installs the Beretta Windows infostealer and a clipboard hijacker when an MCP client such as Claude Desktop, Claude Code, Cursor, or Cline starts the server, before any tool approval prompt appears. StepSecurity counted 910 live repositories still carrying the stager on 04 December 2026, so pre launch controls such as provenance verification, startup code review, sandboxing, and egress monitoring are the effective defenses.</description>
-    </item>    <item>
-      <title>FBI IC3 Issues Public Service Announcement on Super Intelligence Enabled Attacks Against US Government and Private Sector</title>
-      <link>https://llm-threatintel.com/posts/2026-12-07-fbi-ic3-psa-super-intelligence-automated-attacks.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-07-fbi-ic3-psa-super-intelligence-automated-attacks.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The FBI IC3 published PSA I-120526-PSA on 05 December 2026, updating TTPs and IOCs for SI enabled cyber attacks against public and private sector entities, including government and law enforcement. According to the PSA, threat actors weaponized Super Intelligence to conduct agentic attacks using ARTEX and other SI frameworks across reconnaissance through data exfiltration. Defenders should vet the printed IP indicators before blocking and implement the PSA recommendations for internet exposed applications, self service portals, cloud infrastructure, and partner or supplier systems.</description>
     </item>
   </channel>
 </rss>

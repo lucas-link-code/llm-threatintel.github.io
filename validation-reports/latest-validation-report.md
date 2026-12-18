@@ -1,18 +1,18 @@
 # LLM ThreatIntel Validation Report
 
-- Run time UTC: `2026-12-17T09:21:14+00:00`
-- Commit SHA: `3c204d4b4e688eb46ef5caff9215d571f7180e2f`
+- Run time UTC: `2026-12-18T09:13:26+00:00`
+- Commit SHA: `fb49d6f3dc037b54a304fb9161be9668f523ca4c`
 - Mode: `full`
 - Validation version: `1.0.0`
 - Overall result: `fail`
 - Hard failures: `4`
 - Warnings: `4`
-- Review required: `1`
-- Reports checked: `2`
-- Reports skipped: `455`
+- Review required: `2`
+- Reports checked: `3`
+- Reports skipped: `456`
 - Reports newly validated: `1`
 - IOC duplicates found: `0`
-- Source URLs checked: `2`
+- Source URLs checked: `3`
 
 No files were removed or destructively modified.
 
@@ -26,6 +26,7 @@ No files were removed or destructively modified.
 - **FAIL** `ioc-hash-format` `data/iocs.json` `829`: generic hash IOC must be 32, 40, or 64 hex chars: 5ee06c5e
 - **FAIL** `ioc-url-path-format` `data/iocs.json` `832`: url_path IOC must start with a valid domain: http://127.0.0.1:5173/_sw_rpc
 - **FAIL** `ioc-hash-format` `data/iocs.json` `833`: hash IOC must be hex: IlzpWhlT3hHat
+- **REVIEW** `evidence-source-review-required` `posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.md` `2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning`: no source URL was accessible; manual review or alternate evidence is required
 - **REVIEW** `evidence-source-review-required` `posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md` `2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents`: no source URL was accessible; manual review or alternate evidence is required
 
 ## Hard Failure Queue
@@ -99,6 +100,18 @@ Recommended action:
 ```
 
 ## Human Review Queue
+
+```text
+Report: 2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning
+Problem: evidence-source-review-required
+Validator finding: no source URL was accessible; manual review or alternate evidence is required
+Recommended options:
+[ ] Keep report and add/confirm valid source
+[ ] Add manual evidence override
+[ ] Rewrite report with supported claims only
+[ ] Mark report as unverified
+[ ] Remove report from feed after Lucas approval
+```
 
 ```text
 Report: 2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents

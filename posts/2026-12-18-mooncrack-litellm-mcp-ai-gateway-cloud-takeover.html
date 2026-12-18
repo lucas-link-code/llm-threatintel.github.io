@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft | LLM ThreatIntel</title>
+  <meta name="description" content="Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft">
+  <meta property="og:description" content="Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft">
+  <meta property="article:published_time" content="2026-12-18T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-18T00:00:00Z">
+  <meta property="article:tag" content="llmjacking">
+  <meta property="article:tag" content="mcp-security">
+  <meta property="article:tag" content="malicious-tool">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft">
+  <meta name="twitter:description" content="Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft",
+  "description": "Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.",
+  "datePublished": "2026-12-18T00:00:00Z",
+  "dateModified": "2026-12-18T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html",
+  "keywords": [
+    "llmjacking",
+    "mcp-security",
+    "malicious-tool"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-18</span>
+      <span class="post-tag tag-llmjacking">LLMjacking</span><span class="post-tag tag-mcp-security">Mcp Security</span><span class="post-tag tag-malicious-tool">Malicious Tool</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft</h1>
+<p><strong>Date:</strong> 2026-12-18<br><strong>Tags:</strong> llmjacking, mcp-security, malicious-tool</p>
+<h2>Executive Summary</h2>
+<p>Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>Mooncrack</td></tr><tr><td>Attribution</td><td>Unknown (confidence: none)</td></tr><tr><td>Target</td><td>Exposed AI gateways (LiteLLM) and Model Context Protocol interfaces used by AI agents</td></tr><tr><td>Vector</td><td>Direct exploitation and enumeration of internet facing AI gateway and MCP endpoints</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-10-10</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>Broadcom reported that starting on October 10, 2026, its AI honeypot recorded a campaign it named Mooncrack aimed at LiteLLM, an open source proxy that routes requests to AI model providers, and at the Model Context Protocol interfaces that AI agents use to call tools, according to <a href="https://www.broadcom.com/support/security-center/protection-bulletin/mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft" target="_blank" rel="noopener">broadcom.com</a>.</p>
+<p>Broadcom reported that the target selection, payload design, and persistent enumeration indicate the attacker&#x27;s goal was likely full cloud account takeover and enterprise AI credential theft.</p>
+<p>According to Broadcom, the activity did not end after the first week. On October 17, the attacker opened an MCP session and began a long running sweep for exposed Git configuration files.</p>
+<p>Defenders can check whether their LiteLLM endpoints and MCP interfaces are reachable from untrusted networks, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials that an exposed gateway could have reached. The bulletin did not name the actor behind Mooncrack and did not publish file or network indicators in the excerpt reviewed here.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Unsecured Credentials: Credentials In Files</td><td>T1552.001</td><td>The attacker opened an MCP session and ran a long running sweep for exposed Git configuration files.</td></tr><tr><td>Valid Accounts</td><td>T1078</td><td>Stolen AI provider and cloud credentials are the apparent path toward full cloud account takeover.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No IOCs published in the source._</p>
+<h3>Full URL Paths</h3>
+<p>_No IOCs published in the source._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">LiteLLM
+Model Context Protocol (MCP)</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Inventory LiteLLM and other AI gateway deployments and MCP interfaces for internet exposure and restrict access to trusted networks. Hunt logs for MCP sessions that enumerate Git configuration files or search for .git/config, .git-credentials, and related paths. Monitor for anomalous authentication from AI gateway hosts into cloud control planes and AI provider APIs, and rotate cloud and AI provider credentials that were reachable from any exposed gateway. Apply outbound egress monitoring on gateway hosts for credential exfiltration.</p>
+<h2>References</h2>
+<ul><li>[Broadcom] Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft (2026-12-17) — https://www.broadcom.com/support/security-center/protection-bulletin/mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>
