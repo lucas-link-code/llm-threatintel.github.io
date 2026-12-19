@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:13:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:56:38 +0000</lastBuildDate>
     <item>
+      <title>Vero Security Discloses Critical LiteLLM Parsing Flaw Enabling AI Fleet Takeover</title>
+      <link>https://llm-threatintel.com/posts/2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Vero Security reported a request parsing bug in the LiteLLM AI gateway that lets any LiteLLM virtual key bypass the proxy's body checks and read its credentials, rated Critical (CVSS 9.9) in BerriAI's advisory with no CVE assigned yet. The flaw affects organizations running affected LiteLLM versions and can escalate from one low privilege key to the LiteLLM master key, then to remote code execution across AI coding agents routed through the gateway. According to Vero Security, defenders should upgrade to 1.108.33, 1.112.9, 1.113.7, or 1.114.1 or later, or have their reverse proxy or WAF drop form requests to LiteLLM whose Content-Type is not exactly lowercase.</description>
+    </item>    <item>
       <title>Dark Reading Reports AI Hulud Shai-Hulud Variant Poisoning AI Coding Agent Config Files</title>
       <link>https://llm-threatintel.com/posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-08-moxfive-llm-assisted-llmjacking-intrusion.html</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>MOXFIVE incident responders reported that an attacker used an LLM to speed up every step of an intrusion against an AI company over roughly two weeks of active activity across cloud, code repositories, build pipelines, data warehouse, and developer tooling. The actor deployed no malware, used at least 16 distinct identity takeover and credential harvesting methods, harvested 42 AI provider keys, and published 770 credential rows to a public code repository, most likely to enable LLMjacking. Defenders should assume a retry within seconds of every block, inventory every human and machine identity, and revoke issued tokens in addition to rotating secrets.</description>
-    </item>    <item>
-      <title>CrowdStrike Reports Human Guided LLM Campaign Against Apereo CAS Across Three Intrusions</title>
-      <link>https://llm-threatintel.com/posts/2026-12-08-crowdstrike-llm-campaign-apereo-cas.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-08-crowdstrike-llm-campaign-apereo-cas.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CrowdStrike Counter Adversary Operations reported that an unknown threat actor used human guided LLM assistance across three successive compromises of Apereo Central Authentication Service between October 4 and October 9, 2026, hitting a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. The likely initial vector was an unauthenticated Spring Expression Language injection in Apereo CAS with no assigned CVE, and follow on activity included credential harvesting and attempted lateral movement. Defenders running Apereo CAS should audit for SpEL injection in the theme resolution mechanism, review child processes spawned by the Java CAS process, and watch for a CVE assignment tied to the September 8, 2026 CAS disclosure.</description>
     </item>
   </channel>
 </rss>

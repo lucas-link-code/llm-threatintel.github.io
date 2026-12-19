@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7622,6 +7622,15 @@
       "first_seen": "2026-12-17",
       "source": "Cygient",
       "campaign": "cygient-ai-agent-swarm-save-page-now-ntfy",
+      "status": "active"
+    },
+    {
+      "value": "GHSA-6g5v-v6mm-qqfv",
+      "type": "package",
+      "context": "Vero Security Discloses Critical LiteLLM Parsing Flaw Enabling AI Fleet Takeover",
+      "first_seen": "2026-12-19",
+      "source": "Vero Security",
+      "campaign": "vero-security-litellm-parsing-flaw-ai-fleet-takeover",
       "status": "active"
     }
   ]

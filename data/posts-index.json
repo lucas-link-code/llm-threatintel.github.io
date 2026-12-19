@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover",
+      "title": "Vero Security Discloses Critical LiteLLM Parsing Flaw Enabling AI Fleet Takeover",
+      "date": "2026-12-19",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "llmjacking",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Vero Security reported a request parsing bug in the LiteLLM AI gateway that lets any LiteLLM virtual key bypass the proxy's body checks and read its credentials, rated Critical (CVSS 9.9) in BerriAI's advisory with no CVE assigned yet. The flaw affects organizations running affected LiteLLM versions and can escalate from one low privilege key to the LiteLLM master key, then to remote code execution across AI coding agents routed through the gateway. According to Vero Security, defenders should upgrade to 1.108.33, 1.112.9, 1.113.7, or 1.114.1 or later, or have their reverse proxy or WAF drop form requests to LiteLLM whose Content-Type is not exactly lowercase.",
+      "file": "2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.md"
+    },
+    {
       "id": "2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning",
       "title": "Dark Reading Reports AI Hulud Shai-Hulud Variant Poisoning AI Coding Agent Config Files",
       "date": "2026-12-18",

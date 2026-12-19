@@ -1,7 +1,7 @@
 {
-  "commit_sha": "fb49d6f3dc037b54a304fb9161be9668f523ca4c",
+  "commit_sha": "b474aeec7e3f877b8459162004494a48d254d9d0",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-18T09:13:26+00:00",
+  "generated_at_utc": "2026-12-19T08:56:40+00:00",
   "hard_failures": 4,
   "issues": [
     {
@@ -91,24 +91,24 @@
   "overall_result": "fail",
   "reports_checked": 3,
   "reports_newly_validated": 1,
-  "reports_skipped": 456,
+  "reports_skipped": 457,
   "review_required": 2,
   "source_urls_checked": 3,
   "state_updates": 1,
   "url_results": [
+    {
+      "error": "",
+      "final_url": "https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent"
+    },
     {
       "error": "HTTP Error 403: Forbidden",
       "final_url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
       "http_status": 403,
       "status": "blocked",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
-    },
-    {
-      "error": "",
-      "final_url": "https://www.broadcom.com/support/security-center/protection-bulletin/mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.broadcom.com/support/security-center/protection-bulletin/mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft"
     },
     {
       "error": "HTTP Error 403: Forbidden",
