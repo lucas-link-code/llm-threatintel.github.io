@@ -841,6 +841,43 @@ Search only these publisher sites: {domains}.
 A qualifying story is a first party GenAI, LLM, MCP, or AI supply chain report whose publication date is inside the window and whose URL is not on the Already Covered list.
 
 If you find one, return status new_intel and at most 3 findings. Each finding needs title, slug, tags, tlp, confidence, executive_summary, campaign_summary, detailed_findings, mitre_attack, iocs, actors, detection_recommendations, and references with real https URLs.
+Each finding must use this object:
+{{
+  "title": "Descriptive title",
+  "slug": "kebab-case-slug",
+  "tags": ["supply-chain"],
+  "tlp": "TLP:CLEAR",
+  "confidence": "high|medium|low",
+  "executive_summary": "2-3 sentences. Key fact first.",
+  "campaign_summary": {{
+    "campaign_name": "Name",
+    "attribution": "Actor or Unknown",
+    "attribution_confidence": "high|medium|low|none",
+    "target": "Who is targeted",
+    "vector": "Delivery mechanism",
+    "status": "active|disrupted|removed",
+    "first_observed": "Date"
+  }},
+  "detailed_findings": "Several short paragraphs. Name every framework, tool, campaign, actor, and CVE the source names.",
+  "mitre_attack": [{{"technique": "Name", "id": "T1234.001", "context": "How it applies"}}],
+  "iocs": {{
+    "domains": [], "urls": [], "hashes": [], "ips": [], "packages": [],
+    "affected_platforms": [],
+    "package_url": "",
+    "note": "Source of IOCs or 'No IOCs published'"
+  }},
+  "actors": [{{
+    "name": "Name", "aliases": [],
+    "type": "malicious_llm_tool|malware|threat_group|supply_chain_campaign|nation_state_campaign",
+    "status": "active|disrupted|inactive",
+    "distribution": [],
+    "ttps": ["T1234 - Technique"],
+    "attribution": "Attribution or Unattributed",
+    "description": "One paragraph"
+  }}],
+  "detection_recommendations": "Specific detection guidance for defenders",
+  "references": [{{"source": "Publisher", "title": "Title", "url": "https://...", "date": "YYYY-MM-DD"}}]
+}}
 If every in-window article from these publishers is already covered, return status no_new_intel. publisher_checks must name at least one of those covered articles with its real https URL and published date as YYYY-MM-DD.
 Do not use a landscape recap as proof. Do not invent URLs.
 When a proof article is not linked from our posts but its story is already covered, set covered_by to the id in brackets on the matching Already Covered line. Leave covered_by empty if no listed post covers that story.
@@ -901,7 +938,7 @@ def generate_post_markdown(finding):
 
     # Campaign Summary table
     cs = finding.get('campaign_summary', {})
-    if cs:
+    if isinstance(cs, dict) and cs:
         lines.append("## Campaign Summary")
         lines.append("")
         lines.append("| Field | Detail |")
@@ -912,6 +949,11 @@ def generate_post_markdown(finding):
         lines.append(f"| Vector | {cs.get('vector', 'Unknown')} |")
         lines.append(f"| Status | {cs.get('status', 'Unknown')} |")
         lines.append(f"| First Observed | {cs.get('first_observed', 'Unknown')} |")
+        lines.append("")
+    elif isinstance(cs, str) and cs.strip():
+        lines.append("## Campaign Summary")
+        lines.append("")
+        lines.append(cs.strip())
         lines.append("")
 
     # Detailed Findings
@@ -1933,8 +1975,70 @@ def rewrite_findings_from_sources(
     return merged
 
 
+MITRE_ID_RE = re.compile(r"^T\d{4}(?:\.\d{3})?$")
+
+
+def normalize_finding_shape(finding):
+    """Coerce the known alternate shapes into the fields the writer expects."""
+    if not isinstance(finding, dict):
+        return finding
+
+    detection = finding.get("detection_recommendations")
+    if isinstance(detection, list):
+        finding["detection_recommendations"] = "\n\n".join(
+            str(item).strip() for item in detection if str(item).strip()
+        )
+
+    actors = finding.get("actors")
+    if isinstance(actors, list):
+        normalized_actors = []
+        for actor in actors:
+            if isinstance(actor, str) and actor.strip():
+                name = actor.strip()
+                normalized_actors.append(
+                    {"name": name, "aliases": [], "description": name}
+                )
+            elif isinstance(actor, dict):
+                normalized_actors.append(actor)
+        finding["actors"] = normalized_actors
+
+    mitre = finding.get("mitre_attack")
+    if isinstance(mitre, list):
+        normalized_mitre = []
+        for row in mitre:
+            if not isinstance(row, dict):
+                continue
+            technique = str(row.get("technique") or "").strip()
+            title = str(row.get("name") or "").strip()
+            if not row.get("id") and MITRE_ID_RE.match(technique) and title:
+                row = dict(row)
+                row["id"] = technique
+                row["technique"] = title
+                if not str(row.get("context") or "").strip():
+                    row["context"] = ""
+            normalized_mitre.append(row)
+        finding["mitre_attack"] = normalized_mitre
+
+    references = finding.get("references")
+    if isinstance(references, list):
+        normalized_refs = []
+        for ref in references:
+            if not isinstance(ref, dict):
+                continue
+            ref = dict(ref)
+            if not ref.get("source") and ref.get("publisher"):
+                ref["source"] = ref["publisher"]
+            if not ref.get("date") and ref.get("published"):
+                ref["date"] = ref["published"]
+            normalized_refs.append(ref)
+        finding["references"] = normalized_refs
+
+    return finding
+
+
 def prepare_finding(finding):
     """Clean one finding, then apply the IOC Feed cap."""
+    finding = normalize_finding_shape(finding)
     finding = clean_finding_citations(finding)
     finding = collapse_duplicate_sentences_in_finding(finding)
     removed_reference_urls = remove_reference_urls_from_finding_iocs(finding)

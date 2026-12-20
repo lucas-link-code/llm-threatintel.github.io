@@ -668,6 +668,101 @@ class CollectPostMarkdownTests(unittest.TestCase):
         markdown = collect.generate_post_markdown(_minimal_finding(mitre_attack=[]))
         self.assertNotIn("## MITRE ATT&CK Mapping", markdown)
 
+    def test_object_campaign_summary_keeps_the_table(self):
+        markdown = collect.generate_post_markdown(_minimal_finding())
+        self.assertIn("| Campaign / Malware | Example |", markdown)
+        self.assertIn("| First Observed | 2026-08-01 |", markdown)
+
+
+class FindingShapeTests(unittest.TestCase):
+    def test_bex_shaped_finding_writes_without_inventing_iocs(self):
+        finding = _minimal_finding(
+            title="Bex Supply Chain Attack",
+            slug="bex",
+            campaign_summary=(
+                "Socket reported a seven commit intrusion into the public bex-co/bex repository."
+            ),
+            detailed_findings="According to Socket, the public Actions logs carried the stolen credentials.",
+            detection_recommendations=[
+                "Review public GitHub Actions logs for lines prefixed EXFILB64::.",
+                "Rotate cloud and Kubernetes credentials exposed to those runners.",
+            ],
+            actors=[
+                "Unattributed operator using the bex-co/bex maintainer Git identity",
+            ],
+            mitre_attack=[
+                {
+                    "technique": "T1195.002",
+                    "name": "Supply Chain Compromise: Software Supply Chain",
+                }
+            ],
+            iocs={
+                "domains": [],
+                "urls": [],
+                "ips": [],
+                "hashes": [],
+                "package_identifiers": ["bex-co/bex"],
+                "commits": ["1e5110fa"],
+                "files": ["scripts/lib/public_log.py"],
+                "markers": ["EXFILB64::"],
+                "package_url": None,
+            },
+            references=[
+                {
+                    "title": "Bex Supply Chain Attack",
+                    "url": "https://socket.dev/blog/bex-compromise",
+                    "publisher": "Socket",
+                    "published": "2026-12-15",
+                }
+            ],
+        )
+        finding = collect.normalize_finding_shape(finding)
+        self.assertEqual(
+            finding["actors"][0]["name"],
+            "Unattributed operator using the bex-co/bex maintainer Git identity",
+        )
+        self.assertIn("Review public GitHub Actions logs", finding["detection_recommendations"])
+        self.assertIn("Rotate cloud and Kubernetes credentials", finding["detection_recommendations"])
+        markdown = collect.generate_post_markdown(finding)
+        self.assertIn("## Campaign Summary", markdown)
+        self.assertIn(
+            "Socket reported a seven commit intrusion into the public bex-co/bex repository.",
+            markdown,
+        )
+        self.assertNotIn("| Campaign / Malware |", markdown)
+        self.assertIn("Review public GitHub Actions logs", markdown)
+        self.assertIn("[Socket] Bex Supply Chain Attack (2026-12-15)", markdown)
+        ioc_section = markdown.split("## IOCs", 1)[1].split("## Detection", 1)[0]
+        self.assertNotIn("bex-co/bex", ioc_section)
+        self.assertNotIn("1e5110fa", ioc_section)
+
+    def test_swapped_mitre_keys_become_id_and_title(self):
+        finding = collect.normalize_finding_shape(
+            _minimal_finding(
+                mitre_attack=[
+                    {
+                        "technique": "T1195.002",
+                        "name": "Supply Chain Compromise: Software Supply Chain",
+                    }
+                ]
+            )
+        )
+        row = finding["mitre_attack"][0]
+        self.assertEqual(row["id"], "T1195.002")
+        self.assertEqual(row["technique"], "Supply Chain Compromise: Software Supply Chain")
+        markdown = collect.generate_post_markdown(finding)
+        self.assertIn(
+            "| Supply Chain Compromise: Software Supply Chain | T1195.002 |",
+            markdown,
+        )
+
+    def test_publisher_prompt_includes_the_finding_schema(self):
+        prompt = collect.build_publisher_proof_prompt()
+        self.assertIn("campaign_name", prompt)
+        self.assertIn('"id": "T1234.001"', prompt)
+        self.assertIn('"packages": []', prompt)
+        self.assertIn('"source": "Publisher"', prompt)
+
 
 class CollectPromptTests(unittest.TestCase):
     def test_prompt_uses_window_and_publisher_queries(self):
