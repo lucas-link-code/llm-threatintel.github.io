@@ -7424,6 +7424,21 @@
       ],
       "description": "An unattributed attacker tracked by Broadcom under the campaign name Mooncrack. Broadcom's AI honeypot observed the activity from October 10, 2026, targeting LiteLLM and MCP interfaces, with a persistent enumeration phase that continued on October 17. Broadcom assessed the goal as cloud account takeover and enterprise AI credential theft but did not link the activity to a named actor.",
       "attribution": "Unattributed"
+    },
+    {
+      "id": "unattributed-actor-behind-the-bex-co-bex-commits",
+      "names": [
+        "Unattributed actor behind the bex-co/bex commits"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Direct commits to main of the public bex-co/bex repository on GitHub"
+      ],
+      "ttps": [],
+      "description": "Socket reported that seven commits were pushed directly to main of the public bex-co/bex repository on December 15, 2026 under the repository maintainer's Git identity. Socket recorded a similar pattern against the Redis organization on GitHub on December 14, 2026 and stated that no shared indicator links the two incidents and that it is not attributing them to a common actor.",
+      "attribution": "Unattributed"
     }
   ]
 }

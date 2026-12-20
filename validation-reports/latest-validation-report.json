@@ -1,8 +1,8 @@
 {
-  "commit_sha": "c4f84ef4c774487008adc1511fcc00872d3eb9df",
+  "commit_sha": "329f0ae55003c79f48ee2e19a1c1e636b7a49551",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-20T09:03:39+00:00",
-  "hard_failures": 4,
+  "generated_at_utc": "2026-12-20T10:55:52+00:00",
+  "hard_failures": 8,
   "issues": [
     {
       "code": "post-excerpt-long",
@@ -69,6 +69,38 @@
       "severity": "fail"
     },
     {
+      "code": "ioc-url-path-format",
+      "file": "data/iocs.json",
+      "message": "url_path IOC must start with a valid domain: http://109.238.87.4:46001/i126",
+      "recommendation": "",
+      "record_id": "851",
+      "severity": "fail"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "generic hash IOC must be 32, 40, or 64 hex chars: 28fbd81ef",
+      "recommendation": "",
+      "record_id": "859",
+      "severity": "fail"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "generic hash IOC must be 32, 40, or 64 hex chars: f89cd4f28",
+      "recommendation": "",
+      "record_id": "860",
+      "severity": "fail"
+    },
+    {
+      "code": "ioc-hash-format",
+      "file": "data/iocs.json",
+      "message": "generic hash IOC must be 32, 40, or 64 hex chars: 1e5110fa",
+      "recommendation": "",
+      "record_id": "861",
+      "severity": "fail"
+    },
+    {
       "code": "evidence-source-review-required",
       "file": "posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.md",
       "message": "no source URL was accessible; manual review or alternate evidence is required",
@@ -89,26 +121,19 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "fail",
-  "reports_checked": 4,
-  "reports_newly_validated": 2,
-  "reports_skipped": 458,
+  "reports_checked": 3,
+  "reports_newly_validated": 1,
+  "reports_skipped": 460,
   "review_required": 2,
-  "source_urls_checked": 4,
-  "state_updates": 2,
+  "source_urls_checked": 3,
+  "state_updates": 1,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://kinryu.sh/reports/litellm-mcp-stdio-credential-exfiltration/",
+      "final_url": "https://socket.dev/blog/bex-compromise",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://kinryu.sh/reports/litellm-mcp-stdio-credential-exfiltration/"
-    },
-    {
-      "error": "",
-      "final_url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+      "url": "https://socket.dev/blog/bex-compromise"
     },
     {
       "error": "HTTP Error 403: Forbidden",

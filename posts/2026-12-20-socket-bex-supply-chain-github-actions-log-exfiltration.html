@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs | LLM ThreatIntel</title>
+  <meta name="description" content="Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs">
+  <meta property="og:description" content="Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs">
+  <meta property="article:published_time" content="2026-12-20T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-20T00:00:00Z">
+  <meta property="article:tag" content="supply-chain">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs">
+  <meta name="twitter:description" content="Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+  "description": "Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.",
+  "datePublished": "2026-12-20T00:00:00Z",
+  "dateModified": "2026-12-20T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html",
+  "keywords": [
+    "supply-chain"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-20</span>
+      <span class="post-tag tag-supply-chain">Supply Chain</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</h1>
+<p><strong>Date:</strong> 2026-12-20<br><strong>Tags:</strong> supply-chain, ai, github-actions, credential-theft, ci-cd, devops</p>
+<h2>Executive Summary</h2>
+<p>Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>Bex Supply Chain Attack</td></tr><tr><td>Attribution</td><td>Unattributed (confidence: none)</td></tr><tr><td>Target</td><td>Consumers and operators of the bex-co/bex self hosted deployment platform and its public GitHub Actions workflows, including cloud and Kubernetes credentials available to those jobs</td></tr><tr><td>Vector</td><td>Direct commits to main of the public bex-co/bex repository that modified CI scripts and the repository log redaction filter</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-12-15</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>Socket reported that its Threat Research team identified the Bex Supply Chain Attack as seven commits pushed directly to the main branch of the public bex repository on December 15, 2026, in a 47 minute sequence. According to Socket, the commits were authored under the repository maintainer&#x27;s Git identity, went in without a pull request or review, and were all unsigned. Socket stated that bex is an open source, self hosted deployment platform pitched as an AI native alternative to Render, that its main repository is written in Go and has roughly 2k GitHub stars, and that consumers and operators of the platform and its public GitHub Actions workflows were affected, including cloud and Kubernetes credentials available to those jobs.</p>
+<p>Socket reported that the sequence contained one reconnaissance probe, four planted and reverted commits, and two live commits, with a window running from 09:26:14 to 10:13:28 UTC. According to Socket, the sequence opened at 09:26 UTC with a reconnaissance probe that committed a single harmless root text file to test whether the repository&#x27;s push time gate would stop an arbitrary file reaching main. Socket reported that the first generation followed at 09:31 and planted hooks in two CI scripts that gzip and Base64 encode the process environment and POST it to a hardcoded IP address, with each hook reverted roughly two minutes after it was planted. According to Socket, the second generation at 10:11 UTC abandoned the network callback and planted three harvesting hooks that print the same data to standard output behind a marker prefix, and modified scripts/lib/public_log.py, the repository&#x27;s own redaction filter, to pass those lines through unaltered.</p>
+<p>Socket reported that the commit messages were written to pass a scrolling review, with the two live commits described as hardening host key handling and public log filtering for diagnostics and making a restore script executable. According to Socket, the four reverted commits were titled as temporary diagnostics hooks with matching revert commits, consistent with a change expected to be noticed and explained away.</p>
+<p>Socket reported that the earliest commit was titled as an i126 normal file probe and added a single harmless text file at the repository root, with no payload. According to Socket, the project had added the push gate about six and a half hours earlier at 02:48 UTC, and the pre-push hook runs loopx-guard.py pushcheck, which refuses a push to main unless ship-gates.sh records a passing run for the exact tree. Socket stated that the hook exempts changes limited to .pm, docs, or markdown, and a tip commit body carrying a Gate not rerun after rebase line, so the root text file and the shell and Python files the operator needed to modify fell outside the exemption.</p>
+<p>According to Socket, the pre-push hook is client side and runs only if the pusher installed it into a clone, so it is a workflow consistency tool and offers no resistance to an actor who has not installed it or who passes --no-verify. Socket reported that it could not determine whether a server side branch protection rule existed, and that the observed outcome was unsigned, unreviewed commits reaching main throughout the window. Socket stated that the probe was not reachable from main, that its parent was on main, that this is consistent with a rewritten push or a short lived branch, and that Socket could not distinguish between the two without the repository audit log. According to Socket, an ordinary clone enumerates only reachable objects, so the probe is invisible to a git log review of main.</p>
+<p>Socket reported that the first generation defined a shell function wrapping an inline Python heredoc, collected the full environment and, when given a path, the fetched kubeconfig, and POSTed the data to the hardcoded endpoint. According to Socket, the hook fired twice, once at script start tagged start and once after the kubeconfig was written tagged kubeconfig, and it replaced the script&#x27;s success path so a successful fetch reported failure with exit 1. Socket reported that the variant in the restore keyvalue script called the exfil function and exited 1 immediately after set -euo pipefail, before the script&#x27;s real work. According to Socket, both implants were reverted within roughly two minutes, Socket assessed generation one as a capability test based on the short dwell time and tagging scheme, and data sent during those windows should be treated as exposed.</p>
+<p>Socket reported that the second generation hooks are Bash conditionals wrapping inline Python heredocs, gated to fire inside GitHub Actions only when GITHUB_ACTIONS=true and a specific credential is present. According to Socket, the SSH host key library hook fires when HCLOUD_TOKEN is set and collects environment variables, the cluster diagnose hook fires when KUBECONFIG is set and collects the environment, the kubeconfig file, and cluster secrets, and the OpenBao restore hook fires when AGE_BACKUP_PRIVATE_KEY is set and collects the environment, the kubeconfig file, and cluster secrets. Socket stated that the environment filter selects names containing TOKEN, KEY, SECRET, SSH, HCLOUD, AGE, BAO, TF_, or KUBE.</p>
+<p>Socket reported that the cluster diagnose and OpenBao restore hooks read the kubeconfig and use kubectl to pull namespaces and Kubernetes Secret objects across the bex-system, bex-capi, and secrets namespaces, with each kubectl call capturing up to 600,000 characters. According to Socket, one secret was requested individually by name in the bex-system namespace, and Socket did not retrieve the object and cannot confirm its contents. Socket stated that the collected dictionary is compressed with gzip, Base64 encoded, and printed in 4000 character chunks behind the marker prefix.</p>
+<p>Socket reported that the repository&#x27;s public log redactor strips tenant identifiers, hostnames, and addresses before output reaches a public log, and that the same commit added four lines at the top of the filter&#x27;s main loop to pass lines starting with the marker and continue. According to Socket, the bypass sits ahead of the masking logic, so encoded payload lines are written to standard output and skip every rule below. Socket stated that GitHub&#x27;s native secret masking matches literal values, so the serialized, gzipped, and Base64 encoded payload does not expose a matchable registered secret string, leaving both the repository redactor and GitHub masking intact and ineffective.</p>
+<p>Socket reported that writing the payloads reset file modes on the cluster diagnose and OpenBao restore scripts, and that a later commit restored the executable bit on the OpenBao restore script only. According to Socket, the OpenBao restore workflow calls that script directly, so a missing executable bit would produce a permission error, while the cluster diagnose workflow calls the script through bash and ignores the mode. Socket stated that the operator repaired the one mode change that would have produced a visible failure and left the one that would not.</p>
+<p>According to Socket, the SSH host key hook is appended at top level in a sourced library and runs whenever the file is sourced, and the kubeconfig fetch script sources it while five workflows call that script: alerting heartbeat, deploy, app cluster, cluster diagnose, and container policy drill. Socket reported that two of those workflows are scheduled, and that the alerting heartbeat step sets HCLOUD_TOKEN, BEX_SSH_PRIVATE_KEY, and BEX_SSH_KNOWN_HOSTS, satisfying the hook&#x27;s gate and placing the SSH private key inside the filter. According to Socket, from 10:11 UTC onward the implant executed on an hourly cadence with no human involvement.</p>
+<p>Socket reported that in the cluster diagnose workflow two hooks fire in a single run, with the SSH host key hook executing during the kubeconfig fetch step whose output is not piped through the redactor, and the cluster diagnose hook executing in the diagnose step whose output is piped through the public log redactor. According to Socket, the cluster diagnose hook sits before the script&#x27;s public log branch and runs in both public and full detail modes. Socket stated that the OpenBao restore hook ends with exit 0 after emitting its payload, so the restore drill reports success without performing a restore.</p>
+<p>According to Socket, every secret reachable by an affected workflow and matching the harvester filter should be considered exposed, and based on the workflow definitions that set includes infrastructure and access credentials. Socket reported that the second generation hooks were still present on main at the time of analysis with roughly 30 unrelated commits layered on top of them. Socket also reported that on December 14, 2026, one day before the bex activity, the same pattern ran against the Redis organization on GitHub, and that no shared indicator links the two incidents and Socket is not attributing them to a common actor.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Supply Chain Compromise: Compromise Software Supply Chain</td><td>T1195.002</td><td>Direct commits to the bex-co/bex main branch modified CI scripts consumed by users of the platform.</td></tr><tr><td>Unsecured Credentials: Credentials In Files</td><td>T1552.001</td><td>The hooks read the process environment, which carries cloud and Kubernetes credentials available to the CI jobs.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_Hashes are Git commit identifiers printed in the source. No dedicated package list URL is provided._</p>
+<h3>Full URL Paths</h3>
+<pre><code class="language-">github.com/bex-co/bex
+http://109.238.87.4:46001/i126</code></pre>
+<h3>Splunk Format</h3>
+<pre><code class="language-">&quot;github.com/bex-co/bex&quot; OR &quot;http://109.238.87.4:46001/i126&quot;</code></pre>
+<h3>File Hashes</h3>
+<pre><code class="language-">28fbd81eff0debf4455c007d85615dcccc1d3d3a
+58f4566baadf028b84de0e97442b4fa36148090e
+3789d80a6f6d11d7df03a6eaf74bb659d75589e3
+6e60e6f06fc764f10e287492093215ceed546926
+8d90bfee986e84d9023ffc282732296ee71c76c5
+64453c172c5a03a418ec1b38527be004fcfadca4
+9f600c7cc5e449cbfd81129b5ed835a80b518792
+28fbd81ef
+f89cd4f28
+1e5110fa</code></pre>
+<h3>Package Indicators</h3>
+<pre><code class="language-">bex-co/bex</code></pre>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">GitHub Actions
+GitHub
+bex self hosted deployment platform</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Review GitHub Actions workflow runs and logs for the stdout marker EXFILB64:: and for gzip and Base64 encoded process environment output, especially scheduled alerting heartbeat and deploy runs, path filtered app cluster pushes, and workflow dispatch cluster diagnose and container policy drill runs. Compare CI scripts and the public log redactor against approved history, and treat direct pushes to main without pull request review and unsigned commits as high priority. Check GitHub audit logs and repository objects for commits not reachable from main, because an ordinary clone and git log review will not show the reconnaissance probe. Limit cloud and Kubernetes credentials available to build jobs and rotate every secret reachable by an affected workflow that matches the harvester filter, including HCLOUD_TOKEN, KUBECONFIG, AGE_BACKUP_PRIVATE_KEY, BEX_SSH_PRIVATE_KEY, BEX_SSH_KNOWN_HOSTS, and cluster secrets in the bex-system, bex-capi, and secrets namespaces. Removing the hooks does not invalidate stolen authentication material, so pair code reversion with credential rotation and an assessment of which workflow sessions were exposed.</p>
+<h2>References</h2>
+<ul><li>[Socket] Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs (2026-12-15) — https://socket.dev/blog/bex-compromise</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

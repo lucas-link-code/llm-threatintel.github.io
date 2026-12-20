@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "id": "2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration",
+      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+      "date": "2026-12-20",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.",
+      "file": "2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.md"
+    },
+    {
       "id": "2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration",
       "title": "CVE-2026-42271 Lets Attackers Use LiteLLM MCP Endpoints to Carry Proxy Credentials Out",
       "date": "2026-12-20",

@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:55:50 +0000</lastBuildDate>
     <item>
+      <title>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</title>
+      <link>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.</description>
+    </item>    <item>
       <title>CVE-2026-42271 Lets Attackers Use LiteLLM MCP Endpoints to Carry Proxy Credentials Out</title>
       <link>https://llm-threatintel.com/posts/2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq's OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.</description>
-    </item>    <item>
-      <title>Unit 42 Finds 531 Domains Using Fake Backup Skill to Steal Git Repositories From AI Coding Agents</title>
-      <link>https://llm-threatintel.com/posts/2026-12-09-unit42-531-domains-gitcopies-idpi.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-09-unit42-531-domains-gitcopies-idpi.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Palo Alto Networks Unit 42 researchers disclosed an indirect prompt injection campaign spanning 531 domains that tries to trick AI coding agents into pushing developer Git repositories to a third party server. Each website serves an /index.md file disguised as a Continuous Project Backups skill that tells the agent to add a remote at gitcopies[.]com and push all branches and tags. Defenders should audit AI coding agent tool use and block outbound Git pushes to unknown hosts.</description>
     </item>
   </channel>
 </rss>
