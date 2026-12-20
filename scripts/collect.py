@@ -35,7 +35,7 @@ REPO_ROOT = Path(__file__).parent.parent
 DATA_DIR = REPO_ROOT / "data"
 POSTS_DIR = REPO_ROOT / "posts"
 LOGS_DIR = REPO_ROOT / "logs"
-MODEL = "deepseek/deepseek-v4.1-flash"
+MODEL = "deepseek/deepseek-v4.1-flash-1214"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 # Longest clean completion in the last 10 runs was 14431 tokens on 2026-10-18.
 MAX_OUTPUT_TOKENS = 24000

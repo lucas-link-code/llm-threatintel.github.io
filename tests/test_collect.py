@@ -676,7 +676,7 @@ class CollectPromptTests(unittest.TestCase):
         prompt = collect.build_prompt()
         end = datetime.strptime(collect.TODAY, "%Y-%m-%d")
         start = (end - timedelta(days=collect.INTEL_LOOKBACK_DAYS)).strftime("%Y-%m-%d")
-        self.assertEqual(collect.MODEL, "deepseek/deepseek-v4.1-flash")
+        self.assertEqual(collect.MODEL, "deepseek/deepseek-v4.1-flash-1214")
         self.assertIn(start, prompt)
         self.assertIn(collect.TODAY, prompt)
         self.assertIn("site:socket.dev", prompt)
