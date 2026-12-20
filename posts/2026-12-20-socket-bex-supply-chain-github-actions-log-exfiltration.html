@@ -76,7 +76,7 @@
       <span class="post-tag tlp-clear">TLP:CLEAR</span>
     </div>
     <div class="post-content"><h1>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</h1>
-<p><strong>Date:</strong> 2026-12-20<br><strong>Tags:</strong> supply-chain, ai, github-actions, credential-theft, ci-cd, devops</p>
+<p><strong>Date:</strong> 2026-12-20<br><strong>Tags:</strong> supply-chain</p>
 <h2>Executive Summary</h2>
 <p>Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.</p>
 <h2>Campaign Summary</h2>
@@ -101,10 +101,9 @@
 <h3>Domains</h3>
 <p>_Hashes are Git commit identifiers printed in the source. No dedicated package list URL is provided._</p>
 <h3>Full URL Paths</h3>
-<pre><code class="language-">github.com/bex-co/bex
-http://109.238.87.4:46001/i126</code></pre>
+<p>_The source printed the victim repository path and http://109.238.87.4:46001/i126. The repository path is not an attacker indicator. The URL host is an IP, so the feed keeps 109.238.87.4 as an IP and does not store the URL._</p>
 <h3>Splunk Format</h3>
-<pre><code class="language-">&quot;github.com/bex-co/bex&quot; OR &quot;http://109.238.87.4:46001/i126&quot;</code></pre>
+<p>_No IOCs available for Splunk query_</p>
 <h3>File Hashes</h3>
 <pre><code class="language-">28fbd81eff0debf4455c007d85615dcccc1d3d3a
 58f4566baadf028b84de0e97442b4fa36148090e
@@ -112,12 +111,8 @@ http://109.238.87.4:46001/i126</code></pre>
 6e60e6f06fc764f10e287492093215ceed546926
 8d90bfee986e84d9023ffc282732296ee71c76c5
 64453c172c5a03a418ec1b38527be004fcfadca4
-9f600c7cc5e449cbfd81129b5ed835a80b518792
-28fbd81ef
-f89cd4f28
-1e5110fa</code></pre>
-<h3>Package Indicators</h3>
-<pre><code class="language-">bex-co/bex</code></pre>
+9f600c7cc5e449cbfd81129b5ed835a80b518792</code></pre>
+<p>_Socket also printed short commit prefixes 28fbd81ef, f89cd4f28, and 1e5110fa. Those prefixes are not full hashes, so they are not IOC Feed values._</p>
 <h3>Affected Platforms</h3>
 <pre><code class="language-">GitHub Actions
 GitHub

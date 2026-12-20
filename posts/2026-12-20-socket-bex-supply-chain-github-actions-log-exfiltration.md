@@ -1,7 +1,7 @@
 # Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs
 
 **Date:** 2026-12-20
-**Tags:** supply-chain, ai, github-actions, credential-theft, ci-cd, devops
+**Tags:** supply-chain
 
 ## Executive Summary
 
@@ -61,16 +61,11 @@ _Hashes are Git commit identifiers printed in the source. No dedicated package l
 
 ### Full URL Paths
 
-```
-github.com/bex-co/bex
-http://109.238.87.4:46001/i126
-```
+_The source printed the victim repository path and http://109.238.87.4:46001/i126. The repository path is not an attacker indicator. The URL host is an IP, so the feed keeps 109.238.87.4 as an IP and does not store the URL._
 
 ### Splunk Format
 
-```
-"github.com/bex-co/bex" OR "http://109.238.87.4:46001/i126"
-```
+_No IOCs available for Splunk query_
 
 ### File Hashes
 
@@ -82,16 +77,9 @@ http://109.238.87.4:46001/i126
 8d90bfee986e84d9023ffc282732296ee71c76c5
 64453c172c5a03a418ec1b38527be004fcfadca4
 9f600c7cc5e449cbfd81129b5ed835a80b518792
-28fbd81ef
-f89cd4f28
-1e5110fa
 ```
 
-### Package Indicators
-
-```
-bex-co/bex
-```
+_Socket also printed short commit prefixes 28fbd81ef, f89cd4f28, and 1e5110fa. Those prefixes are not full hashes, so they are not IOC Feed values._
 
 ### Affected Platforms
 

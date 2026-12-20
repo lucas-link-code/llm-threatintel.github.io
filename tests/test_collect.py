@@ -36,6 +36,48 @@ class CollectIocNormalizationTests(unittest.TestCase):
         if expected_note is not None:
             self.assertEqual(note, expected_note)
 
+    def test_rejects_short_or_non_hex_hashes(self):
+        self.assertRejected("438955bc", "hash")
+        self.assertRejected("1e5110fa", "hash")
+        self.assertRejected("IlzpWhlT3hHat", "hash")
+
+    def test_keeps_full_sha1(self):
+        sha1 = "28fbd81eff0debf4455c007d85615dcccc1d3d3a"
+        self.assertAccepted(sha1, "hash", sha1, "sha1")
+
+    def test_rejects_url_path_with_ip_host(self):
+        self.assertRejected("http://109.238.87.4:46001/i126", "url_path")
+        self.assertRejected("http://127.0.0.1:5173/_sw_rpc", "url_path")
+
+    def test_accepts_domain_url_path(self):
+        self.assertAccepted(
+            "evil.example/payload",
+            "url_path",
+            "evil.example/payload",
+        )
+
+    def test_promotes_public_ip_from_rejected_url_path(self):
+        finding = {
+            "iocs": {
+                "urls": ["http://109.238.87.4:46001/i126"],
+                "ips": [],
+            }
+        }
+        collect.sanitize_finding_iocs(finding)
+        self.assertEqual(finding["iocs"]["urls"], [])
+        self.assertEqual(finding["iocs"]["ips"], ["109.238.87.4"])
+
+    def test_does_not_promote_loopback_url_path(self):
+        finding = {
+            "iocs": {
+                "urls": ["http://127.0.0.1:5173/_sw_rpc"],
+                "ips": [],
+            }
+        }
+        collect.sanitize_finding_iocs(finding)
+        self.assertEqual(finding["iocs"]["urls"], [])
+        self.assertEqual(finding["iocs"]["ips"], [])
+
     def test_strips_hash_algorithm_prefix(self):
         digest = "1bbcb1443bc962e45f5aad53fe3d2c30600e0379715fb6c664cdd3ac126c339e"
         self.assertAccepted("sha256:" + digest, "hash", digest, "sha256")

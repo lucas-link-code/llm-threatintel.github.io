@@ -66,10 +66,7 @@ _Socket printed defanged domains adoptionsanjose[.]com and x132v[.]com, a defang
 
 ### File Hashes
 
-```
-438955bc
-5ee06c5e
-```
+_Socket printed short commit prefixes 438955bc and 5ee06c5e. Those prefixes are not full hashes, so they are not IOC Feed values._
 
 ### Package Indicators
 

@@ -16,6 +16,7 @@ Install:  pip install requests
 
 import faulthandler
 import html
+import ipaddress
 import os
 import sys
 import json
@@ -927,7 +928,7 @@ def generate_post_markdown(finding):
     lines.append(f"# {finding['title']}")
     lines.append("")
     lines.append(f"**Date:** {TODAY}")
-    lines.append(f"**Tags:** {', '.join(finding.get('tags', []))}")
+    lines.append(f"**Tags:** {', '.join(filter_tags(finding.get('tags', [])))}")
     lines.append("")
 
     # Executive Summary
@@ -1625,6 +1626,8 @@ def normalize_ioc_value(value, ioc_type):
         host = extract_url_host(cleaned)
         if not host:
             return None, None, 'malformed URL value', None
+        if url_host_ip(host) is not None:
+            return None, None, 'url_path host is an IP address', None
         if host and ref_domains:
             for ref_domain in ref_domains:
                 ref = ref_domain.lower()
@@ -1645,9 +1648,37 @@ def normalize_ioc_value(value, ioc_type):
     new_type = ioc_type
     if ioc_type in ('hash', 'sha256', 'sha1', 'md5'):
         cleaned = strip_hash_algorithm_prefix(cleaned)
+        if not HEX_RE.match(cleaned) or len(cleaned) not in (32, 40, 64):
+            return None, None, 'hash IOC must be 32, 40, or 64 hex chars', None
         new_type = classify_hash(cleaned)
 
     return cleaned, new_type, None, context_note
+
+
+def url_host_ip(host):
+    """Return an IP address when the URL host is an IP, else None."""
+    try:
+        return ipaddress.ip_address(host)
+    except ValueError:
+        return None
+
+
+def public_ip_from_url(value):
+    """Return a public IP host from a URL, or None for domains and non-public IPs."""
+    host = extract_url_host(str(value or ""))
+    addr = url_host_ip(host) if host else None
+    if addr is None:
+        return None
+    if (
+        addr.is_private
+        or addr.is_loopback
+        or addr.is_link_local
+        or addr.is_multicast
+        or addr.is_reserved
+        or addr.is_unspecified
+    ):
+        return None
+    return str(addr)
 
 
 FINDING_IOC_LISTS = (
@@ -1674,6 +1705,7 @@ def sanitize_finding_iocs(finding):
     if not isinstance(finding_iocs, dict):
         return 0
     skipped = 0
+    promoted_ips = []
     for list_key, ioc_type, dict_key in FINDING_IOC_LISTS:
         items = finding_iocs.get(list_key)
         if not isinstance(items, list):
@@ -1685,11 +1717,26 @@ def sanitize_finding_iocs(finding):
             if cleaned is None:
                 skipped += 1
                 print(f"  Skipped malformed IOC: {raw!r} (reason: {reason})")
+                if ioc_type == "url_path":
+                    public_ip = public_ip_from_url(raw)
+                    if public_ip:
+                        promoted_ips.append(public_ip)
                 continue
             if ioc_type in ('hash', 'sha256', 'sha1', 'md5') and cleaned != str(raw).strip():
                 print(f"  Normalized hash IOC: {raw!r} -> {cleaned}")
             kept.append(cleaned)
         finding_iocs[list_key] = kept
+    if promoted_ips:
+        ips = finding_iocs.get("ips")
+        if not isinstance(ips, list):
+            ips = []
+        existing = {str(item).strip() for item in ips}
+        for ip in promoted_ips:
+            if ip not in existing:
+                ips.append(ip)
+                existing.add(ip)
+                print(f"  Kept public IP from rejected URL path: {ip}")
+        finding_iocs["ips"] = ips
     return skipped
 
 

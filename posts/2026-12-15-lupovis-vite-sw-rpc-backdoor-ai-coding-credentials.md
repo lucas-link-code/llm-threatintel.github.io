@@ -55,21 +55,15 @@ _Lupovis states that the post ends with a full indicator list; the values record
 
 ### Full URL Paths
 
-```
-http://127.0.0.1:5173/_sw_rpc
-```
+_Lupovis printed the local URL http://127.0.0.1:5173/_sw_rpc. A loopback URL is not an IOC Feed value._
 
 ### Splunk Format
 
-```
-"http://127.0.0.1:5173/_sw_rpc"
-```
+_No IOCs available for Splunk query_
 
 ### File Hashes
 
-```
-IlzpWhlT3hHat
-```
+_Lupovis printed IlzpWhlT3hHat. That value is not a hex hash, so it is not an IOC Feed value._
 
 ### Package Indicators
 
