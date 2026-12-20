@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration",
+      "title": "CVE-2026-42271 Lets Attackers Use LiteLLM MCP Endpoints to Carry Proxy Credentials Out",
+      "date": "2026-12-20",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "mcp-security",
+        "llmjacking"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Kinryū Labs, CVE-2026-42271 is a command execution flaw in two LiteLLM preview endpoints that accept MCP server configurations and launch the supplied stdio command as a subprocess. Kinryū Labs recorded 769 requests to the MCP test endpoints from 33 addresses in the week to 18 December 2026, and on 18 December a ten address run registered definitions that spliced the proxy's master key and provider API key into URLs on a collection host. Defenders running a self hosted LiteLLM proxy should upgrade past 1.83.6, block the two MCP test endpoints, and rotate the master key, virtual keys, and database and cache credentials.",
+      "file": "2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.md"
+    },
+    {
+      "id": "2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware",
+      "title": "Fake GitHub Fixes on OpenAI Codex and Claude Code Issues Push PowerShell Loader",
+      "date": "2026-12-20",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "malicious-tool",
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to BleepingComputer, threat actors replied to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, Bambu Studio, and v2rayN with tailored fake fixes that direct users to run a PowerShell command installing malware, and at least one developer appears to have run the command. The comments came from 36 accounts across 45 repositories and point to the same domain. Defenders should treat PowerShell fetch and execute one liners in issue threads as hostile, and anyone who ran a command should treat the device as compromised and rotate credentials and tokens from a clean machine.",
+      "file": "2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.md"
+    },
+    {
       "id": "2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover",
       "title": "Vero Security Discloses Critical LiteLLM Parsing Flaw Enabling AI Fleet Takeover",
       "date": "2026-12-19",

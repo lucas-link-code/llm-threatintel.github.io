@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7631,6 +7631,24 @@
       "first_seen": "2026-12-19",
       "source": "Vero Security",
       "campaign": "vero-security-litellm-parsing-flaw-ai-fleet-takeover",
+      "status": "active"
+    },
+    {
+      "value": "syslog.sbs",
+      "type": "domain",
+      "context": "Fake GitHub Fixes on OpenAI Codex and Claude Code Issues Push PowerShell Loader",
+      "first_seen": "2026-12-20",
+      "source": "BleepingComputer",
+      "campaign": "fake-github-fixes-codex-claude-code-powershell-malware",
+      "status": "active"
+    },
+    {
+      "value": "135.126.63.96",
+      "type": "ip",
+      "context": "Fake GitHub Fixes on OpenAI Codex and Claude Code Issues Push PowerShell Loader",
+      "first_seen": "2026-12-20",
+      "source": "BleepingComputer",
+      "campaign": "fake-github-fixes-codex-claude-code-powershell-malware",
       "status": "active"
     }
   ]

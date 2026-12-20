@@ -7707,6 +7707,36 @@
       "validated_at": "2026-12-19T08:56:40+00:00",
       "validation_version": "1.0.0",
       "warnings": []
+    },
+    "2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration": {
+      "content_hash": "0f754b479e36e6a006e63ecaa0fd1ca345e7c26c96fca4ec418e0ce8f07a95dd",
+      "evidence_status": "validated",
+      "file": "2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.md",
+      "posts_index_hash": "2c47af87b5fe9390eb3d1662449ba83e268c03c61807a114aa8eaf6de11a0f26",
+      "report_id": "2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration",
+      "review_required": [],
+      "source_urls": [
+        "https://kinryu.sh/reports/litellm-mcp-stdio-credential-exfiltration/"
+      ],
+      "structure_status": "validated",
+      "validated_at": "2026-12-20T09:03:38+00:00",
+      "validation_version": "1.0.0",
+      "warnings": []
+    },
+    "2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware": {
+      "content_hash": "8f4c52ff805b6eb9d9a924576bb379e20cde008a06603314d7d37f6f0816980d",
+      "evidence_status": "validated",
+      "file": "2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.md",
+      "posts_index_hash": "9501fb2cd9c1a70973c72ca8f851e9520b57cfcf6aaffe74c520dd6601397756",
+      "report_id": "2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware",
+      "review_required": [],
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+      ],
+      "structure_status": "validated",
+      "validated_at": "2026-12-20T09:03:38+00:00",
+      "validation_version": "1.0.0",
+      "warnings": []
     }
   },
   "validation_version": "1.0.0"

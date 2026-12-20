@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -2562,7 +2562,11 @@
         "campaign owned server",
         "Network exposed Vite dev servers",
         "Internet Archive Save Page Now",
-        "ntfy.sh"
+        "ntfy.sh",
+        "GitHub issue comments on OpenAI Codex, Anthropic Claude Code, Bambu Studio, v2rayN, and Audacity",
+        "Internet exposed LiteLLM MCP test endpoints",
+        "LiteLLM completions endpoint",
+        "LiteLLM admin API"
       ],
       "ttps": [
         "T1598.003 - Spearphishing Link",
@@ -2626,7 +2630,11 @@
         "T1071.001 - Application Layer Protocol: Web Protocols",
         "T1195.001 - Compromise Software Dependencies and Development Tools",
         "T1190 - Exploit Public Facing Application",
-        "T1555.001 - Credentials from Password Stores: Keychain"
+        "T1555.001 - Credentials from Password Stores: Keychain",
+        "T1059.004 - Unix Shell",
+        "T1136 - Create Account",
+        "T1090.002 - External Proxy",
+        "T1041 - Exfiltration Over C2 Channel"
       ],
       "description": "An unknown threat actor that operated with human guided LLM assistance across three successive compromises of Apereo CAS. CrowdStrike observed the actor adapt to each environment in real time, respond within seconds, and reverse engineer a proprietary encryption class in under six minutes using only tools already present on the host. Language artifacts suggest a Turkish speaking operator, but the activity time frame indicates a time zone between UTC+7 and UTC+10 or UTC-8 to UTC-6, with work on Monday, Friday, and Sunday outside standard Turkish business hours. Follow on activity was consistent with initial access broker operations that pre position access for later ransomware attacks.",
       "attribution": "Unattributed; exploitation appears widespread but no specific actor attribution available"

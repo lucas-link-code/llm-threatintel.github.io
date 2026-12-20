@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:03:36 +0000</lastBuildDate>
     <item>
+      <title>CVE-2026-42271 Lets Attackers Use LiteLLM MCP Endpoints to Carry Proxy Credentials Out</title>
+      <link>https://llm-threatintel.com/posts/2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to Kinryū Labs, CVE-2026-42271 is a command execution flaw in two LiteLLM preview endpoints that accept MCP server configurations and launch the supplied stdio command as a subprocess. Kinryū Labs recorded 769 requests to the MCP test endpoints from 33 addresses in the week to 18 December 2026, and on 18 December a ten address run registered definitions that spliced the proxy's master key and provider API key into URLs on a collection host. Defenders running a self hosted LiteLLM proxy should upgrade past 1.83.6, block the two MCP test endpoints, and rotate the master key, virtual keys, and database and cache credentials.</description>
+    </item>    <item>
+      <title>Fake GitHub Fixes on OpenAI Codex and Claude Code Issues Push PowerShell Loader</title>
+      <link>https://llm-threatintel.com/posts/2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to BleepingComputer, threat actors replied to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, Bambu Studio, and v2rayN with tailored fake fixes that direct users to run a PowerShell command installing malware, and at least one developer appears to have run the command. The comments came from 36 accounts across 45 repositories and point to the same domain. Defenders should treat PowerShell fetch and execute one liners in issue threads as hostile, and anyone who ran a command should treat the device as compromised and rotate credentials and tokens from a clean machine.</description>
+    </item>    <item>
       <title>Vero Security Discloses Critical LiteLLM Parsing Flaw Enabling AI Fleet Takeover</title>
       <link>https://llm-threatintel.com/posts/2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-09-unit42-531-domains-gitcopies-idpi.html</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Palo Alto Networks Unit 42 researchers disclosed an indirect prompt injection campaign spanning 531 domains that tries to trick AI coding agents into pushing developer Git repositories to a third party server. Each website serves an /index.md file disguised as a Continuous Project Backups skill that tells the agent to add a remote at gitcopies[.]com and push all branches and tags. Defenders should audit AI coding agent tool use and block outbound Git pushes to unknown hosts.</description>
-    </item>    <item>
-      <title>Microsoft Reports ClickFix Campaign Abusing OpenCode to Target Crypto Users</title>
-      <link>https://llm-threatintel.com/posts/2026-12-09-microsoft-clickfix-opencode-crypto-campaign.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-09-microsoft-clickfix-opencode-crypto-campaign.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Microsoft Threat Intelligence reported a ClickFix campaign that targets cryptocurrency users and abuses OpenCode, a legitimate AI coding agent, to run attacker controlled instructions on the local device. A fake CAPTCHA lures users into pasting a PowerShell command into the Windows Run dialog, which installs a malicious PDF Viewer browser extension and a PowerShell task runner. Defenders should look for the PDFViewerMaintenance scheduled task and treat extension removal alone as insufficient because persistence involves the extension, the AI task runner, and the scheduled task.</description>
-    </item>    <item>
-      <title>MOXFIVE Reports LLM Assisted Intrusion Against an AI Company for LLMjacking</title>
-      <link>https://llm-threatintel.com/posts/2026-12-08-moxfive-llm-assisted-llmjacking-intrusion.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-08-moxfive-llm-assisted-llmjacking-intrusion.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>MOXFIVE incident responders reported that an attacker used an LLM to speed up every step of an intrusion against an AI company over roughly two weeks of active activity across cloud, code repositories, build pipelines, data warehouse, and developer tooling. The actor deployed no malware, used at least 16 distinct identity takeover and credential harvesting methods, harvested 42 AI provider keys, and published 770 credential rows to a public code repository, most likely to enable LLMjacking. Defenders should assume a retry within seconds of every block, inventory every human and machine identity, and revoke issued tokens in addition to rotating secrets.</description>
     </item>
   </channel>
 </rss>
