@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7438,6 +7438,28 @@
       ],
       "ttps": [],
       "description": "Socket reported that seven commits were pushed directly to main of the public bex-co/bex repository on December 15, 2026 under the repository maintainer's Git identity. Socket recorded a similar pattern against the Redis organization on GitHub on December 14, 2026 and stated that no shared indicator links the two incidents and that it is not attributing them to a common actor.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "massimotest2028",
+      "names": [
+        "massimotest2028"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "disrupted",
+      "distribution": [
+        "GitHub pull requests",
+        "GitHub Actions",
+        "Vercel preview builds",
+        "Netlify preview builds",
+        "Claude Code"
+      ],
+      "ttps": [
+        "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
+        "T1567 - Exfiltration Over Web Service"
+      ],
+      "description": "StepSecurity tracks massimotest2028 (user ID 337755175) as the GitHub account behind 20 pull requests against 11 public repositories on 18 and 19 December 2026. According to StepSecurity, the account has been deleted or suspended, its pull requests, issues and commit pages return 404, and the commits remain readable through the target repositories. StepSecurity reported that the account appears to have been created about 4 October 2026, that it found no sibling accounts, that the pace and the tailoring of each attack suggest AI assistance, which is unconfirmed, and did not attribute the activity to a known threat actor.",
       "attribution": "Unattributed"
     }
   ]

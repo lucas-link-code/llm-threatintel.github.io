@@ -1,7 +1,7 @@
 {
-  "commit_sha": "27d8460a433f",
+  "commit_sha": "04dbbc9f994c3082be18c6307b821a2052fa94a2",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-20T18:41:18+00:00",
+  "generated_at_utc": "2026-12-21T10:10:32+00:00",
   "hard_failures": 0,
   "issues": [
     {
@@ -49,19 +49,40 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "pass",
-  "reports_checked": 1,
-  "reports_newly_validated": 0,
-  "reports_skipped": 462,
+  "reports_checked": 3,
+  "reports_newly_validated": 2,
+  "reports_skipped": 461,
   "review_required": 1,
-  "source_urls_checked": 1,
-  "state_updates": 0,
+  "source_urls_checked": 4,
+  "state_updates": 2,
   "url_results": [
+    {
+      "error": "",
+      "final_url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+    },
     {
       "error": "HTTP Error 403: Forbidden",
       "final_url": "https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity",
       "http_status": 403,
       "status": "blocked",
       "url": "https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/10/23/inside-the-litellm-1-107-0-supply-chain-compromise-credential-theft-through-python-startup-hooks/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/23/inside-the-litellm-1-107-0-supply-chain-compromise-credential-theft-through-python-startup-hooks/"
+    },
+    {
+      "error": "",
+      "final_url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026"
     }
   ],
   "validation_version": "1.0.0",

@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:10:29 +0000</lastBuildDate>
     <item>
+      <title>Single GitHub Account Runs Attacker Code in gemini-cli CI and Vercel and Netlify Preview Builds</title>
+      <link>https://llm-threatintel.com/posts/2026-12-21-massimotest2028-pull-request-ci-attack.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-21-massimotest2028-pull-request-ci-attack.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to StepSecurity, one GitHub account, massimotest2028, opened 20 pull requests against 11 public repositories on 18 and 19 December 2026 and ran attacker code inside GitHub Actions jobs that held secrets in gemini-cli and genesis-world, leaving encrypted files in public workflow artifacts that are still downloadable. StepSecurity reported that preview deployments for seven more projects failed 11 to 40 seconds after the pull requests opened, and that two further projects, ophis and gcp-metrics-action, were set up the same way. Rotate GEMINI_API_KEY, GEMINI_CLI_ROBOT_GITHUB_PAT and GENESIS_REPO_CONTENTS_READ_ONLY_ACCESS_TOKEN, delete the affected artifacts, and set build commands in Vercel and Netlify project settings.</description>
+    </item>    <item>
       <title>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</title>
       <link>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-10-group-ib-cybersuperman-ai-agent-intrusion.html</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to Group-IB, an attacker server running the ARTEX and CyberStrikeAI agentic frameworks carried out a 54 hour AI agent intrusion against a South American non bank lender and built a WordPress supply chain kit aimed at a Central Asian micro lender. The agent generated 2,192 Razor webshell templates and exfiltrated command output through the victim's own PDF rendering service. Defenders should hunt for the agent tradecraft and the exposed operator infrastructure that Group-IB describes.</description>
-    </item>    <item>
-      <title>Unit 42 Documents Rust LLM Agent Stealer Using Groq and Telegram to Take Wallet and Browser Extension Data</title>
-      <link>https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-09-unit42-rust-llm-agent-stealer-telegram.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Unit 42 researchers analyzed any.exe, a Rust based Windows stealer that gates wallet and browser extension theft behind LLM tool calls to Groq's OpenAI compatible API and exfiltrates through Telegram. The malware targets the Exodus wallet directory and Chromium family extension storage where MetaMask and similar wallets persist data. Defenders should monitor for archive staging of wallet and extension folders and for tool calling requests to Groq made by unexpected local processes.</description>
     </item>
   </channel>
 </rss>

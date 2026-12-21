@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-21-massimotest2028-pull-request-ci-attack",
+      "title": "Single GitHub Account Runs Attacker Code in gemini-cli CI and Vercel and Netlify Preview Builds",
+      "date": "2026-12-21",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to StepSecurity, one GitHub account, massimotest2028, opened 20 pull requests against 11 public repositories on 18 and 19 December 2026 and ran attacker code inside GitHub Actions jobs that held secrets in gemini-cli and genesis-world, leaving encrypted files in public workflow artifacts that are still downloadable. StepSecurity reported that preview deployments for seven more projects failed 11 to 40 seconds after the pull requests opened, and that two further projects, ophis and gcp-metrics-action, were set up the same way. Rotate GEMINI_API_KEY, GEMINI_CLI_ROBOT_GITHUB_PAT and GENESIS_REPO_CONTENTS_READ_ONLY_ACCESS_TOKEN, delete the affected artifacts, and set build commands in Vercel and Netlify project settings.",
+      "file": "2026-12-21-massimotest2028-pull-request-ci-attack.md"
+    },
+    {
       "id": "2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration",
       "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
       "date": "2026-12-20",
