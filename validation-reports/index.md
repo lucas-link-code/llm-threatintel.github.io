@@ -5,10 +5,10 @@ The validator result is preserved here so Lucas can review and assign remediatio
 
 ## Latest Run
 
-- GitHub run ID: `50777217532`
-- Validator exit code: `2`
-- Generated at UTC: `2026-12-21T10:10:32+00:00`
-- Hard failures: `0`
+- GitHub run ID: `51027084710`
+- Validator exit code: `1`
+- Generated at UTC: `2026-12-22T09:53:43+00:00`
+- Hard failures: `1`
 - Warnings: `4`
 - Review required: `1`
 - Latest Markdown: [latest-validation-report.md](latest-validation-report.md)
@@ -23,6 +23,7 @@ The validator result is preserved here so Lucas can review and assign remediatio
 
 ## Recent Run Reports
 
+- [20261222-095343Z-run-51027084710.md](runs/2026/12/20261222-095343Z-run-51027084710.md)
 - [20261221-101032Z-run-50777217532.md](runs/2026/12/20261221-101032Z-run-50777217532.md)
 - [20261220-105552Z-run-50615901590.md](runs/2026/12/20261220-105552Z-run-50615901590.md)
 - [20261220-090339Z-run-50605091207.md](runs/2026/12/20261220-090339Z-run-50605091207.md)
@@ -42,10 +43,10 @@ The validator result is preserved here so Lucas can review and assign remediatio
 - [20261206-112854Z-run-47643944915.md](runs/2026/12/20261206-112854Z-run-47643944915.md)
 - [20261205-113405Z-run-47515018816.md](runs/2026/12/20261205-113405Z-run-47515018816.md)
 - [20261204-035737Z-run-47262867197.md](runs/2026/12/20261204-035737Z-run-47262867197.md)
-- [20261203-014304Z-run-47013759201.md](runs/2026/12/20261203-014304Z-run-47013759201.md)
 
 ## Review-Required Reports
 
+- [20261222-095343Z-run-51027084710.md](review-required/20261222-095343Z-run-51027084710.md)
 - [20261221-101032Z-run-50777217532.md](review-required/20261221-101032Z-run-50777217532.md)
 - [20261220-105552Z-run-50615901590.md](review-required/20261220-105552Z-run-50615901590.md)
 - [20261220-090339Z-run-50605091207.md](review-required/20261220-090339Z-run-50605091207.md)
@@ -65,7 +66,6 @@ The validator result is preserved here so Lucas can review and assign remediatio
 - [20261206-112854Z-run-47643944915.md](review-required/20261206-112854Z-run-47643944915.md)
 - [20261203-014304Z-run-47013759201.md](review-required/20261203-014304Z-run-47013759201.md)
 - [20261201-120446Z-run-46642370879.md](review-required/20261201-120446Z-run-46642370879.md)
-- [20261120-105836Z-run-44723660052.md](review-required/20261120-105836Z-run-44723660052.md)
 
 ## Mobile Review Notes
 

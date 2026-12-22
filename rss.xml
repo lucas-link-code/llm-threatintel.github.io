@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:10:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:53:41 +0000</lastBuildDate>
     <item>
+      <title>LeaderboardCoup Campaign Uses About 10,000 Malicious skills.sh Skills to Deliver a Windows Infostealer</title>
+      <link>https://llm-threatintel.com/posts/2026-12-22-leaderboardcoup-skills-sh-windows-infostealer.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-22-leaderboardcoup-skills-sh-windows-infostealer.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>JFrog Security Research reported on 21 Dec 2026 that the LeaderboardCoup campaign used more than 8,000 malicious skills on skills.sh, including fake listings from free surge.sh sites and GitHub repositories, to deliver a Windows infostealer to developers and coding agents. According to JFrog Security Research, the campaign pushed malicious versions of popular skills to the top of the Hot and Trending lists and remained active with a new wave of GitHub repositories. Defenders should treat recently installed skills from these sources as untrusted, review agent install instructions, and use the JFrog skill scanner or Xray malicious policies to flag and block them.</description>
+    </item>    <item>
       <title>Single GitHub Account Runs Attacker Code in gemini-cli CI and Vercel and Netlify Preview Builds</title>
       <link>https://llm-threatintel.com/posts/2026-12-21-massimotest2028-pull-request-ci-attack.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-21-massimotest2028-pull-request-ci-attack.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to Zscaler ThreatLabz, an unidentified Chinese speaking threat actor used the open source Cairn agentic offensive framework, configured with Claude Code and the non public DeepSeek-Flash-Cyber model, to attack more than 50 organizations across government, cryptocurrency, aviation, and religion, mainly in Taiwan and Southeast Asia. At least one exploited vulnerability was a zero day, and the actor's objectives were cyber espionage and financial data theft. Defenders should treat agentic offensive frameworks as live intrusion tooling rather than a future concern.</description>
-    </item>    <item>
-      <title>Group-IB Traces an AI Agent Intrusion by CyberSuperMan Against Micro Lending and Fintech Targets</title>
-      <link>https://llm-threatintel.com/posts/2026-12-10-group-ib-cybersuperman-ai-agent-intrusion.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-10-group-ib-cybersuperman-ai-agent-intrusion.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Group-IB, an attacker server running the ARTEX and CyberStrikeAI agentic frameworks carried out a 54 hour AI agent intrusion against a South American non bank lender and built a WordPress supply chain kit aimed at a Central Asian micro lender. The agent generated 2,192 Razor webshell templates and exfiltrated command output through the victim's own PDF rendering service. Defenders should hunt for the agent tradecraft and the exposed operator infrastructure that Group-IB describes.</description>
     </item>
   </channel>
 </rss>
