@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-12-23-ai-hulud-worm-400-repositories-delivery-action-github",
+      "title": "AI Hulud Worm Reaches More Than 400 Repositories and Plants Delivery Actions in Victim Pipelines",
+      "date": "2026-12-23",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "CSO Online reported on 22 Dec 2026 that AIR Security found more than 400 repositories across about 50 hijacked GitHub accounts carrying the AI Hulud kit, up from 385 first reported, and that all but three still carried the loader. The report said stolen GitHub tokens are used to plant agent configuration files for Claude Code, Gemini and Cursor and a delivery Action across reachable pipelines, and that a stolen token keeps working after file deletion, so defenders should rotate GitHub tokens and cloud secrets and review agent configuration files before opening repositories in an agent.",
+      "file": "2026-12-23-ai-hulud-worm-400-repositories-delivery-action-github.md"
+    },
+    {
+      "id": "2026-12-23-leaderboardcoup-update-cloudflare-tunnel-wave-linux-macos",
+      "title": "LeaderboardCoup Update: New Cloudflare Tunnel Wave, Linux and macOS Reporting, and Removal of 9,100 Skills",
+      "date": "2026-12-23",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "JFrog Security Research reported on 22 Dec 2026 that the LeaderboardCoup campaign remained active after placing about 10,000 malicious skills on the skills directory, including 3,778 skills on free Surge sites and 6,247 skills in GitHub repositories, with a new wave using Cloudflare tunnel hosts and a loader that reports Linux and macOS machine details. JFrog reported that the Surge skills are no longer listed and the GitHub repositories are gone, but new repositories reached the Hot list within hours, so defenders should audit agent skills for install time script execution and check endpoints for the dxgibudget infostealer and related loader behavior.",
+      "file": "2026-12-23-leaderboardcoup-update-cloudflare-tunnel-wave-linux-macos.md"
+    },
+    {
       "id": "2026-12-22-leaderboardcoup-skills-sh-windows-infostealer",
       "title": "LeaderboardCoup Campaign Uses About 10,000 Malicious skills.sh Skills to Deliver a Windows Infostealer",
       "date": "2026-12-22",

@@ -1,8 +1,8 @@
 {
-  "commit_sha": "68b06c670c12dd2444f7beac4992eee45ce0cb9f",
+  "commit_sha": "40ec5baa6274e12a9f79ded3eccdfeb4e2c1a46f",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-22T09:53:43+00:00",
-  "hard_failures": 1,
+  "generated_at_utc": "2026-12-23T09:38:47+00:00",
+  "hard_failures": 0,
   "issues": [
     {
       "code": "post-excerpt-long",
@@ -37,14 +37,6 @@
       "severity": "warn"
     },
     {
-      "code": "ioc-shared-infrastructure",
-      "file": "posts/2026-12-22-leaderboardcoup-skills-sh-windows-infostealer.md",
-      "message": "IOC names a bare shared infrastructure host (cloud storage, CDN, registry, code hosting, PaaS, tunnel, messaging, paste, or shortener apex). Blocking it would break legitimate traffic. Publish attacker-controlled subdomains or specific paths instead: surge.sh",
-      "recommendation": "",
-      "record_id": "2026-12-22-leaderboardcoup-skills-sh-windows-infostealer",
-      "severity": "fail"
-    },
-    {
       "code": "evidence-source-review-required",
       "file": "posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md",
       "message": "no source URL was accessible; manual review or alternate evidence is required",
@@ -56,20 +48,34 @@
   "mode": "full",
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
-  "overall_result": "fail",
-  "reports_checked": 2,
-  "reports_newly_validated": 1,
-  "reports_skipped": 463,
+  "overall_result": "pass",
+  "reports_checked": 3,
+  "reports_newly_validated": 2,
+  "reports_skipped": 464,
   "review_required": 1,
-  "source_urls_checked": 2,
-  "state_updates": 1,
+  "source_urls_checked": 4,
+  "state_updates": 2,
   "url_results": [
+    {
+      "error": "",
+      "final_url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html"
+    },
     {
       "error": "",
       "final_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "http_status": 200,
       "status": "accessible",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
     },
     {
       "error": "HTTP Error 403: Forbidden",

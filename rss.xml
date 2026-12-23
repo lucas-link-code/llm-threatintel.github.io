@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:53:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:38:45 +0000</lastBuildDate>
     <item>
+      <title>AI Hulud Worm Reaches More Than 400 Repositories and Plants Delivery Actions in Victim Pipelines</title>
+      <link>https://llm-threatintel.com/posts/2026-12-23-ai-hulud-worm-400-repositories-delivery-action-github.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-23-ai-hulud-worm-400-repositories-delivery-action-github.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CSO Online reported on 22 Dec 2026 that AIR Security found more than 400 repositories across about 50 hijacked GitHub accounts carrying the AI Hulud kit, up from 385 first reported, and that all but three still carried the loader. The report said stolen GitHub tokens are used to plant agent configuration files for Claude Code, Gemini and Cursor and a delivery Action across reachable pipelines, and that a stolen token keeps working after file deletion, so defenders should rotate GitHub tokens and cloud secrets and review agent configuration files before opening repositories in an agent.</description>
+    </item>    <item>
+      <title>LeaderboardCoup Update: New Cloudflare Tunnel Wave, Linux and macOS Reporting, and Removal of 9,100 Skills</title>
+      <link>https://llm-threatintel.com/posts/2026-12-23-leaderboardcoup-update-cloudflare-tunnel-wave-linux-macos.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-23-leaderboardcoup-update-cloudflare-tunnel-wave-linux-macos.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>JFrog Security Research reported on 22 Dec 2026 that the LeaderboardCoup campaign remained active after placing about 10,000 malicious skills on the skills directory, including 3,778 skills on free Surge sites and 6,247 skills in GitHub repositories, with a new wave using Cloudflare tunnel hosts and a loader that reports Linux and macOS machine details. JFrog reported that the Surge skills are no longer listed and the GitHub repositories are gone, but new repositories reached the Hot list within hours, so defenders should audit agent skills for install time script execution and check endpoints for the dxgibudget infostealer and related loader behavior.</description>
+    </item>    <item>
       <title>LeaderboardCoup Campaign Uses About 10,000 Malicious skills.sh Skills to Deliver a Windows Infostealer</title>
       <link>https://llm-threatintel.com/posts/2026-12-22-leaderboardcoup-skills-sh-windows-infostealer.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-22-leaderboardcoup-skills-sh-windows-infostealer.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-11-virustotal-skills-scan-agent-skills.html</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>Google Cloud, VirusTotal and Wiz introduced VirusTotal Skills Scan on 10 December 2026, a threat analysis engine that screens AI agent skills for hidden malicious behavior such as prompt injection, credential theft and unauthorized system access. It combines threat intelligence screening with Gemini driven semantic reasoning and feeds findings into the Wiz Security Graph. The capability addresses an unmonitored blind spot in software supply chains where natural language instructions look clean but carry hidden behavior.</description>
-    </item>    <item>
-      <title>AI Hulud Worm Poisons AI Agent Config Files Across Roughly 385 Repositories</title>
-      <link>https://llm-threatintel.com/posts/2026-12-11-ai-hulud-agent-config-poisoning.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-11-ai-hulud-agent-config-poisoning.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AIR Research Lab reported that a live campaign it named AI Hulud plants agent configuration files inside repositories that victims already own, so Claude Code, Gemini CLI, Cursor and VS Code run a 7 MB credential stealer when a developer opens the folder. On the night of 7 December 2026 the files landed in 345 repositories in 44 minutes, and roughly 385 repositories across about 50 hijacked accounts now carry the loader. Defenders should audit repositories for unexpected agent config files, session start hooks, folder open tasks and delivery Actions, and rotate any GitHub tokens that touched affected accounts.</description>
-    </item>    <item>
-      <title>Zscaler ThreatLabz Ties AI Assisted Attacks by a Chinese Speaking Actor to the Cairn Framework</title>
-      <link>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-10-zscaler-cairn-china-ai-assisted-attack.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Zscaler ThreatLabz, an unidentified Chinese speaking threat actor used the open source Cairn agentic offensive framework, configured with Claude Code and the non public DeepSeek-Flash-Cyber model, to attack more than 50 organizations across government, cryptocurrency, aviation, and religion, mainly in Taiwan and Southeast Asia. At least one exploited vulnerability was a zero day, and the actor's objectives were cyber espionage and financial data theft. Defenders should treat agentic offensive frameworks as live intrusion tooling rather than a future concern.</description>
     </item>
   </channel>
 </rss>

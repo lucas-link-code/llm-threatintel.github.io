@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7279,7 +7279,8 @@
       "id": "ai-hulud",
       "names": [
         "AI Hulud",
-        "Shai-Hulud variant"
+        "Shai-Hulud variant",
+        "AI Hulud kit"
       ],
       "type": "supply_chain_campaign",
       "first_seen": "2026-12",
@@ -7287,7 +7288,10 @@
       "distribution": [
         "GitHub repositories accessed with stolen tokens",
         "Victim GitHub Actions pipelines via an injected delivery Action",
-        "GitHub repositories"
+        "GitHub repositories",
+        "Hijacked GitHub accounts",
+        "Agent configuration files for Claude Code, Gemini and Cursor",
+        "GitHub Actions pipelines"
       ],
       "ttps": [
         "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
@@ -7465,7 +7469,8 @@
     {
       "id": "leaderboardcoup-operator",
       "names": [
-        "LeaderboardCoup operator"
+        "LeaderboardCoup operator",
+        "LeaderboardCoup"
       ],
       "type": "supply_chain_campaign",
       "first_seen": "2026-12",
@@ -7473,11 +7478,16 @@
       "distribution": [
         "skills.sh",
         "surge.sh",
-        "GitHub"
+        "GitHub",
+        "skills directory",
+        "Free Surge sites",
+        "GitHub kit repositories",
+        "Cloudflare tunnel hosts",
+        "Other free tunnel services"
       ],
       "ttps": [],
-      "description": "JFrog Security Research described an operator who published skills from free surge.sh sites, made them look popular, and pushed them to the top of the skills.sh Hot list. According to JFrog Security Research, the campaign was not attributed to a named threat actor, and the attack remained active with a new wave from freshly created GitHub repositories ending in -kit.",
-      "attribution": "Unattributed"
+      "description": "JFrog reported that an operator published thousands of agent skills named after popular developer skills, filled the skills directory Hot and Trending lists, and shipped a loader that drops the dxgibudget infostealer on Windows and reports Linux and macOS machine details. JFrog reported that the operator rotated hosting across free Surge sites, GitHub kit repositories and Cloudflare tunnel hosts, and that the campaign was still active after takedowns.",
+      "attribution": "Unattributed; JFrog did not name an actor"
     }
   ]
 }
