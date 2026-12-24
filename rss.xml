@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:38:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:54:23 +0000</lastBuildDate>
     <item>
+      <title>Microsoft Analyzes Exposed Agentic Offensive Framework Instances and Recovered Attacker-Agent Conversations</title>
+      <link>https://llm-threatintel.com/posts/2026-12-24-microsoft-exposed-agentic-offensive-framework-conversations.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-24-microsoft-exposed-agentic-offensive-framework-conversations.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Microsoft Security Blog reported a Research post titled "Behind the prompts: What agentic attackers’ own conversations reveal" published on December 23 and credited to Microsoft Security Research and Microsoft Threat Intelligence. The source text provided for this rewrite contains no affected parties, technical methods, indicators, or detection guidance.</description>
+    </item>    <item>
       <title>AI Hulud Worm Reaches More Than 400 Repositories and Plants Delivery Actions in Victim Pipelines</title>
       <link>https://llm-threatintel.com/posts/2026-12-23-ai-hulud-worm-400-repositories-delivery-action-github.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-23-ai-hulud-worm-400-repositories-delivery-action-github.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details.html</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>CrowdStrike Intelligence reported that the China nexus adversary VAPOR PANDA used the ARTEX agentic offensive framework against approximately 290 organizations in almost 60 countries and territories, and that one operator likely directed the campaign with about 200 short Chinese language prompts. CrowdStrike reported that a single 11 minute password spray locked 129 of 135 accounts at one organization and that ARTEX instances made at least 357,953 LLM calls across 9,068 agent sessions. Defenders should focus on identity containment, endpoint coverage, and anomaly bursts such as mass lockouts and clusters of new web shells, according to CrowdStrike.</description>
-    </item>    <item>
-      <title>Google Threat Intelligence, VirusTotal and Wiz Add Skills Scan to Detect Malicious AI Agent Skills</title>
-      <link>https://llm-threatintel.com/posts/2026-12-11-virustotal-skills-scan-agent-skills.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-11-virustotal-skills-scan-agent-skills.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Google Cloud, VirusTotal and Wiz introduced VirusTotal Skills Scan on 10 December 2026, a threat analysis engine that screens AI agent skills for hidden malicious behavior such as prompt injection, credential theft and unauthorized system access. It combines threat intelligence screening with Gemini driven semantic reasoning and feeds findings into the Wiz Security Graph. The capability addresses an unmonitored blind spot in software supply chains where natural language instructions look clean but carry hidden behavior.</description>
     </item>
   </channel>
 </rss>
