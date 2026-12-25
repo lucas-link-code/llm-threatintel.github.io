@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-25",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7802,6 +7802,42 @@
       "first_seen": "2026-12-21",
       "source": "StepSecurity",
       "campaign": "massimotest2028-pull-request-ci-attack",
+      "status": "active"
+    },
+    {
+      "value": "89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be",
+      "type": "sha1",
+      "context": "Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer",
+      "first_seen": "2026-12-25",
+      "source": "JFrog Security Research",
+      "campaign": "pymilvus-pypi-credential-stealer",
+      "status": "active"
+    },
+    {
+      "value": "131.162.125.176",
+      "type": "ip",
+      "context": "Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer",
+      "first_seen": "2026-12-25",
+      "source": "JFrog Security Research",
+      "campaign": "pymilvus-pypi-credential-stealer",
+      "status": "active"
+    },
+    {
+      "value": "pypi:pymilvus@3.0.6",
+      "type": "package",
+      "context": "Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer",
+      "first_seen": "2026-12-25",
+      "source": "JFrog Security Research",
+      "campaign": "pymilvus-pypi-credential-stealer",
+      "status": "active"
+    },
+    {
+      "value": "pypi:pymilvus@3.1.0rc122",
+      "type": "package",
+      "context": "Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer",
+      "first_seen": "2026-12-25",
+      "source": "JFrog Security Research",
+      "campaign": "pymilvus-pypi-credential-stealer",
       "status": "active"
     }
   ]

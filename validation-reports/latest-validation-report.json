@@ -1,7 +1,7 @@
 {
-  "commit_sha": "e0b92b679c77d33f5ac390d83068cd7c2a058048",
+  "commit_sha": "1889925b2a74c4c23025c950b66d901438dc37b6",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-24T09:54:26+00:00",
+  "generated_at_utc": "2026-12-25T09:56:50+00:00",
   "hard_failures": 0,
   "issues": [
     {
@@ -51,24 +51,17 @@
   "overall_result": "pass",
   "reports_checked": 2,
   "reports_newly_validated": 1,
-  "reports_skipped": 466,
+  "reports_skipped": 467,
   "review_required": 1,
-  "source_urls_checked": 3,
+  "source_urls_checked": 2,
   "state_updates": 1,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "final_url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
-    },
-    {
-      "error": "",
-      "final_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "http_status": 200,
-      "status": "accessible",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+      "url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/"
     },
     {
       "error": "HTTP Error 403: Forbidden",

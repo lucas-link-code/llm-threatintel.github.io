@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:54:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:56:48 +0000</lastBuildDate>
     <item>
+      <title>Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer</title>
+      <link>https://llm-threatintel.com/posts/2026-12-25-pymilvus-pypi-credential-stealer.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-25-pymilvus-pypi-credential-stealer.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>JFrog Security Research reported that the official Milvus Python SDK pymilvus was hijacked and version 3.0.6 was published to PyPI with a credential stealer that runs at import, and that any application, notebook, test run or CI job that ran import pymilvus started a background thread collecting environment variables, shell history and credential files for AWS, Azure, Kubernetes, Vault, Git and AI coding tools including Claude Code, Codex, Gemini and OpenCode. The package has about 3.3 million monthly downloads, and a coding bug stopped the network call, but JFrog Security Research advised treating hosts that imported the version as exposed. Defenders should check whether pymilvus 3.0.6 or 3.1.0rc122 is installed, uninstall it, pin pymilvus==3.0.5 and rotate cloud, Git, Vault, Kubernetes and AI tool credentials on affected hosts and pipelines.</description>
+    </item>    <item>
       <title>Microsoft Analyzes Exposed Agentic Offensive Framework Instances and Recovered Attacker-Agent Conversations</title>
       <link>https://llm-threatintel.com/posts/2026-12-24-microsoft-exposed-agentic-offensive-framework-conversations.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-24-microsoft-exposed-agentic-offensive-framework-conversations.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-13-socket-zotero-mcp-server-compromise.html</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to Socket, malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI through a developer compromise of the maintainer GitHub repository and release workflow, shipping a concealed downloader that fetches native malware for Windows or macOS. Socket reported that the community package has more than 10,000 downloads per week and connects AI assistants to Zotero research libraries. Socket reported that its AI Scanner detected the release in less than a minute and that dynamic analysis showed both payloads failed to run, but the source states this does not make the release safe; defenders should inventory installs, review the CLI invocations that trigger staging, and monitor DNS and network traffic from MCP server processes.</description>
-    </item>    <item>
-      <title>CrowdStrike Details VAPOR PANDA ARTEX Campaign at About 290 Organizations in Nearly 60 Countries</title>
-      <link>https://llm-threatintel.com/posts/2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-12-crowdstrike-vapor-panda-artex-global-campaign-details.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CrowdStrike Intelligence reported that the China nexus adversary VAPOR PANDA used the ARTEX agentic offensive framework against approximately 290 organizations in almost 60 countries and territories, and that one operator likely directed the campaign with about 200 short Chinese language prompts. CrowdStrike reported that a single 11 minute password spray locked 129 of 135 accounts at one organization and that ARTEX instances made at least 357,953 LLM calls across 9,068 agent sessions. Defenders should focus on identity containment, endpoint coverage, and anomaly bursts such as mass lockouts and clusters of new web shells, according to CrowdStrike.</description>
     </item>
   </channel>
 </rss>

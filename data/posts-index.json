@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-25-pymilvus-pypi-credential-stealer",
+      "title": "Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer",
+      "date": "2026-12-25",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "JFrog Security Research reported that the official Milvus Python SDK pymilvus was hijacked and version 3.0.6 was published to PyPI with a credential stealer that runs at import, and that any application, notebook, test run or CI job that ran import pymilvus started a background thread collecting environment variables, shell history and credential files for AWS, Azure, Kubernetes, Vault, Git and AI coding tools including Claude Code, Codex, Gemini and OpenCode. The package has about 3.3 million monthly downloads, and a coding bug stopped the network call, but JFrog Security Research advised treating hosts that imported the version as exposed. Defenders should check whether pymilvus 3.0.6 or 3.1.0rc122 is installed, uninstall it, pin pymilvus==3.0.5 and rotate cloud, Git, Vault, Kubernetes and AI tool credentials on affected hosts and pipelines.",
+      "file": "2026-12-25-pymilvus-pypi-credential-stealer.md"
+    },
+    {
       "id": "2026-12-24-microsoft-exposed-agentic-offensive-framework-conversations",
       "title": "Microsoft Analyzes Exposed Agentic Offensive Framework Instances and Recovered Attacker-Agent Conversations",
       "date": "2026-12-24",
