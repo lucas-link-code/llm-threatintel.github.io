@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:56:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:29:19 +0000</lastBuildDate>
     <item>
+      <title>BleepingComputer Reports Vercel Removal of 9,100 Malicious AI Skills in LeaderboardCoup Supply Chain Attack</title>
+      <link>https://llm-threatintel.com/posts/2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>BleepingComputer reported on 22 December 2026 that Vercel removed 9,100 malicious AI agent skills from the skills.sh directory after a campaign JFrog tracks as LeaderboardCoup flooded the Hot and Trending lists. The skills were designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. Defenders should review shell history for installs from the affected sources and treat the removal as a directory response, because machines where a coding agent already ran a skill require investigation and cleanup.</description>
+    </item>    <item>
+      <title>StepSecurity Details Fingerprint Padding and Final Stage Data Theft in the skills.sh Windows Infostealer</title>
+      <link>https://llm-threatintel.com/posts/2026-12-26-stepsecurity-skills-sh-infostealer-fingerprint-padding-details.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-26-stepsecurity-skills-sh-infostealer-fingerprint-padding-details.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>StepSecurity reported that a campaign researchers call LeaderboardCoup used thousands of fake AI agent skills on skills.sh to drop a Windows information stealer on machines where coding agents ran the skills. The writeup says the final stage steals saved browser passwords, session cookies, cryptocurrency wallet data, and Steam and Roblox sessions. Defenders should review installed skills, check Windows hosts for the dropper path, and treat file hash blocklisting as insufficient.</description>
+    </item>    <item>
       <title>Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer</title>
       <link>https://llm-threatintel.com/posts/2026-12-25-pymilvus-pypi-credential-stealer.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-25-pymilvus-pypi-credential-stealer.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials.html</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>Lupovis reports a second implant family for Vite CVE-2026-140097 that hides an RPC endpoint at /_sw_rpc inside developer dev servers and runs JavaScript payloads in process. It targets AI coding tool credentials first, reading Claude Code, OpenAI Codex and Google OAuth material held by Antigravity and the Gemini CLI. Defenders running Vite dev servers should hunt POSTs to /_sw_rpc, unexpected patches to http.Server.emit, new ed25519 keys in authorized_keys and NOPASSWD sudoers entries.</description>
-    </item>    <item>
-      <title>Palo Alto Networks Reconstructs rapidworker1 Campaign That Hid a GCleaner Trojan Behind 104 ClawHub AI Skills</title>
-      <link>https://llm-threatintel.com/posts/2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-14-rapidworker1-clawhub-ai-skills-marketplace-bypass.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Palo Alto Networks, the rapidworker1 campaign published 104 working AI skills on the ClawHub marketplace between October 21 and 23, 2026 while hiding a first stage Trojan in an external password protected ZIP. Palo Alto Networks reported that every skill pointed users to an optional Windows companion app on GitHub that delivered toolkit.exe, a GCleaner pay per install Trojan, and that all 104 skills were still live a month later even after GitHub removed the attacker account. Defenders should treat any skill download or companion installer as untrusted.</description>
-    </item>    <item>
-      <title>Socket Analyzes Compromised zotero-mcp-server 0.18.1 Release Delivering Native Windows and macOS Malware</title>
-      <link>https://llm-threatintel.com/posts/2026-12-13-socket-zotero-mcp-server-compromise.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-13-socket-zotero-mcp-server-compromise.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Socket, malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI through a developer compromise of the maintainer GitHub repository and release workflow, shipping a concealed downloader that fetches native malware for Windows or macOS. Socket reported that the community package has more than 10,000 downloads per week and connects AI assistants to Zotero research libraries. Socket reported that its AI Scanner detected the release in less than a minute and that dynamic analysis showed both payloads failed to run, but the source states this does not make the release safe; defenders should inventory installs, review the CLI invocations that trigger staging, and monitor DNS and network traffic from MCP server processes.</description>
     </item>
   </channel>
 </rss>

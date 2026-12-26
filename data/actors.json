@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7476,7 +7476,7 @@
       ],
       "type": "supply_chain_campaign",
       "first_seen": "2026-12",
-      "status": "active",
+      "status": "partly disrupted",
       "distribution": [
         "skills.sh",
         "surge.sh",
@@ -7485,10 +7485,13 @@
         "Free Surge sites",
         "GitHub kit repositories",
         "Cloudflare tunnel hosts",
-        "Other free tunnel services"
+        "Other free tunnel services",
+        "skills.sh directory",
+        "surge.sh websites",
+        "GitHub repositories"
       ],
       "ttps": [],
-      "description": "JFrog reported that an operator published thousands of agent skills named after popular developer skills, filled the skills directory Hot and Trending lists, and shipped a loader that drops the dxgibudget infostealer on Windows and reports Linux and macOS machine details. JFrog reported that the operator rotated hosting across free Surge sites, GitHub kit repositories and Cloudflare tunnel hosts, and that the campaign was still active after takedowns.",
+      "description": "StepSecurity reported that researchers call the campaign LeaderboardCoup. StepSecurity reported that the operator published fake agent skills on skills.sh from surge.sh websites and GitHub repositories, used familiar names, showed large install counts, and dropped a Windows information stealer. StepSecurity reported that JFrog Security Research (Yair Benamou and David Cohen) reported the campaign and provided starting indicators, that Vercel published a bulletin, that the skills.sh listings are partly gone, and that the attacker's surge.sh sites were still serving the malware when checked.",
       "attribution": "Unattributed; JFrog did not name an actor"
     },
     {

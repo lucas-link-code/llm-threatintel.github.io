@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills",
+      "title": "BleepingComputer Reports Vercel Removal of 9,100 Malicious AI Skills in LeaderboardCoup Supply Chain Attack",
+      "date": "2026-12-26",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "BleepingComputer reported on 22 December 2026 that Vercel removed 9,100 malicious AI agent skills from the skills.sh directory after a campaign JFrog tracks as LeaderboardCoup flooded the Hot and Trending lists. The skills were designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. Defenders should review shell history for installs from the affected sources and treat the removal as a directory response, because machines where a coding agent already ran a skill require investigation and cleanup.",
+      "file": "2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills.md"
+    },
+    {
+      "id": "2026-12-26-stepsecurity-skills-sh-infostealer-fingerprint-padding-details",
+      "title": "StepSecurity Details Fingerprint Padding and Final Stage Data Theft in the skills.sh Windows Infostealer",
+      "date": "2026-12-26",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "StepSecurity reported that a campaign researchers call LeaderboardCoup used thousands of fake AI agent skills on skills.sh to drop a Windows information stealer on machines where coding agents ran the skills. The writeup says the final stage steals saved browser passwords, session cookies, cryptocurrency wallet data, and Steam and Roblox sessions. Defenders should review installed skills, check Windows hosts for the dropper path, and treat file hash blocklisting as insufficient.",
+      "file": "2026-12-26-stepsecurity-skills-sh-infostealer-fingerprint-padding-details.md"
+    },
+    {
       "id": "2026-12-25-pymilvus-pypi-credential-stealer",
       "title": "Official Milvus Python SDK pymilvus Hijacked on PyPI to Deliver Import Time Credential Stealer",
       "date": "2026-12-25",

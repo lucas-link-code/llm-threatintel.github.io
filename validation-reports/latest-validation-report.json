@@ -1,7 +1,7 @@
 {
-  "commit_sha": "1889925b2a74c4c23025c950b66d901438dc37b6",
+  "commit_sha": "92c6c6fa7956c8708ac98e1916ad2ade729424c6",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-25T09:56:50+00:00",
+  "generated_at_utc": "2026-12-26T09:29:21+00:00",
   "hard_failures": 0,
   "issues": [
     {
@@ -49,19 +49,33 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "pass",
-  "reports_checked": 2,
-  "reports_newly_validated": 1,
-  "reports_skipped": 467,
+  "reports_checked": 3,
+  "reports_newly_validated": 2,
+  "reports_skipped": 468,
   "review_required": 1,
-  "source_urls_checked": 2,
-  "state_updates": 1,
+  "source_urls_checked": 4,
+  "state_updates": 2,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/",
+      "final_url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/"
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer"
+    },
+    {
+      "error": "",
+      "final_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
     {
       "error": "HTTP Error 403: Forbidden",
