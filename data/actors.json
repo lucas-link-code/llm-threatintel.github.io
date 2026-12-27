@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7528,6 +7528,21 @@
       ],
       "description": "JFrog Security Research reported that an unidentified attacker used the milvus-io/pymilvus CI bot account sre-ci-robot to push the payload directly to master without a pull request and then publish release v3.0.6, which the project's own Trusted Publishing pipeline built and uploaded to PyPI. The report says the code was reverted on GitHub a minute later while the malicious package stayed on PyPI as the latest version until removed, and that SafeDep noted a second malicious build, pymilvus 3.1.0rc122, uploaded to TestPyPI.",
       "attribution": "Unattributed. JFrog Security Research reports that the CI bot account sre-ci-robot was used to push the payload straight to master and publish release v3.0.6."
+    },
+    {
+      "id": "unknown-adalflow-pypi-attacker",
+      "names": [
+        "Unknown AdalFlow PyPI attacker"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "disrupted",
+      "distribution": [
+        "PyPI"
+      ],
+      "ttps": [],
+      "description": "StepSecurity did not identify the actor, how publishing access was obtained, or the initial access vector. StepSecurity reported that PyPI removed the malicious releases.",
+      "attribution": "Unattributed"
     }
   ]
 }

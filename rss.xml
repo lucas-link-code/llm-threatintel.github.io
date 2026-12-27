@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:29:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:53:28 +0000</lastBuildDate>
     <item>
+      <title>AdalFlow PyPI Compromise Ships Import Time Credential Stealer</title>
+      <link>https://llm-threatintel.com/posts/2026-12-27-adalflow-pypi-import-time-credential-stealer.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-27-adalflow-pypi-import-time-credential-stealer.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>StepSecurity reported that nine malicious AdalFlow releases, versions 1.1.5 through 1.1.13, were published to PyPI on December 24, 2026, and that importing any of them runs a second stage credential stealer inside the Python process. The stealer targets AI API keys, cloud, Git, SSH, package registry, browser and crypto wallet data and installs persistence that survives uninstall, according to StepSecurity. StepSecurity advised defenders to treat affected environments as compromised, pin adalflow==1.1.4, rebuild hosts, and rotate credentials from a clean machine.</description>
+    </item>    <item>
       <title>BleepingComputer Reports Vercel Removal of 9,100 Malicious AI Skills in LeaderboardCoup Supply Chain Attack</title>
       <link>https://llm-threatintel.com/posts/2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>Microsoft Threat Intelligence reports an agentic offensive framework, potentially an ARTEX derivative, was used to breach the DEUTZ SerDia update channel and push malicious updates that harvested credentials from over a thousand devices across hundreds of enterprises. The operator revised and re delivered the collection script seven times in under two hours. Defenders should identify affected endpoints, contain execution and treat any exposed credentials and sessions as stolen, since removing the payload does not invalidate them.</description>
-    </item>    <item>
-      <title>Lupovis Documents Second Vite Implant Hidden at /_sw_rpc that Steals Claude Code, Codex and Antigravity Credentials</title>
-      <link>https://llm-threatintel.com/posts/2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-15-lupovis-vite-sw-rpc-backdoor-ai-coding-credentials.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Lupovis reports a second implant family for Vite CVE-2026-140097 that hides an RPC endpoint at /_sw_rpc inside developer dev servers and runs JavaScript payloads in process. It targets AI coding tool credentials first, reading Claude Code, OpenAI Codex and Google OAuth material held by Antigravity and the Gemini CLI. Defenders running Vite dev servers should hunt POSTs to /_sw_rpc, unexpected patches to http.Server.emit, new ed25519 keys in authorized_keys and NOPASSWD sudoers entries.</description>
     </item>
   </channel>
 </rss>

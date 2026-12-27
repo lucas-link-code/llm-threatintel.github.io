@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-27-adalflow-pypi-import-time-credential-stealer",
+      "title": "AdalFlow PyPI Compromise Ships Import Time Credential Stealer",
+      "date": "2026-12-27",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "StepSecurity reported that nine malicious AdalFlow releases, versions 1.1.5 through 1.1.13, were published to PyPI on December 24, 2026, and that importing any of them runs a second stage credential stealer inside the Python process. The stealer targets AI API keys, cloud, Git, SSH, package registry, browser and crypto wallet data and installs persistence that survives uninstall, according to StepSecurity. StepSecurity advised defenders to treat affected environments as compromised, pin adalflow==1.1.4, rebuild hosts, and rotate credentials from a clean machine.",
+      "file": "2026-12-27-adalflow-pypi-import-time-credential-stealer.md"
+    },
+    {
       "id": "2026-12-26-bleepingcomputer-vercel-removal-9100-leaderboardcoup-skills",
       "title": "BleepingComputer Reports Vercel Removal of 9,100 Malicious AI Skills in LeaderboardCoup Supply Chain Attack",
       "date": "2026-12-26",
