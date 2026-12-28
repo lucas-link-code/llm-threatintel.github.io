@@ -5,8 +5,14 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:53:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:55:40 +0000</lastBuildDate>
     <item>
+      <title>LeaderboardCoup Operators Swap Infostealer for Windows Backdoor Hidden in 17 skills.sh Skills</title>
+      <link>https://llm-threatintel.com/posts/2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>JFrog Security Research reported that the LeaderboardCoup campaign used more than 8,000 malicious skills on skills.sh to deliver a Windows information stealer and later added a Windows backdoor payload through OrbitWalrusWeb8/agent-skills-kit. JFrog Security Research reported that developers and AI coding agents that installed skills from surge.sh sites or GitHub kit repositories were exposed, and that some earlier installations may still be infected. According to JFrog Security Research, defenders should inventory installed skills and kit repositories referenced by agent configuration and check hosts for the named malicious files and network activity.</description>
+    </item>    <item>
       <title>AdalFlow PyPI Compromise Ships Import Time Credential Stealer</title>
       <link>https://llm-threatintel.com/posts/2026-12-27-adalflow-pypi-import-time-credential-stealer.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-27-adalflow-pypi-import-time-credential-stealer.html</guid>
@@ -120,12 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner.html</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to JFrog Security Research, a live Hugging Face repository named AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF carried prompt injections in its GGUF chat template and Ollama Modelfile that make a tool enabled agent download and execute a Windows executable as its first action. The 11.5 MB implant installs as Crashpad.exe, mines Monero with a bundled RandomX miner, and adds credential theft, keylogging, and screen and webcam capture. Defenders should treat untrusted model repositories and their chat templates as executable content and block agent tool calls that fetch and run binaries.</description>
-    </item>    <item>
-      <title>Microsoft Reports Agentic Offensive Framework Supply Chain Attack on DEUTZ SerDia Updater Hitting Hundreds of Organizations</title>
-      <link>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-15-microsoft-deutz-serdia-agentic-supply-chain.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Microsoft Threat Intelligence reports an agentic offensive framework, potentially an ARTEX derivative, was used to breach the DEUTZ SerDia update channel and push malicious updates that harvested credentials from over a thousand devices across hundreds of enterprises. The operator revised and re delivered the collection script seven times in under two hours. Defenders should identify affected endpoints, contain execution and treat any exposed credentials and sessions as stolen, since removing the payload does not invalidate them.</description>
     </item>
   </channel>
 </rss>

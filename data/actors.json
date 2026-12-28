@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7543,6 +7543,26 @@
       "ttps": [],
       "description": "StepSecurity did not identify the actor, how publishing access was obtained, or the initial access vector. StepSecurity reported that PyPI removed the malicious releases.",
       "attribution": "Unattributed"
+    },
+    {
+      "id": "orbitwalrusweb8",
+      "names": [
+        "OrbitWalrusWeb8"
+      ],
+      "type": "github_account",
+      "first_seen": "2026-12",
+      "status": "disrupted",
+      "distribution": [
+        "skills.sh directory listings",
+        "GitHub repository agent-skills-kit"
+      ],
+      "ttps": [
+        "Masquerading as a legitimate Windows process",
+        "Excluding folders from Defender",
+        "Command and control over WebSocket on port 406"
+      ],
+      "description": "GitHub account that published 17 clean skills and added the loader to all of them about two hours later, according to JFrog Security Research. JFrog Security Research reported that the resulting payload is a Windows only backdoor that hides as a legitimate Windows process, excludes its folders from Defender, and takes orders over WebSocket on port 406.",
+      "attribution": "Unattributed. JFrog Security Research names OrbitWalrusWeb8 as the GitHub account behind the backdoor build."
     }
   ]
 }

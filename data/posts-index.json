@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build",
+      "title": "LeaderboardCoup Operators Swap Infostealer for Windows Backdoor Hidden in 17 skills.sh Skills",
+      "date": "2026-12-28",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "JFrog Security Research reported that the LeaderboardCoup campaign used more than 8,000 malicious skills on skills.sh to deliver a Windows information stealer and later added a Windows backdoor payload through OrbitWalrusWeb8/agent-skills-kit. JFrog Security Research reported that developers and AI coding agents that installed skills from surge.sh sites or GitHub kit repositories were exposed, and that some earlier installations may still be infected. According to JFrog Security Research, defenders should inventory installed skills and kit repositories referenced by agent configuration and check hosts for the named malicious files and network activity.",
+      "file": "2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build.md"
+    },
+    {
       "id": "2026-12-27-adalflow-pypi-import-time-credential-stealer",
       "title": "AdalFlow PyPI Compromise Ships Import Time Credential Stealer",
       "date": "2026-12-27",
