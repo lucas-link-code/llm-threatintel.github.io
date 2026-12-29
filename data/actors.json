@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7423,13 +7423,23 @@
       "type": "threat_group",
       "first_seen": "2026-12",
       "status": "active",
-      "distribution": [],
+      "distribution": [
+        "Internet facing LiteLLM gateways",
+        "LiteLLM proxy deployments",
+        "Model Context Protocol tool calling interfaces",
+        "MCP sessions"
+      ],
       "ttps": [
         "T1552.001 - Unsecured Credentials: Credentials In Files",
-        "T1078 - Valid Accounts"
+        "T1078 - Valid Accounts",
+        "Exploit public facing application",
+        "Credential access through environment variables and secrets manager",
+        "SQL injection",
+        "MCP code injection",
+        "Server side request forgery against cloud metadata"
       ],
       "description": "An unattributed attacker tracked by Broadcom under the campaign name Mooncrack. Broadcom's AI honeypot observed the activity from October 10, 2026, targeting LiteLLM and MCP interfaces, with a persistent enumeration phase that continued on October 17. Broadcom assessed the goal as cloud account takeover and enterprise AI credential theft but did not link the activity to a named actor.",
-      "attribution": "Unattributed"
+      "attribution": "According to The Hacker News, Lupovis described two different operators, while Broadcom described an unknown threat actor in the Mooncrack campaign. The Hacker News reported that Broadcom observed requests from an MCP session that identified its client as Mooncrack, giving the campaign its name."
     },
     {
       "id": "unattributed-actor-behind-the-bex-co-bex-commits",
@@ -7563,6 +7573,25 @@
       ],
       "description": "GitHub account that published 17 clean skills and added the loader to all of them about two hours later, according to JFrog Security Research. JFrog Security Research reported that the resulting payload is a Windows only backdoor that hides as a legitimate Windows process, excludes its folders from Defender, and takes orders over WebSocket on port 406.",
       "attribution": "Unattributed. JFrog Security Research names OrbitWalrusWeb8 as the GitHub account behind the backdoor build."
+    },
+    {
+      "id": "digger",
+      "names": [
+        "Digger"
+      ],
+      "type": "malware",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Fake software download sites",
+        "AI chatbot recommended download links"
+      ],
+      "ttps": [
+        "T1496 - Resource Hijacking",
+        "T1555 - Credentials from Password Stores"
+      ],
+      "description": "Digger is the name researchers gave the malicious installer delivered through more than 100 download sites. It can run cryptocurrency mining software when a machine is idle and collect saved logins from AI coding tools and web browsers, according to Unit 42 reporting relayed by CoinDesk.",
+      "attribution": "Unattributed"
     }
   ]
 }

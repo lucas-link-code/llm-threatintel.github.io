@@ -5,12 +5,12 @@ The validator result is preserved here so Lucas can review and assign remediatio
 
 ## Latest Run
 
-- GitHub run ID: `52280113335`
-- Validator exit code: `2`
-- Generated at UTC: `2026-12-28T10:55:42+00:00`
-- Hard failures: `0`
+- GitHub run ID: `52501324687`
+- Validator exit code: `1`
+- Generated at UTC: `2026-12-29T10:30:26+00:00`
+- Hard failures: `1`
 - Warnings: `4`
-- Review required: `1`
+- Review required: `2`
 - Latest Markdown: [latest-validation-report.md](latest-validation-report.md)
 - Latest JSON: [latest-validation-report.json](latest-validation-report.json)
 
@@ -23,6 +23,7 @@ The validator result is preserved here so Lucas can review and assign remediatio
 
 ## Recent Run Reports
 
+- [20261229-103026Z-run-52501324687.md](runs/2026/12/20261229-103026Z-run-52501324687.md)
 - [20261228-105542Z-run-52280113335.md](runs/2026/12/20261228-105542Z-run-52280113335.md)
 - [20261227-095329Z-run-52090812668.md](runs/2026/12/20261227-095329Z-run-52090812668.md)
 - [20261226-092921Z-run-51928273032.md](runs/2026/12/20261226-092921Z-run-51928273032.md)
@@ -42,10 +43,10 @@ The validator result is preserved here so Lucas can review and assign remediatio
 - [20261213-170634Z-run-49138155446.md](runs/2026/12/20261213-170634Z-run-49138155446.md)
 - [20261212-174717Z-run-49005833816.md](runs/2026/12/20261212-174717Z-run-49005833816.md)
 - [20261211-190457Z-run-48854088930.md](runs/2026/12/20261211-190457Z-run-48854088930.md)
-- [20261210-174813Z-run-48608220897.md](runs/2026/12/20261210-174813Z-run-48608220897.md)
 
 ## Review-Required Reports
 
+- [20261229-103026Z-run-52501324687.md](review-required/20261229-103026Z-run-52501324687.md)
 - [20261228-105542Z-run-52280113335.md](review-required/20261228-105542Z-run-52280113335.md)
 - [20261227-095329Z-run-52090812668.md](review-required/20261227-095329Z-run-52090812668.md)
 - [20261226-092921Z-run-51928273032.md](review-required/20261226-092921Z-run-51928273032.md)
@@ -65,7 +66,6 @@ The validator result is preserved here so Lucas can review and assign remediatio
 - [20261213-170634Z-run-49138155446.md](review-required/20261213-170634Z-run-49138155446.md)
 - [20261212-174717Z-run-49005833816.md](review-required/20261212-174717Z-run-49005833816.md)
 - [20261211-190457Z-run-48854088930.md](review-required/20261211-190457Z-run-48854088930.md)
-- [20261210-174813Z-run-48608220897.md](review-required/20261210-174813Z-run-48608220897.md)
 
 ## Mobile Review Notes
 

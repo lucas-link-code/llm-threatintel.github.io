@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "id": "2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli",
+      "title": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "date": "2026-12-29",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "llmjacking",
+        "mcp-security"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Lupovis reported two campaigns that reached the same LiteLLM credentials table through different routes, and Broadcom reported a separate campaign that targeted LiteLLM proxies and Model Context Protocol tool calling interfaces. The Lupovis activity affected a Turkish company's Next.js front end and an internet accessible LiteLLM gateway, while Broadcom observed failed attempts against an AI gateway honeypot. Defenders should patch LiteLLM, Next.js, and React, rotate exposed LiteLLM and AI provider credentials, restrict gateway access, and monitor for MCP and SQL injection probes.",
+      "file": "2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli.md"
+    },
+    {
+      "id": "2026-12-29-unit42-crypto-mining-campaign-targets-claude-code-cursor-logins",
+      "title": "Unit 42 Says Crypto Mining Campaign That Fooled ChatGPT Now Steals Claude Code and Cursor Logins",
+      "date": "2026-12-29",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "supply-chain"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Unit 42 reported that a malware campaign first reached through a download link recommended by ChatGPT in April has grown into a global operation that now delivers malware named Digger to steal saved logins for Claude Code and Cursor. More than 100 fake download sites impersonate about 40 legitimate programs and have infected hundreds of people. Defenders should treat AI chatbot download recommendations as untrusted and check developer endpoints for mining processes and stolen AI tool credentials.",
+      "file": "2026-12-29-unit42-crypto-mining-campaign-targets-claude-code-cursor-logins.md"
+    },
+    {
       "id": "2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build",
       "title": "LeaderboardCoup Operators Swap Infostealer for Windows Backdoor Hidden in 17 skills.sh Skills",
       "date": "2026-12-28",

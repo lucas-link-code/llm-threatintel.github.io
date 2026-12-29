@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-29",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7838,6 +7838,60 @@
       "first_seen": "2026-12-25",
       "source": "JFrog Security Research",
       "campaign": "pymilvus-pypi-credential-stealer",
+      "status": "active"
+    },
+    {
+      "value": "oast.online",
+      "type": "domain",
+      "context": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "first_seen": "2026-12-29",
+      "source": "The Hacker News, citing Lupovis",
+      "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
+      "status": "active"
+    },
+    {
+      "value": ".git/config",
+      "type": "url_path",
+      "context": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "first_seen": "2026-12-29",
+      "source": "The Hacker News, citing Lupovis",
+      "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
+      "status": "active"
+    },
+    {
+      "value": "172.86.86.97",
+      "type": "ip",
+      "context": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "first_seen": "2026-12-29",
+      "source": "The Hacker News, citing Lupovis",
+      "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
+      "status": "active"
+    },
+    {
+      "value": "15.235.119.50",
+      "type": "ip",
+      "context": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "first_seen": "2026-12-29",
+      "source": "The Hacker News, citing Lupovis",
+      "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
+      "status": "active"
+    },
+    {
+      "value": "39.43.191.75",
+      "type": "ip",
+      "context": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "first_seen": "2026-12-29",
+      "source": "The Hacker News, citing Lupovis",
+      "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
+      "status": "active"
+    },
+    {
+      "value": "192.255.229.92",
+      "type": "ip",
+      "context": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
+      "first_seen": "2026-12-29",
+      "source": "The Hacker News, citing Lupovis",
+      "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
       "status": "active"
     }
   ]

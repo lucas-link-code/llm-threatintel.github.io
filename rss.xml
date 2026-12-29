@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:30:24 +0000</lastBuildDate>
     <item>
+      <title>Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key</title>
+      <link>https://llm-threatintel.com/posts/2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Lupovis reported two campaigns that reached the same LiteLLM credentials table through different routes, and Broadcom reported a separate campaign that targeted LiteLLM proxies and Model Context Protocol tool calling interfaces. The Lupovis activity affected a Turkish company's Next.js front end and an internet accessible LiteLLM gateway, while Broadcom observed failed attempts against an AI gateway honeypot. Defenders should patch LiteLLM, Next.js, and React, rotate exposed LiteLLM and AI provider credentials, restrict gateway access, and monitor for MCP and SQL injection probes.</description>
+    </item>    <item>
+      <title>Unit 42 Says Crypto Mining Campaign That Fooled ChatGPT Now Steals Claude Code and Cursor Logins</title>
+      <link>https://llm-threatintel.com/posts/2026-12-29-unit42-crypto-mining-campaign-targets-claude-code-cursor-logins.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-29-unit42-crypto-mining-campaign-targets-claude-code-cursor-logins.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unit 42 reported that a malware campaign first reached through a download link recommended by ChatGPT in April has grown into a global operation that now delivers malware named Digger to steal saved logins for Claude Code and Cursor. More than 100 fake download sites impersonate about 40 legitimate programs and have infected hundreds of people. Defenders should treat AI chatbot download recommendations as untrusted and check developer endpoints for mining processes and stolen AI tool credentials.</description>
+    </item>    <item>
       <title>LeaderboardCoup Operators Swap Infostealer for Windows Backdoor Hidden in 17 skills.sh Skills</title>
       <link>https://llm-threatintel.com/posts/2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-28-leaderboardcoup-orbitwalrusweb8-backdoor-build.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex.html</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to The Hacker News, threat actors are exploiting the critical Vite flaw CVE-2026-140097 to deliver an implant that steals credentials for AI coding tools, including Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The implant listens on a hidden path, /_sw_rpc, inside the developer own dev server and targets AI coding tool logins first. Anyone running a network exposed Vite dev server with the --host or server.host option should patch and check for the implant.</description>
-    </item>    <item>
-      <title>Island Finds Fake Anthropic SDK Packages on PyPI and Build Time Credential Theft Behind the Campaign Server</title>
-      <link>https://llm-threatintel.com/posts/2026-12-16-island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-16-island-fake-anthropic-sdk-pypi-malware-build-time-credential-theft.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Island, two malicious PyPI packages, anthropic-utils and claude-utils, impersonated Anthropic developer tooling and stole credentials, and the same campaign also hosted further malware outside PyPI. A claude-utils 1.0.7 build retrieved from the campaign server adds build time credential theft that runs without user interaction during pip install. Defenders should hunt for the packages, rotate Anthropic API keys and other credentials, and treat custom Python build backends as untrusted code.</description>
-    </item>    <item>
-      <title>JFrog Finds Malicious Hugging Face Model That Pushes a RAT and Monero Miner to Tool Enabled Agents</title>
-      <link>https://llm-threatintel.com/posts/2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-16-jfrog-hugging-face-model-agent-takeout-rat-monero-miner.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to JFrog Security Research, a live Hugging Face repository named AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF carried prompt injections in its GGUF chat template and Ollama Modelfile that make a tool enabled agent download and execute a Windows executable as its first action. The 11.5 MB implant installs as Crashpad.exe, mines Monero with a bundled RandomX miner, and adds credential theft, keylogging, and screen and webcam capture. Defenders should treat untrusted model repositories and their chat templates as executable content and block agent tool calls that fetch and run binaries.</description>
     </item>
   </channel>
 </rss>
