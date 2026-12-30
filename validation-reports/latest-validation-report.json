@@ -1,7 +1,7 @@
 {
-  "commit_sha": "940f26f49dd0492fc5f9338c3ef1db6e45ca60ac",
+  "commit_sha": "0882b89eb24598034db75b3c4095dbd6c74a2c86",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-29T10:30:26+00:00",
+  "generated_at_utc": "2026-12-30T10:22:55+00:00",
   "hard_failures": 1,
   "issues": [
     {
@@ -65,19 +65,33 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "fail",
-  "reports_checked": 3,
-  "reports_newly_validated": 1,
-  "reports_skipped": 472,
+  "reports_checked": 4,
+  "reports_newly_validated": 2,
+  "reports_skipped": 473,
   "review_required": 2,
-  "source_urls_checked": 3,
-  "state_updates": 1,
+  "source_urls_checked": 5,
+  "state_updates": 2,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "final_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "error": "",
+      "final_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+      "error": "",
+      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
       "error": "HTTP Error 429: Too Many Requests",

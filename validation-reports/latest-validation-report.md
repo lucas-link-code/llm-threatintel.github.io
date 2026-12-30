@@ -1,18 +1,18 @@
 # LLM ThreatIntel Validation Report
 
-- Run time UTC: `2026-12-29T10:30:26+00:00`
-- Commit SHA: `940f26f49dd0492fc5f9338c3ef1db6e45ca60ac`
+- Run time UTC: `2026-12-30T10:22:55+00:00`
+- Commit SHA: `0882b89eb24598034db75b3c4095dbd6c74a2c86`
 - Mode: `full`
 - Validation version: `1.0.0`
 - Overall result: `fail`
 - Hard failures: `1`
 - Warnings: `4`
 - Review required: `2`
-- Reports checked: `3`
-- Reports skipped: `472`
-- Reports newly validated: `1`
+- Reports checked: `4`
+- Reports skipped: `473`
+- Reports newly validated: `2`
 - IOC duplicates found: `0`
-- Source URLs checked: `3`
+- Source URLs checked: `5`
 
 No files were removed or destructively modified.
 

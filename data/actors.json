@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7591,6 +7591,24 @@
         "T1555 - Credentials from Password Stores"
       ],
       "description": "Digger is the name researchers gave the malicious installer delivered through more than 100 download sites. It can run cryptocurrency mining software when a machine is idle and collect saved logins from AI coding tools and web browsers, according to Unit 42 reporting relayed by CoinDesk.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "unattributed-exploitation-of-cve-2026-81735",
+      "names": [
+        "Unattributed exploitation of CVE-2026-81735"
+      ],
+      "type": "threat_group",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "Network reachable HTTP mode UI-TARS MCP servers"
+      ],
+      "ttps": [
+        "T1190 - Exploit Public-Facing Application",
+        "T1059 - Command and Scripting Interpreter"
+      ],
+      "description": "SecurityWeek reported that VulnCheck detected exploitation of CVE-2026-81735 and added the bug to its KEV list on December 26, 2026 without publishing details on the observed exploitation or the identity of the attackers. According to SecurityWeek, Pluto Security separately demonstrated chaining the missing authentication flaw with DNS rebinding tracked as GHSA-h392-jwjc-v348 to run commands on a patched laptop in a lab.",
       "attribution": "Unattributed"
     }
   ]

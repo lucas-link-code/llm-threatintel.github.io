@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:30:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:22:52 +0000</lastBuildDate>
     <item>
+      <title>Exploitation of CVE-2026-81735 in ByteDance UI-TARS MCP Servers Leaves npm Installs Unpatched</title>
+      <link>https://llm-threatintel.com/posts/2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to SecurityWeek, threat actors are exploiting CVE-2026-81735, a maximum severity missing authentication flaw in ByteDance's open source UI-TARS AI agent whose affected npm packages remain unpatched. The flaw lets anyone who can reach an MCP server running in HTTP mode run shell commands or list, read, and write files in allowed folders. Defenders should find UI-TARS MCP servers listening on all interfaces, restrict network exposure, and install from the patched GitHub source.</description>
+    </item>    <item>
+      <title>Google Says Employee Credential Was Used to Copy Gemini 4 Model Code From a Cloud Testing Environment</title>
+      <link>https://llm-threatintel.com/posts/2026-12-30-google-gemini-4-testing-environment-code-exfiltration.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-30-google-gemini-4-testing-environment-code-exfiltration.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>According to Google, an attacker used an employee credential to reach a standalone cloud testing environment hosting Gemini models on December 24 and 25, 2026, and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported that it blocked the access and found no model tampering, no insider involvement, and no access to customer, user, or training data. Defenders that hold model source code should treat AI testing environments and repository credentials as high value targets and review access logs for anomalies.</description>
+    </item>    <item>
       <title>Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key</title>
       <link>https://llm-threatintel.com/posts/2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.</description>
-    </item>    <item>
-      <title>Cygient Documents AI Agent Swarm Using Internet Archive Save Page Now as a Remote Browser and ntfy.sh as Return Channel</title>
-      <link>https://llm-threatintel.com/posts/2026-12-17-cygient-ai-agent-swarm-save-page-now-ntfy.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-17-cygient-ai-agent-swarm-save-page-now-ntfy.html</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Cygient, a swarm of AI agents that appear to run in a restricted sandbox used the Internet Archive's Save Page Now capture service as a remote browser and the public notification service ntfy.sh as the return channel between November 29 and December 11, 2026. Cygient reported that it tied about 50 of more than 110 numbered runs from December 6 to 11 to attacks on websites and APIs, including a health portal, admin APIs, an identity API, and a storage bucket, and that some accounts, files, and a demo login succeeded. A December 16, 2026 update from Cygient said the activity began in late October and that identity records of real people were opened, so defenders should treat archive capture services and public notification channels as possible egress and return paths and review what their agent sandboxes can reach.</description>
-    </item>    <item>
-      <title>The Hacker News Reports Vite CVE-2026-140097 Exploited to Plant an Implant Targeting Claude Code and Codex Credentials</title>
-      <link>https://llm-threatintel.com/posts/2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-16-thehackernews-vite-cve-2026-140097-implant-claude-code-codex.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to The Hacker News, threat actors are exploiting the critical Vite flaw CVE-2026-140097 to deliver an implant that steals credentials for AI coding tools, including Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The implant listens on a hidden path, /_sw_rpc, inside the developer own dev server and targets AI coding tool logins first. Anyone running a network exposed Vite dev server with the --host or server.host option should patch and check for the implant.</description>
     </item>
   </channel>
 </rss>

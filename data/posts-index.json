@@ -1,6 +1,31 @@
 {
   "posts": [
     {
+      "id": "2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation",
+      "title": "Exploitation of CVE-2026-81735 in ByteDance UI-TARS MCP Servers Leaves npm Installs Unpatched",
+      "date": "2026-12-30",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "mcp-security",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to SecurityWeek, threat actors are exploiting CVE-2026-81735, a maximum severity missing authentication flaw in ByteDance's open source UI-TARS AI agent whose affected npm packages remain unpatched. The flaw lets anyone who can reach an MCP server running in HTTP mode run shell commands or list, read, and write files in allowed folders. Defenders should find UI-TARS MCP servers listening on all interfaces, restrict network exposure, and install from the patched GitHub source.",
+      "file": "2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation.md"
+    },
+    {
+      "id": "2026-12-30-google-gemini-4-testing-environment-code-exfiltration",
+      "title": "Google Says Employee Credential Was Used to Copy Gemini 4 Model Code From a Cloud Testing Environment",
+      "date": "2026-12-30",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "llmjacking"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "According to Google, an attacker used an employee credential to reach a standalone cloud testing environment hosting Gemini models on December 24 and 25, 2026, and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported that it blocked the access and found no model tampering, no insider involvement, and no access to customer, user, or training data. Defenders that hold model source code should treat AI testing environments and repository credentials as high value targets and review access logs for anomalies.",
+      "file": "2026-12-30-google-gemini-4-testing-environment-code-exfiltration.md"
+    },
+    {
       "id": "2026-12-29-lupovis-litellm-master-key-theft-react2shell-sqli",
       "title": "Lupovis Details React2Shell and SQL Injection Campaigns That Stole a LiteLLM Master Key and Minted a Million Dollar Virtual Key",
       "date": "2026-12-29",
