@@ -5,8 +5,26 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:22:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:17:30 +0000</lastBuildDate>
     <item>
+      <title>Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens</title>
+      <link>https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.</description>
+    </item>    <item>
+      <title>IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector</title>
+      <link>https://llm-threatintel.com/posts/2026-12-31-ironwallet-mcp-server-release-hijack.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-31-ironwallet-mcp-server-release-hijack.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.</description>
+    </item>    <item>
+      <title>SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers</title>
+      <link>https://llm-threatintel.com/posts/2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves.html</link>
+      <guid>https://llm-threatintel.com/posts/2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.</description>
+    </item>    <item>
       <title>Exploitation of CVE-2026-81735 in ByteDance UI-TARS MCP Servers Leaves npm Installs Unpatched</title>
       <link>https://llm-threatintel.com/posts/2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation.html</guid>
@@ -108,24 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.html</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <description>According to BleepingComputer, threat actors replied to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, Bambu Studio, and v2rayN with tailored fake fixes that direct users to run a PowerShell command installing malware, and at least one developer appears to have run the command. The comments came from 36 accounts across 45 repositories and point to the same domain. Defenders should treat PowerShell fetch and execute one liners in issue threads as hostile, and anyone who ran a command should treat the device as compromised and rotate credentials and tokens from a clean machine.</description>
-    </item>    <item>
-      <title>Vero Security Discloses Critical LiteLLM Parsing Flaw Enabling AI Fleet Takeover</title>
-      <link>https://llm-threatintel.com/posts/2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-19-vero-security-litellm-parsing-flaw-ai-fleet-takeover.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Vero Security reported a request parsing bug in the LiteLLM AI gateway that lets any LiteLLM virtual key bypass the proxy's body checks and read its credentials, rated Critical (CVSS 9.9) in BerriAI's advisory with no CVE assigned yet. The flaw affects organizations running affected LiteLLM versions and can escalate from one low privilege key to the LiteLLM master key, then to remote code execution across AI coding agents routed through the gateway. According to Vero Security, defenders should upgrade to 1.108.33, 1.112.9, 1.113.7, or 1.114.1 or later, or have their reverse proxy or WAF drop form requests to LiteLLM whose Content-Type is not exactly lowercase.</description>
-    </item>    <item>
-      <title>Dark Reading Reports AI Hulud Shai-Hulud Variant Poisoning AI Coding Agent Config Files</title>
-      <link>https://llm-threatintel.com/posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-18-ai-hulud-shai-hulud-variant-agent-config-poisoning.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Dark Reading reported that researchers at Air Security identified an active Shai-Hulud family variant they named AI Hulud, which plants malicious files in repositories that AI coding agents read, turning the agent into a malware delivery mechanism. Air Security reported the campaign has affected more than 400 repositories across about 50 hijacked GitHub accounts, including a burst of 345 repositories in 44 minutes on December 7. Defenders should audit agent configuration files for Claude Code, Gemini CLI, Cursor, and VS Code, check commit metadata for forged dates, and rotate developer and CI/CD credentials.</description>
-    </item>    <item>
-      <title>Broadcom Mooncrack Campaign Targets LiteLLM and MCP Gateways for Cloud Takeover and AI Credential Theft</title>
-      <link>https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-18-mooncrack-litellm-mcp-ai-gateway-cloud-takeover.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Broadcom reported that its AI honeypot recorded a campaign it named Mooncrack, running from October 10, 2026, that targeted LiteLLM, an open source proxy that routes requests to AI model providers, and the Model Context Protocol interfaces AI agents use to call tools. The target selection, payload design, and persistent enumeration pointed to a goal of full cloud account takeover and enterprise AI credential theft. Defenders should inventory exposed LiteLLM and MCP endpoints, review logs for MCP sessions that enumerate Git configuration paths, and rotate any AI provider and cloud credentials reachable from those gateways.</description>
     </item>
   </channel>
 </rss>

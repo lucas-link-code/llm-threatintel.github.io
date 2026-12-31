@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-31",
   "iocs": [
     {
       "value": "third-party.com",
@@ -7892,6 +7892,141 @@
       "first_seen": "2026-12-29",
       "source": "The Hacker News, citing Lupovis",
       "campaign": "lupovis-litellm-master-key-theft-react2shell-sqli",
+      "status": "active"
+    },
+    {
+      "value": "site-assets.i29622109f2cf.workers.dev",
+      "type": "domain",
+      "context": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+      "first_seen": "2026-12-31",
+      "source": "The Orchid",
+      "campaign": "ironwallet-mcp-server-release-hijack",
+      "status": "active"
+    },
+    {
+      "value": "site-metrics.i29622109f2cf.workers.dev",
+      "type": "domain",
+      "context": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+      "first_seen": "2026-12-31",
+      "source": "The Orchid",
+      "campaign": "ironwallet-mcp-server-release-hijack",
+      "status": "active"
+    },
+    {
+      "value": "i29622109f2cf.workers.dev",
+      "type": "domain",
+      "context": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+      "first_seen": "2026-12-31",
+      "source": "The Orchid",
+      "campaign": "ironwallet-mcp-server-release-hijack",
+      "status": "active"
+    },
+    {
+      "value": "npm:@ironwallet/mcp-server@1.3.1",
+      "type": "package",
+      "context": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+      "first_seen": "2026-12-31",
+      "source": "The Orchid",
+      "campaign": "ironwallet-mcp-server-release-hijack",
+      "status": "active"
+    },
+    {
+      "value": "npm:@ironwallet/mcp-server@1.3.2",
+      "type": "package",
+      "context": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+      "first_seen": "2026-12-31",
+      "source": "The Orchid",
+      "campaign": "ironwallet-mcp-server-release-hijack",
+      "status": "active"
+    },
+    {
+      "value": "tp406312.requestcatcher.com",
+      "type": "domain",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "https://tp406312.requestcatcher.com/x/",
+      "type": "url_path",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "aa2e1c385f8a5da78d6e2dff00e94d14c04c3bda7d844ba221e1ef5bb5ed029a",
+      "type": "sha256",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "409b306d6f287eea19f6a222b4bf86cae4256fc352b0af0301756ed982d1182b",
+      "type": "sha256",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "ff041866883cae38d17250a0c2ea3d4d9b3d694508e1e81239e353ac15a95944",
+      "type": "sha256",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "c192f37ca22fba6c852741e58102e355e79535ed2367c6520d6e4876fc850df0",
+      "type": "sha256",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "pypi:recursiveai@99.0.0",
+      "type": "package",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "pypi:tenpureto@99.0.0",
+      "type": "package",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "pypi:recursive-common@99.0.0",
+      "type": "package",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "status": "active"
+    },
+    {
+      "value": "pypi:recursiveai-cli@99.0.0",
+      "type": "package",
+      "context": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "first_seen": "2026-12-31",
+      "source": "Vigilance",
+      "campaign": "vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
       "status": "active"
     }
   ]

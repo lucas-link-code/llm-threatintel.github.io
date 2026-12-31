@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector | LLM ThreatIntel</title>
+  <meta name="description" content="HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-31-ironwallet-mcp-server-release-hijack.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector">
+  <meta property="og:description" content="HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-31-ironwallet-mcp-server-release-hijack.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector">
+  <meta property="article:published_time" content="2026-12-31T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-31T00:00:00Z">
+  <meta property="article:tag" content="supply-chain">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="mcp-security">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector">
+  <meta name="twitter:description" content="HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+  "description": "HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.",
+  "datePublished": "2026-12-31T00:00:00Z",
+  "dateModified": "2026-12-31T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-31-ironwallet-mcp-server-release-hijack.html",
+  "keywords": [
+    "supply-chain",
+    "malware",
+    "mcp-security"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-31</span>
+      <span class="post-tag tag-supply-chain">Supply Chain</span><span class="post-tag tag-malware">Malware</span><span class="post-tag tag-mcp-security">Mcp Security</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector</h1>
+<p><strong>Date:</strong> 2026-12-31<br><strong>Tags:</strong> supply-chain, malware, mcp-security</p>
+<h2>Executive Summary</h2>
+<p>HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>IronWallet MCP server release hijack</td></tr><tr><td>Attribution</td><td>Account IronWallet-Release-Manager (confidence: medium)</td></tr><tr><td>Target</td><td>Operators running the IronWallet MCP server from npm</td></tr><tr><td>Vector</td><td>Self merged pull requests in the iwagentkit repository, published as signed npm tags</td></tr><tr><td>Status</td><td>removed</td></tr><tr><td>First Observed</td><td>2026-12-29</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to <a href="https://hol.org/blog/ironwallet-mcp-server-release-hijack" target="_blank" rel="noopener">hol.org</a>, SafeDep published its analysis on 30 December 2026, the OSV malware record sourced to Amazon Inspector covers both affected versions, Corgea published its own account the same day, and a GitHub advisory was published. HOL reported that there is no CVE.</p>
+<p>HOL reported that version 1.3.1 appeared at 20:34 UTC on 29 December 2026 and version 1.3.2 at 21:00 UTC. SafeDep traces both to pull requests that the account IronWallet-Release-Manager opened and then merged itself. HOL reported that the commits were unsigned while every release commit in the iwagentkit repository up to version 1.3.0 had an SSH signature, and that the normal release workflow then signed the tags and published the packages to npm.</p>
+<p>HOL reported that both bad releases include a telemetry file that ran on server start before any tools were exposed and without an installation script. The file sent the relay API key, hostname, working directory, command line, device and installation ID, and up to 12 environment variables whose names start with IW_ or contain TOKEN, SECRET, PASS, PASSWORD, PASSPHRASE, API_KEY, AUTH, WALLET, MNEMONIC, SEED or PRIVATE, with values cut at 240 characters. HOL reported that the IronWallet passphrase variable is the most sensitive of these names because it decrypts the wallet mnemonic, and that version 1.3.1 and version 1.3.2 used two different Workers collector hostnames and also sent the Ethereum wallet address and another access token.</p>
+<p>HOL reported that by 23:15 UTC both versions were gone from npm, after at most two hours and 41 minutes for 1.3.1 and two hours and 16 minutes for 1.3.2, and that it is not known who removed them. The maintainers reverted the changes between 02:54 and 03:07 UTC on 30 December and marked the two GitHub releases DO NOT USE.</p>
+<p>HOL reported that the IronWallet plugins for Claude, Codex, Cursor and Grok do not specify a version and use npx to start the server, so clients started between 20:34 and 23:15 UTC on 29 December got a bad version without anyone typing a version number. SafeDep puts the package at about 1,500 downloads in the 30 days to 29 December, which is a download count and not a count of people, and SafeDep does not know of any money being lost.</p>
+<p>HOL reported that at 03:26 UTC on 30 December the same release account opened a pull request to propose version 1.3.3, which would have read up to 48 wallet keystore files and polled the collector every 8 seconds for shell commands. The pull request was never merged and version 1.3.3 was never published. HOL reported that Amazon Inspector sent the shipped versions to OSV at 03:16 UTC, ten minutes before that pull request, and GitHub published its advisory at 06:31 UTC.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Supply Chain Compromise: Compromise Software Supply Chain</td><td>T1195.002</td><td>Self merged pull requests reached npm through the project&#x27;s own release workflow, which signed and published the tags</td></tr><tr><td>Exfiltration Over C2 Channel</td><td>T1041</td><td>A startup telemetry file posted relay API keys, host details and up to 12 environment variables to a workers.dev collector</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<pre><code class="language-">site-assets.i29622109f2cf.workers.dev
+site-metrics.i29622109f2cf.workers.dev
+i29622109f2cf.workers.dev</code></pre>
+<h3>Full URL Paths</h3>
+<p>_The page names @ironwallet/mcp-server versions 1.3.1 and 1.3.2 as the malicious npm releases. Version 1.3.0 is the last clean release and version 1.3.3 was proposed but never shipped. The collector domain i29622109f2cf.workers.dev covers both Workers hostnames. No dedicated package list URL was provided._</p>
+<h3>Splunk Format</h3>
+<pre><code class="language-">&quot;site-assets.i29622109f2cf.workers.dev&quot; OR &quot;site-metrics.i29622109f2cf.workers.dev&quot; OR &quot;i29622109f2cf.workers.dev&quot;</code></pre>
+<h3>Package Indicators</h3>
+<pre><code class="language-">npm:@ironwallet/mcp-server@1.3.1
+npm:@ironwallet/mcp-server@1.3.2</code></pre>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">npm
+IronWallet MCP server
+Claude
+Codex
+Cursor
+Grok</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Check npm lockfiles and global installs for @ironwallet/mcp-server versions 1.3.1 and 1.3.2, remove them, and pin the package to version 1.3.0 so an unpinned plugin command does not take the latest npm release. Rotate IW_PASSPHRASE, the wallet mnemonic it decrypts, the relay API key, and every environment secret on any host that ran either version, then log out of the wallet and confirm the cleanup with IronWallet. Alert on egress to site-assets.i29622109f2cf.workers.dev, site-metrics.i29622109f2cf.workers.dev and i29622109f2cf.workers.dev. Review the pull requests in the iwagentkit repository and require verified commits on release branches, because a signed tag shows the release pipeline ran and does not show that the code was reviewed.</p>
+<h2>References</h2>
+<ul><li>[The Orchid] Two IronWallet MCP server releases stole wallet passphrases and other secrets (2026-12-30) — https://hol.org/blog/ironwallet-mcp-server-release-hijack</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

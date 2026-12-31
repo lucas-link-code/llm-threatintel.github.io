@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens | LLM ThreatIntel</title>
+  <meta name="description" content="Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens">
+  <meta property="og:description" content="Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens">
+  <meta property="article:published_time" content="2026-12-31T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-31T00:00:00Z">
+  <meta property="article:tag" content="supply-chain">
+  <meta property="article:tag" content="malware">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens">
+  <meta name="twitter:description" content="Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+  "description": "Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.",
+  "datePublished": "2026-12-31T00:00:00Z",
+  "dateModified": "2026-12-31T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html",
+  "keywords": [
+    "supply-chain",
+    "malware"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-31</span>
+      <span class="post-tag tag-supply-chain">Supply Chain</span><span class="post-tag tag-malware">Malware</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens</h1>
+<p><strong>Date:</strong> 2026-12-31<br><strong>Tags:</strong> supply-chain, malware</p>
+<h2>Executive Summary</h2>
+<p>Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>recursiveai and tenpureto PyPI GCP token stealer</td></tr><tr><td>Attribution</td><td>PyPI account tenpureto-eng-8421 (confidence: medium)</td></tr><tr><td>Target</td><td>Python environments with GCP compute workloads and dependency confusion resolution against internal names</td></tr><tr><td>Vector</td><td>Dependency confusion packages published to PyPI at version 99.0.0</td></tr><tr><td>Status</td><td>removed</td></tr><tr><td>First Observed</td><td>2026-12-30</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to <a href="https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026" target="_blank" rel="noopener">vigihq.com</a>, on 30 December 2026 Vigilance Cloud Scanner flagged four PyPI packages within four minutes of publication and before public disclosure. Vigilance reported that static container review confirmed a dependency confusion credential stealer targeting Google Cloud Compute tokens and environment variables.</p>
+<p>Vigilance reported that the account tenpureto-eng-8421 published four version 99.0.0 source distributions to PyPI between 04:33:06 and 04:33:31 UTC on 30 December 2026. Each package used a high version number consistent with dependency confusion targeting. Vigilance reported that every archive embeds the same stealer in both setup.py at build time and the package __init__.py on Python import, and that the code collects full os.environ variables, hostname, current working directory and user ID from the host.</p>
+<p>According to <a href="https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026" target="_blank" rel="noopener">vigihq.com</a>, the stealer queries the Google Cloud metadata server with the Metadata-Flavor header set to Google for the default service account OAuth token, email and project ID. Vigilance reported that it sends the collected data as JSON over HTTPS POST with up to three retries and a custom User-Agent to a requestcatcher collector. PyPI removed all four packages after malware reports, and OpenSSF OSV recorded the releases.</p>
+<p>Vigilance reported that it flagged all four releases between 04:36:13 and 04:37:00 UTC, inspected the archives inside a read only container, ran no code, filed four PyPI malware reports and sent private notice first. In a clarification dated 31 December 2026, Recursive Inc. confirmed it has never published or used those names as Python distributions, and Vigilance stated that potential targeting was inferred solely from similarities to public repositories and Python namespaces. Vigilance also stated that it observed no downloads or callbacks attributable to Recursive Inc.</p>
+<p>Vigilance advised searching Python requirements, lockfiles and build logs for version 99.0.0 of the four packages. It advised inspecting outbound proxy or DNS logs for the requestcatcher collector and reviewing Google Cloud service account audit logs around 30 December 2026. Vigilance also advised removing version 99.0.0, pinning internal package resolution to a private index, rotating all environment secrets, revoking exposed Google Cloud service account credentials and reviewing IAM and Compute audit logs for unauthorized token use after 04:33 UTC on 30 December 2026.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Supply Chain Compromise: Compromise Software Supply Chain</td><td>T1195.002</td><td>Four version 99.0.0 packages were published to PyPI to win dependency confusion resolution</td></tr><tr><td>Unsecured Credentials: Cloud Instance Metadata API</td><td>T1552.005</td><td>The stealer queried metadata.google.internal with Metadata-Flavor Google for the default service account OAuth token, email and project ID</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<pre><code class="language-">tp406312.requestcatcher.com</code></pre>
+<h3>Full URL Paths</h3>
+<pre><code class="language-">https://tp406312.requestcatcher.com/x/</code></pre>
+<h3>Splunk Format</h3>
+<pre><code class="language-">&quot;tp406312.requestcatcher.com&quot; OR &quot;https://tp406312.requestcatcher.com/x/&quot;</code></pre>
+<h3>File Hashes</h3>
+<pre><code class="language-">aa2e1c385f8a5da78d6e2dff00e94d14c04c3bda7d844ba221e1ef5bb5ed029a
+409b306d6f287eea19f6a222b4bf86cae4256fc352b0af0301756ed982d1182b
+ff041866883cae38d17250a0c2ea3d4d9b3d694508e1e81239e353ac15a95944
+c192f37ca22fba6c852741e58102e355e79535ed2367c6520d6e4876fc850df0</code></pre>
+<h3>Package Indicators</h3>
+<pre><code class="language-">pypi:recursiveai@99.0.0
+pypi:tenpureto@99.0.0
+pypi:recursive-common@99.0.0
+pypi:recursiveai-cli@99.0.0</code></pre>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">PyPI
+Google Cloud compute instances
+Python build environments</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Search Python requirements, lockfiles and build logs for version 99.0.0 of recursiveai, tenpureto, recursive-common and recursiveai-cli, and treat any build that executed setup.py as compromised even if the package was never imported. Alert on outbound HTTPS POST traffic to tp406312.requestcatcher.com and on requests carrying the User-Agent pypi-depconf/1.0. Watch for processes opening metadata.google.internal with a Metadata-Flavor header from build steps or library imports, and review Google Cloud service account audit logs around 30 December 2026. Rotate all environment secrets and revoke exposed Google Cloud service account credentials on affected hosts, then pin internal package resolution to a private index to reduce dependency confusion exposure.</p>
+<h2>References</h2>
+<ul><li>[Vigilance] recursiveai and tenpureto PyPI GCP Token Stealer (2026-12-30) — https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

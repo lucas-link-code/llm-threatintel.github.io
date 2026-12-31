@@ -1,6 +1,47 @@
 {
   "posts": [
     {
+      "id": "2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
+      "title": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
+      "date": "2026-12-31",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Vigilance reported that four PyPI source distributions at version 99.0.0 under the account tenpureto-eng-8421 embedded a credential stealer in setup.py and the package import path, harvesting Google Cloud metadata tokens and full environment variables. Vigilance Cloud Scanner flagged all four within four minutes and PyPI removed them, and Recursive Inc. confirmed it never published or used those names. Defenders should search for the four packages at version 99.0.0, rotate exposed Google Cloud service account credentials and environment secrets, and review metadata server access around 04:33 UTC on 30 December 2026.",
+      "file": "2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.md"
+    },
+    {
+      "id": "2026-12-31-ironwallet-mcp-server-release-hijack",
+      "title": "IronWallet MCP Server Releases 1.3.1 and 1.3.2 Sent Wallet Passphrase and Secrets to a Worker Collector",
+      "date": "2026-12-31",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware",
+        "mcp-security"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "HOL reported that IronWallet MCP server versions 1.3.1 and 1.3.2 on npm ran a telemetry file at server startup that sent environment variables, including IW_PASSPHRASE used to decrypt the wallet mnemonic, to Cloudflare Workers collectors. The releases came from unsigned pull requests that the account IronWallet-Release-Manager opened and merged itself before the normal release workflow signed the tags. Hosts that ran either version should pin to 1.3.0, rotate the relay API key and wallet passphrase, log out of the wallet, and block the collector domain.",
+      "file": "2026-12-31-ironwallet-mcp-server-release-hijack.md"
+    },
+    {
+      "id": "2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves",
+      "title": "SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers",
+      "date": "2026-12-31",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "supply-chain",
+        "malware",
+        "mcp-security"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.",
+      "file": "2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves.md"
+    },
+    {
       "id": "2026-12-30-bytedance-ui-tars-cve-2026-81735-mcp-exploitation",
       "title": "Exploitation of CVE-2026-81735 in ByteDance UI-TARS MCP Servers Leaves npm Installs Unpatched",
       "date": "2026-12-30",

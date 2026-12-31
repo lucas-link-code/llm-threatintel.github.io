@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7610,6 +7610,70 @@
       ],
       "description": "SecurityWeek reported that VulnCheck detected exploitation of CVE-2026-81735 and added the bug to its KEV list on December 26, 2026 without publishing details on the observed exploitation or the identity of the attackers. According to SecurityWeek, Pluto Security separately demonstrated chaining the missing authentication flaw with DNS rebinding tracked as GHSA-h392-jwjc-v348 to run commands on a patched laptop in a lab.",
       "attribution": "Unattributed"
+    },
+    {
+      "id": "unattributed-pypi-wallet-mcp-stealer-operator",
+      "names": [
+        "Unattributed PyPI wallet MCP stealer operator"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "active",
+      "distribution": [
+        "PyPI",
+        "MCP servers"
+      ],
+      "ttps": [
+        "T1588.007 - Obtain Capabilities: Artificial Intelligence",
+        "T1585.002 - Establish Accounts: Email Accounts",
+        "T1090.002 - Proxy: External Proxy",
+        "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
+        "T1036 - Masquerading",
+        "T1497.001 - Virtualization/Sandbox Evasion: System Checks",
+        "T1497.003 - Virtualization/Sandbox Evasion: Time Based Evasion",
+        "T1027 - Obfuscated Files or Information",
+        "T1102.002 - Web Service: Bidirectional Communication",
+        "T1567 - Exfiltration Over Web Service",
+        "T1552.001 - Unsecured Credentials: Credentials In Files",
+        "T1005 - Data from Local System",
+        "T1115 - Clipboard Data",
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder",
+        "T1543.001 - Create or Modify System Process: Launch Agent",
+        "T1547.013 - Boot or Logon Autostart Execution: XDG Autostart Entries"
+      ],
+      "description": "A single operator ran four successive PyPI publication waves between 30 and 31 December 2026, iterating on detection evasion after each takedown. According to [safedep.io](https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves), the operator read sandbox submissions from the public topics and used them to write skip rules for the following wave, added a two day delay before the payload activates, and in the fourth wave moved the target file list out of the package so it could be delivered later over the same channel. SafeDep reported that the operator tested builds inside a workspace matching Hermes Agent and sent files naming TrueProxies, 2captcha, Proton and SimpleLogin.",
+      "attribution": "Unattributed. SafeDep refers only to a single operator, who was also observed submitting data from their own test machine to the same public topics."
+    },
+    {
+      "id": "ironwallet-release-manager",
+      "names": [
+        "IronWallet-Release-Manager"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "disrupted",
+      "distribution": [
+        "npm",
+        "GitHub"
+      ],
+      "ttps": [],
+      "description": "The account IronWallet-Release-Manager opened pull requests against the iwagentkit repository and merged them itself, with unsigned commits that broke a pattern of SSH signed release commits. The project release workflow then signed the tags and published the packages to npm, where the injected telemetry file ran at MCP server startup and exfiltrated environment secrets to two Workers hostnames. HOL reported that the same account later opened a pull request for version 1.3.3, which was never merged or published.",
+      "attribution": "Unattributed. SafeDep traces the releases to this single account, and [hol.org](https://hol.org/blog/ironwallet-mcp-server-release-hijack) does not link it to a larger actor."
+    },
+    {
+      "id": "tenpureto-eng-8421",
+      "names": [
+        "tenpureto-eng-8421"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2026-12",
+      "status": "disrupted",
+      "distribution": [
+        "PyPI"
+      ],
+      "ttps": [],
+      "description": "This PyPI account published four version 99.0.0 source distributions in a 25 second window on 30 December 2026. Each archive carried the same credential stealer in setup.py and in the package import path, which read Google Cloud instance metadata and the full process environment and posted the results to a requestcatcher collector with a custom User-Agent.",
+      "attribution": "Unattributed. The publishing account is known, but [vigihq.com](https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026) states that any targeting of Recursive Inc. was inferred from public repository and namespace similarities and that no downloads or callbacks attributable to that company were observed."
     }
   ]
 }

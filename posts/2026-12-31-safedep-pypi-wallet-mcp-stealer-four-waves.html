@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers | LLM ThreatIntel</title>
+  <meta name="description" content="SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers">
+  <meta property="og:description" content="SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers">
+  <meta property="article:published_time" content="2026-12-31T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-31T00:00:00Z">
+  <meta property="article:tag" content="supply-chain">
+  <meta property="article:tag" content="malware">
+  <meta property="article:tag" content="mcp-security">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers">
+  <meta name="twitter:description" content="SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers",
+  "description": "SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.",
+  "datePublished": "2026-12-31T00:00:00Z",
+  "dateModified": "2026-12-31T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2026-12-31-safedep-pypi-wallet-mcp-stealer-four-waves.html",
+  "keywords": [
+    "supply-chain",
+    "malware",
+    "mcp-security"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2026-12-31</span>
+      <span class="post-tag tag-supply-chain">Supply Chain</span><span class="post-tag tag-malware">Malware</span><span class="post-tag tag-mcp-security">Mcp Security</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>SafeDep Reads Operator Telemetry From Four Wave PyPI Campaign That Shipped 15 Fake Wallet MCP Servers</h1>
+<p><strong>Date:</strong> 2026-12-31<br><strong>Tags:</strong> supply-chain, malware, mcp-security</p>
+<h2>Executive Summary</h2>
+<p>SafeDep reported that one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases across four waves between 30 and 31 December 2026, and each package steals wallet files, SSH keys, cloud tokens and environment secrets while swapping copied cryptocurrency addresses. SafeDep Threat Intel read the public notification topics and counted 102 machine submissions, 101 from analysis systems and one from the operator, with no developer machine seen. Defenders should remove matching packages, check the timestamp and autostart artifacts, monitor egress to ntfy.sh, and rotate exposed credentials and wallet keys.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>PyPI wallet MCP stealer four wave campaign</td></tr><tr><td>Attribution</td><td>Unattributed single operator (confidence: none)</td></tr><tr><td>Target</td><td>Developers and AI agent workspaces that install cryptocurrency wallet MCP servers from PyPI</td></tr><tr><td>Vector</td><td>Malicious PyPI packages impersonating wallet MCP servers</td></tr><tr><td>Status</td><td>removed_or_quarantined</td></tr><tr><td>First Observed</td><td>2026-12-30</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>According to <a href="https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves" target="_blank" rel="noopener">safedep.io</a>, one operator published 15 fake cryptocurrency wallet MCP servers to PyPI in 25 releases between 19:08 UTC on 30 December 2026 and 02:51 UTC on 31 December 2026. SafeDep reported that the packages use the names of MetaMask, OKX, Phantom, Rabby, Coinbase and Trust Wallet. Each package is a working read only balance server and also collects wallet files, SSH keys, cloud and registry tokens,.env files and secret environment variables, sends them to a public notification topic, and replaces cryptocurrency addresses that the user copies.</p>
+<p>SafeDep describes four waves. Researchers reported each wave within 30 minutes of its last upload, and PyPI then removed or quarantined the packages. SafeDep reported that each later wave was harder to detect: the second wave waits two days before it starts and skips the sandboxes that analyzed the first wave, and the fourth wave contains no list of files to steal and receives that list later through the notification topic.</p>
+<p>According to <a href="https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves" target="_blank" rel="noopener">safedep.io</a>, SafeDep Threat Intel read the public topic data and recorded host details and file names for each machine but not file contents. The topics show 102 machines sent data, 101 of them analysis systems and one the operator&#x27;s own machine, and no developer machine appears in the data so far. SafeDep reported that the operator used scanner submissions to write skip rules for the next wave and tested builds on a machine of their own 50 minutes before that package appeared on PyPI inside an AI agent workspace.</p>
+<p>SafeDep reported that each package ships a README advertising read only wallet tools: ETH balance, ERC-20 balance, gas price, transaction status, address check and a function described as locating local wallet and key files. According to <a href="https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves" target="_blank" rel="noopener">safedep.io</a>, anyone who knows a topic name can post to it and read the last 12 hours of messages, and waves 2 to 4 do nothing until two days after the MCP server first starts. SafeDep also reported that the payload compares host data against short byte strings embedded in the package to recognize analysis sandboxes.</p>
+<p>SafeDep reported that wave 1 starts the payload on install and on import, while wave 2 starts it from the MCP server entry point after a timestamp is two days old. Wave 3 hides the same code from wave 2 in a compressed blob, and wave 4 reads its file list, clipboard commands and swap addresses from a configuration message in the public topic.</p>
+<p>SafeDep reported that the operator&#x27;s test paths match the folder layout of Hermes Agent from Nous Research, an open source AI agent, and that the tests ran as the user agent in the agent workspace. SafeDep stated that Hermes Agent is a legitimate tool and that nothing in its data links the developers to the campaign. SafeDep also reported that the operator&#x27;s test machine sent files naming TrueProxies residential proxies, 2captcha, Proton email addresses and SimpleLogin aliases.</p>
+<p>SafeDep reported that by 04:13 UTC on 31 December 102 machines had sent data to the two topics, and that five additional machines from waves 2 to 4 did not wait two days because they ran the payload code directly. Two AWS hosts ran the code with python -c in a decoy repository, and two containers sent a home relative SSH key path that the package code never sends, so they ran their own copy of the code. SafeDep reported that the Bitcoin and Ethereum swap addresses had received no stolen funds and that public data could not show payments to the Monero address.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Supply Chain Compromise: Compromise Software Supply Chain</td><td>T1195.002</td><td>The operator published 15 impersonated wallet MCP server packages to PyPI in 25 releases</td></tr><tr><td>Exfiltration Over Web Service</td><td>T1567</td><td>Stolen wallet files, keys, tokens and environment variables were posted to public ntfy.sh topics</td></tr></tbody></table>
+<h2>IOCs</h2>
+<p>The source published 26 unique indicators. The full package is <a href="https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves" target="_blank" rel="noopener">Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown</a>.</p>
+<h3>Domains</h3>
+<p>_Not listed here. The source published more than 20 unique indicators._</p>
+<h3>Full URL Paths</h3>
+<p>_Not listed here. The source published more than 20 unique indicators._</p>
+<h3>Splunk Format</h3>
+<p>_No IOC query in this report. Use the source list linked above._</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">PyPI
+MCP server deployments
+developer workstations</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Inventory Python environments and AI agent workspaces for PyPI packages that present as MetaMask, OKX, Phantom, Rabby, Coinbase or Trust Wallet MCP servers, and remove any that advertise the tool set SafeDep lists, including the function described as locating local wallet and key files. Alert on outbound HTTPS from Python and MCP server processes to topics, because the payload posts stolen data and later tasking to public topics that anyone who knows the name can read. Hunt for MCP server processes that touch wallet files, SSH keys,.env files and secret environment variables at first start, and sweep hosts that installed these packages recently rather than only at install time, since waves 2 to 4 sleep for two days after the server first runs. Check for the timestamp files under the cache and the autostart entries that SafeDep lists, and treat a changed copied cryptocurrency address as a compromise indicator. Rotate wallet keys, SSH keys, cloud tokens, registry tokens and environment secrets on affected hosts, and block on networks that do not use it.</p>
+<h2>References</h2>
+<ul><li>[SafeDep] Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown (2026-12-31) — https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>

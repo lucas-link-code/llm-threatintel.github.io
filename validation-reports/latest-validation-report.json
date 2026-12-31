@@ -1,7 +1,7 @@
 {
-  "commit_sha": "0882b89eb24598034db75b3c4095dbd6c74a2c86",
+  "commit_sha": "9284b6c1f7f8ed02a0ed2a9bcbc9244e2b1feb31",
   "duplicate_iocs": {},
-  "generated_at_utc": "2026-12-30T10:22:55+00:00",
+  "generated_at_utc": "2026-12-31T10:17:32+00:00",
   "hard_failures": 1,
   "issues": [
     {
@@ -65,33 +65,33 @@
   "non_destructive_statement": "No files were removed or destructively modified.",
   "orphan_markdown": [],
   "overall_result": "fail",
-  "reports_checked": 4,
-  "reports_newly_validated": 2,
-  "reports_skipped": 473,
+  "reports_checked": 5,
+  "reports_newly_validated": 3,
+  "reports_skipped": 475,
   "review_required": 2,
   "source_urls_checked": 5,
-  "state_updates": 2,
+  "state_updates": 3,
   "url_results": [
     {
       "error": "",
-      "final_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "final_url": "https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+      "url": "https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026"
     },
     {
       "error": "",
-      "final_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "final_url": "https://hol.org/blog/ironwallet-mcp-server-release-hijack",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+      "url": "https://hol.org/blog/ironwallet-mcp-server-release-hijack"
     },
     {
       "error": "",
-      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "final_url": "https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves",
       "http_status": 200,
       "status": "accessible",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      "url": "https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves"
     },
     {
       "error": "HTTP Error 429: Too Many Requests",
