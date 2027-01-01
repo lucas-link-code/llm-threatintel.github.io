@@ -1,6 +1,31 @@
 {
   "posts": [
     {
+      "id": "2027-01-01-unit42-neural-override-ai-rat-scada",
+      "title": "Unit 42 Profiles Neural Override Python RAT That Uses LLM Planning and Names SCADA Systems as a Target",
+      "date": "2027-01-01",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malware",
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Unit 42 published an analysis of Neural Override, a Python remote access trojan whose source carries the internal title NEURAL OVERRIDE v9.2 - AI COMMANDER PLUS (FIXED), that uses an LLM to plan its own attacks and names SCADA systems as a target. About two thirds of the analyzed codebase consists of functions that either send a status message or hand work to the LLM at runtime, and init_local_ai() loads Microsoft's DialoGPT-medium as a local fallback when the OpenRouter API is unavailable. Defenders should inspect egress for OpenRouter API calls from unexpected processes and watch for the RAT's status reporting behaviour.",
+      "file": "2027-01-01-unit42-neural-override-ai-rat-scada.md"
+    },
+    {
+      "id": "2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama",
+      "title": "Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers",
+      "date": "2027-01-01",
+      "author": "LLM ThreatIntel",
+      "tags": [
+        "malicious-tool"
+      ],
+      "tlp": "TLP:CLEAR",
+      "excerpt": "Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator's LLM backend pool, exposing the attacker agents' task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.",
+      "file": "2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama.md"
+    },
+    {
       "id": "2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer",
       "title": "Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens",
       "date": "2026-12-31",

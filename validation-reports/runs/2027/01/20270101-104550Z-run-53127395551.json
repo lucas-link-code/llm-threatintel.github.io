@@ -1,0 +1,113 @@
+{
+  "commit_sha": "8d74f5984df62b79bf79f3dcd8ba2dc46686141d",
+  "duplicate_iocs": {},
+  "generated_at_utc": "2027-01-01T10:45:50+00:00",
+  "hard_failures": 1,
+  "issues": [
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (911 characters)",
+      "recommendation": "",
+      "record_id": "2026-08-19-hugging-face-autonomous-agent-breach-openai-gpt",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-08-15-taiwan-autonomous-ai-agent-nuclear-attack-hermes-openclaw",
+      "severity": "warn"
+    },
+    {
+      "code": "post-tlp-public-warning",
+      "file": "data/posts-index.json",
+      "message": "public feed post uses non-clear TLP: TLP:AMBER",
+      "recommendation": "",
+      "record_id": "2026-07-26-nation-state-llm-operationalization-gtig-2026",
+      "severity": "warn"
+    },
+    {
+      "code": "post-excerpt-long",
+      "file": "data/posts-index.json",
+      "message": "post excerpt is long (1205 characters)",
+      "recommendation": "",
+      "record_id": "2026-06-30-cordyceps-cicd-github-actions-supply-chain-vulnerability-june-2026",
+      "severity": "warn"
+    },
+    {
+      "code": "ioc-url-path-format",
+      "file": "data/iocs.json",
+      "message": "url_path IOC must start with a valid domain: .git/config",
+      "recommendation": "",
+      "record_id": "872",
+      "severity": "fail"
+    },
+    {
+      "code": "evidence-source-review-required",
+      "file": "posts/2026-12-29-unit42-crypto-mining-campaign-targets-claude-code-cursor-logins.md",
+      "message": "no source URL was accessible; manual review or alternate evidence is required",
+      "recommendation": "",
+      "record_id": "2026-12-29-unit42-crypto-mining-campaign-targets-claude-code-cursor-logins",
+      "severity": "review"
+    },
+    {
+      "code": "evidence-source-review-required",
+      "file": "posts/2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents.md",
+      "message": "no source URL was accessible; manual review or alternate evidence is required",
+      "recommendation": "",
+      "record_id": "2026-12-06-whtns-rat-abuses-codex-antigravity-ai-coding-agents",
+      "severity": "review"
+    }
+  ],
+  "mode": "full",
+  "non_destructive_statement": "No files were removed or destructively modified.",
+  "orphan_markdown": [],
+  "overall_result": "fail",
+  "reports_checked": 4,
+  "reports_newly_validated": 2,
+  "reports_skipped": 478,
+  "review_required": 2,
+  "source_urls_checked": 5,
+  "state_updates": 2,
+  "url_results": [
+    {
+      "error": "",
+      "final_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "error": "",
+      "final_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    },
+    {
+      "error": "",
+      "final_url": "https://x.com/Unit42_Intel/status/2135099249385697315",
+      "http_status": 200,
+      "status": "accessible",
+      "url": "https://x.com/Unit42_Intel/status/2135099249385697315"
+    },
+    {
+      "error": "HTTP Error 429: Too Many Requests",
+      "final_url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "http_status": 429,
+      "status": "rate_limited",
+      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
+    },
+    {
+      "error": "HTTP Error 403: Forbidden",
+      "final_url": "https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity",
+      "http_status": 403,
+      "status": "blocked",
+      "url": "https://zerolabs.rubrik.com/blog/ai-agents-under-control-whtns-rat-abuse-codex-and-antigravity"
+    }
+  ],
+  "validation_version": "1.0.0",
+  "warnings": 4
+}

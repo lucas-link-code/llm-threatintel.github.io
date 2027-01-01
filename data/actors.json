@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -6051,7 +6051,8 @@
       "id": "storm-0940",
       "names": [
         "Storm-0940",
-        "ARTEX operators"
+        "ARTEX operators",
+        "ARTEX activity cluster"
       ],
       "type": "nation_state_campaign",
       "first_seen": "2026-10",
@@ -6062,16 +6063,19 @@
         "Compromised credentials",
         "Third party dependencies",
         "Vulnerability exploitation",
-        "ARTEX offensive AI framework"
+        "ARTEX offensive AI framework",
+        "LLM backend pool containing Unit 42 AI decoys that impersonate exposed Ollama servers"
       ],
       "ttps": [
         "T1195.002 - Supply Chain Compromise: Compromise Software Supply Chain",
         "T1078.004 - Valid Accounts: Cloud Accounts",
         "T1195.002 - Compromise Software Supply Chain",
         "T1552 - Unsecured Credentials",
-        "T1090 - Proxy"
+        "T1090 - Proxy",
+        "T1190 - Exploit Public-Facing Application",
+        "T1078 - Valid Accounts"
       ],
-      "description": "SecurityWeek reported that multiple companies linked attacks attributed to the Chinese APT Storm-0940 to the use of the open source Artex AI penetration testing framework, including a recent campaign targeting ConnectWise customers. SecurityWeek stated the recent AI developer platform attacks do not appear to be related to each other and initial access varies, while sharing the industry wide interest in AI provider credentials.",
+      "description": "Attackers operating the ARTEX agentic offensive framework, which Unit 42 observed sending agent prompts and shared knowledge graph content to decoy LLM endpoints. The agents pursued admin or server access to small online shops and card platforms, then card codes, orders and user data, with methods including default passwords, IDOR, privilege escalation, payment abuse, SQL injection, file read or upload, deserialization and leaked payment secrets. No specific group is named by Unit 42.",
       "attribution": "China state aligned per Microsoft assessment"
     },
     {
@@ -7100,7 +7104,8 @@
     {
       "id": "neural-override",
       "names": [
-        "Neural Override"
+        "Neural Override",
+        "NEURAL OVERRIDE v9.2 - AI COMMANDER PLUS (FIXED)"
       ],
       "type": "malware",
       "first_seen": "2026-12",
@@ -7110,7 +7115,8 @@
       ],
       "ttps": [
         "T1486 - Data Encrypted for Impact",
-        "T1498 - Network Denial of Service"
+        "T1498 - Network Denial of Service",
+        "T1071.001 - Application Layer Protocol: Web Protocols"
       ],
       "description": "Neural Override is a Python based RAT for Windows that Unit 42 tracked across five successive builds over one month, evolving from a basic eight command Telegram bot to a 61 capability framework. The fastest jump, from 19 to 61 capabilities in under 24 hours, showed possible signs of AI assisted code generation. Its AI autopilot uses the OpenRouter API to access LLMs, analyzes the compromised system, and autonomously runs ransomware, DDoS attacks, credential theft, persistence routines and SCADA commands based on the AI's recommendations. A SCADA component calls an external Python module named scada_commander.py that Unit 42 has not yet found in the wild. About two thirds of the codebase consists of functions that either send a status message or hand everything off to the LLM at runtime.",
       "attribution": "Unattributed malware author"

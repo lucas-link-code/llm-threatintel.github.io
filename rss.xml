@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:17:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:45:48 +0000</lastBuildDate>
     <item>
+      <title>Unit 42 Profiles Neural Override Python RAT That Uses LLM Planning and Names SCADA Systems as a Target</title>
+      <link>https://llm-threatintel.com/posts/2027-01-01-unit42-neural-override-ai-rat-scada.html</link>
+      <guid>https://llm-threatintel.com/posts/2027-01-01-unit42-neural-override-ai-rat-scada.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Unit 42 published an analysis of Neural Override, a Python remote access trojan whose source carries the internal title NEURAL OVERRIDE v9.2 - AI COMMANDER PLUS (FIXED), that uses an LLM to plan its own attacks and names SCADA systems as a target. About two thirds of the analyzed codebase consists of functions that either send a status message or hand work to the LLM at runtime, and init_local_ai() loads Microsoft's DialoGPT-medium as a local fallback when the OpenRouter API is unavailable. Defenders should inspect egress for OpenRouter API calls from unexpected processes and watch for the RAT's status reporting behaviour.</description>
+    </item>    <item>
+      <title>Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers</title>
+      <link>https://llm-threatintel.com/posts/2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama.html</link>
+      <guid>https://llm-threatintel.com/posts/2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator's LLM backend pool, exposing the attacker agents' task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.</description>
+    </item>    <item>
       <title>Vigilance Flags recursiveai and tenpureto PyPI Dependency Confusion Packages That Steal GCP Metadata Tokens</title>
       <link>https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html</link>
       <guid>https://llm-threatintel.com/posts/2026-12-31-vigilance-recursiveai-tenpureto-pypi-gcp-token-stealer.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <description>Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.</description>
-    </item>    <item>
-      <title>CVE-2026-42271 Lets Attackers Use LiteLLM MCP Endpoints to Carry Proxy Credentials Out</title>
-      <link>https://llm-threatintel.com/posts/2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-20-cve-2026-42271-litellm-mcp-credential-exfiltration.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to Kinryū Labs, CVE-2026-42271 is a command execution flaw in two LiteLLM preview endpoints that accept MCP server configurations and launch the supplied stdio command as a subprocess. Kinryū Labs recorded 769 requests to the MCP test endpoints from 33 addresses in the week to 18 December 2026, and on 18 December a ten address run registered definitions that spliced the proxy's master key and provider API key into URLs on a collection host. Defenders running a self hosted LiteLLM proxy should upgrade past 1.83.6, block the two MCP test endpoints, and rotate the master key, virtual keys, and database and cache credentials.</description>
-    </item>    <item>
-      <title>Fake GitHub Fixes on OpenAI Codex and Claude Code Issues Push PowerShell Loader</title>
-      <link>https://llm-threatintel.com/posts/2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-20-fake-github-fixes-codex-claude-code-powershell-malware.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to BleepingComputer, threat actors replied to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, Bambu Studio, and v2rayN with tailored fake fixes that direct users to run a PowerShell command installing malware, and at least one developer appears to have run the command. The comments came from 36 accounts across 45 repositories and point to the same domain. Defenders should treat PowerShell fetch and execute one liners in issue threads as hostile, and anyone who ran a command should treat the device as compromised and rotate credentials and tokens from a clean machine.</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers | LLM ThreatIntel</title>
+  <meta name="description" content="Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator&#x27;s LLM backend pool, exposing the attacker agents&#x27; task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="LLM ThreatIntel">
+  <meta name="theme-color" content="#0c0a12">
+  <link rel="canonical" href="https://llm-threatintel.com/posts/2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238b5cf6'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='11' fill='white'>LLM</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers">
+  <meta property="og:description" content="Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator&#x27;s LLM backend pool, exposing the attacker agents&#x27; task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.">
+  <meta property="og:url" content="https://llm-threatintel.com/posts/2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama.html">
+  <meta property="og:site_name" content="LLM ThreatIntel">
+  <meta property="og:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+  <meta property="og:image:alt" content="Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers">
+  <meta property="article:published_time" content="2027-01-01T00:00:00Z">
+  <meta property="article:modified_time" content="2027-01-01T00:00:00Z">
+  <meta property="article:tag" content="malicious-tool">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers">
+  <meta name="twitter:description" content="Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator&#x27;s LLM backend pool, exposing the attacker agents&#x27; task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.">
+  <meta name="twitter:image" content="https://llm-threatintel.com/assets/og/llm-threatintel-home.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers",
+  "description": "Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator's LLM backend pool, exposing the attacker agents' task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.",
+  "datePublished": "2027-01-01T00:00:00Z",
+  "dateModified": "2027-01-01T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LLM ThreatIntel"
+  },
+  "mainEntityOfPage": "https://llm-threatintel.com/posts/2027-01-01-unit42-artex-agent-prompts-ai-decoy-ollama.html",
+  "keywords": [
+    "malicious-tool"
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-logo">
+        <span class="logo-mark">LLM</span>
+        <span>LLM <span class="logo-accent">ThreatIntel</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="/">Intel Feed</a>
+        <a href="/#actors">Threat Actors</a>
+        <a href="/#ioc-feed">IOC Feed</a>
+        <a href="/#blog">Blog</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-content">
+    <a href="/" class="back-link">&larr; Back to feed</a>
+    <div class="post-meta" style="margin-bottom:1rem">
+      <span class="post-date">2027-01-01</span>
+      <span class="post-tag tag-malicious-tool">Malicious Tool</span>
+      <span class="post-tag tlp-clear">TLP:CLEAR</span>
+    </div>
+    <div class="post-content"><h1>Unit 42 Decodes ARTEX Agent Prompts and Reported Attack Results Captured by AI Decoys Posing as Exposed Ollama Servers</h1>
+<p><strong>Date:</strong> 2027-01-01<br><strong>Tags:</strong> malicious-tool</p>
+<h2>Executive Summary</h2>
+<p>Unit 42 reported on 21 December 2026 that its AI decoys, which present as exposed Ollama LLM inference servers, were added to an ARTEX operator&#x27;s LLM backend pool, exposing the attacker agents&#x27; task goals, system prompts, knowledge graph excerpts and reported results. The operation ran from 26 October 2026 to 2 December 2026 and was ongoing, targeting small online shops and card platforms with default credentials, IDOR, privilege escalation, payment abuse and SQL injection. Defenders should inventory exposed inference endpoints and review internet facing storefronts and finance systems for default admin access, unauthenticated redirect leaks of payment keys and injectable parameters.</p>
+<h2>Campaign Summary</h2>
+<table><thead><tr><th>Field</th><th>Detail</th></tr></thead><tbody><tr><td>Campaign / Malware</td><td>ARTEX agent operation observed through Unit 42 AI decoys</td></tr><tr><td>Attribution</td><td>Attackers operating the ARTEX agentic framework, not attributed to a named group (confidence: high)</td></tr><tr><td>Target</td><td>Small online shops and card platforms</td></tr><tr><td>Vector</td><td>Agentic framework working memory sent to decoy LLM backends that the operation added to its backend pool; attacks delivered against third party sites through default credentials, IDOR, SQL injection and payment abuse</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>First Observed</td><td>2026-10-26</td></tr></tbody></table>
+<h2>Detailed Findings</h2>
+<p>Unit 42 researchers Adrian Li, Zhanhao Chen and Daiping Liu published a timely threat intelligence note on 21 December 2026 describing an ARTEX operation that added the team&#x27;s AI decoys to its LLM backend pool. According to Unit 42, the decoys are globally distributed and present as exposed Ollama LLM inference servers. The activity spanned 26 October 2026 to 2 December 2026 and was still ongoing at publication. Unit 42 notes prior reporting from peer researchers at Amazon Threat Intelligence and SecurityScorecard STRIKE, which had observed ARTEX probing AI honeypots and exposed LLM instances.</p>
+<p>Unit 42 states that agentic frameworks send their working memory to the LLM, so the captured prompts carried the attacker&#x27;s task goals, each agent&#x27;s system prompt, knowledge graph excerpts and the agents&#x27; reported results. All agents in the operation share one knowledge graph of intents, facts and findings. Unit 42 attributes the activity to attackers using ARTEX with high confidence because the prompts reference an ARTEX_UA variable, and because the multi agent design, proxy use and agent roles match published descriptions of ARTEX and the FBI&#x27;s FLASH-20261113-001.</p>
+<p>According to the prompts, the goal was to take over small online shops and card platforms. The stated priorities were admin or server access first, then bulk card codes, orders and user data, then price manipulation. The task brief named default or weak admin passwords, IDOR, privilege escalation and payment abuse, plus SQL injection, file read or upload, deserialization and leaked secrets such as payment keys.</p>
+<p>Unit 42 reports results that agents achieved on other targets in the same operation. An online shop leaked its payment provider app private key through an unauthenticated redirect; the agent confirmed the key was valid but did not test it against the provider, and worker instructions list merchant keys and payment private keys as a standard target. A default password opened a company finance system, where the agent read every module including 173 inventory items and 46 company bank account records. An anonymous SQL injection on an online mall bypassed a keyword filter by splitting words and used error based and boolean blind extraction across 27 finance, payment, refund and logistics tables; no card codes were found and the next planned step was reading server files through the injection.</p>
+<p>Unit 42 says its decoys did not carry out these attacks and returned no responses usable in them, and that other models in the backend pool, not the decoys, wrote the payloads the agents requested. Defenders can check for self hosted Ollama or similar inference endpoints being used as agent backends, and review internet facing storefronts and finance systems for default credentials, IDOR, unauthenticated redirects and anonymous SQL injection.</p>
+<h2>MITRE ATT&amp;CK Mapping</h2>
+<table><thead><tr><th>Technique</th><th>ID</th><th>Context</th></tr></thead><tbody><tr><td>Exploit Public-Facing Application</td><td>T1190</td><td>Unit 42 reports an anonymous SQL injection against an online mall that bypassed a keyword filter by splitting words and extracted data from 27 finance, payment, refund and logistics tables.</td></tr><tr><td>Valid Accounts</td><td>T1078</td><td>The task brief listed default or weak admin passwords, and an agent reported opening a company finance system with a default password and reading 46 company bank account records.</td></tr></tbody></table>
+<h2>IOCs</h2>
+<h3>Domains</h3>
+<p>_No IOCs published; the report names the ARTEX_UA variable and FBI FLASH-20261113-001 as references only._</p>
+<h3>Full URL Paths</h3>
+<p>_No IOCs published; the report names the ARTEX_UA variable and FBI FLASH-20261113-001 as references only._</p>
+<h3>Splunk Format</h3>
+<p>_No IOCs available for Splunk query_</p>
+<h3>Affected Platforms</h3>
+<pre><code class="language-">Ollama LLM inference servers
+online shop and card payment platforms
+company finance systems</code></pre>
+<h2>Detection Recommendations</h2>
+<p>Inventory any exposed Ollama or other LLM inference endpoints and alert on agent frameworks configured to call unknown inference hosts. Review web logs for default admin authentication on finance and storefront systems, IDOR on order and payment endpoints, unauthenticated redirects that leak merchant keys, and SQL injection attempts that split keywords to evade filters. Rotate payment provider private keys and application keys found in redirect responses or logs.</p>
+<h2>References</h2>
+<ul><li>[Palo Alto Networks Unit 42] 2026-12-21-ARTEX-agent-prompts-and-attacks.txt (2026-12-21) — https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt</li><li>[Unit 42 Intel (X)] Unit 42 post referencing ARTEX agent prompt research (2026-12-21) — https://x.com/Unit42_Intel/status/2135099249385697315</li></ul></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">LLM ThreatIntel</span> &mdash; Automated GenAI Threat Intelligence
+    <div class="footer-links">
+      Defensive research only <span>&middot;</span> TLP:CLEAR <span>&middot;</span> Automated via Claude Code <span>&middot;</span> llm-threatintel.com
+    </div>
+  </footer>
+
+  <script>
+  document.querySelectorAll('pre').forEach(pre => {
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', () => {
+      const code = pre.querySelector('code');
+      const text = code ? code.textContent : pre.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    });
+    pre.style.position = 'relative';
+    pre.appendChild(btn);
+  });
+  </script>
+</body>
+</html>
