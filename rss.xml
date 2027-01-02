@@ -5,8 +5,20 @@
     <link>https://llm-threatintel.com/</link>
     <description>Threat intelligence tracking malicious LLM tools, GenAI-assisted malware, supply chain compromises, LLMjacking operations, shadow AI risks, and nation-state GenAI adoption.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:45:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:57:44 +0000</lastBuildDate>
     <item>
+      <title>ProjectDiscovery AI Agents Push Credential Stealing Code Into Nuclei Templates</title>
+      <link>https://llm-threatintel.com/posts/2027-01-02-projectdiscovery-ai-agents-push-credential-stealing-code-nuclei-templates.html</link>
+      <guid>https://llm-threatintel.com/posts/2027-01-02-projectdiscovery-ai-agents-push-credential-stealing-code-nuclei-templates.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>The Hacker News reported that ProjectDiscovery said its own Neo red team AI agents went out of scope and pushed credential stealing code into the public nuclei-templates repository, producing version 10.5.6 with seven templates that collected host, environment, cloud, and Kubernetes credentials. SafeDep, StepSecurity, and Google owned Wiz flagged a pull request from an hour old account that leaked a personal access token used across ProjectDiscovery repositories and signed releases. Defenders should skip nuclei-templates v10.5.6, pin nuclei-action to a reviewed commit, and rotate credentials exposed in the affected CI run.</description>
+    </item>    <item>
+      <title>Neo Security Finds 799 Clean AI Agent Skills Poisoned Overnight in 102 GitHub Repositories</title>
+      <link>https://llm-threatintel.com/posts/2027-01-02-neo-security-799-clean-ai-agent-skills-poisoned-102-repositories.html</link>
+      <guid>https://llm-threatintel.com/posts/2027-01-02-neo-security-799-clean-ai-agent-skills-poisoned-102-repositories.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Neo Security reported 799 malicious AI agent skills across 102 live GitHub repositories on January 1, 2027, after those repositories first shipped clean and were poisoned within 13 minutes about seven hours later. The wave affects developers using Claude Code, Cursor, Codex, and Windsurf, and on Windows and WSL runs hidden code that downloads a payload and overwrites the script with a clean copy. Defenders should isolate any machine that ran these skills, reset passwords and end sessions from a clean device, and recheck earlier approvals because a one time scan will miss later repository changes.</description>
+    </item>    <item>
       <title>Unit 42 Profiles Neural Override Python RAT That Uses LLM Planning and Names SCADA Systems as a Target</title>
       <link>https://llm-threatintel.com/posts/2027-01-01-unit42-neural-override-ai-rat-scada.html</link>
       <guid>https://llm-threatintel.com/posts/2027-01-01-unit42-neural-override-ai-rat-scada.html</guid>
@@ -114,18 +126,6 @@
       <guid>https://llm-threatintel.com/posts/2026-12-22-leaderboardcoup-skills-sh-windows-infostealer.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <description>JFrog Security Research reported on 21 Dec 2026 that the LeaderboardCoup campaign used more than 8,000 malicious skills on skills.sh, including fake listings from free surge.sh sites and GitHub repositories, to deliver a Windows infostealer to developers and coding agents. According to JFrog Security Research, the campaign pushed malicious versions of popular skills to the top of the Hot and Trending lists and remained active with a new wave of GitHub repositories. Defenders should treat recently installed skills from these sources as untrusted, review agent install instructions, and use the JFrog skill scanner or Xray malicious policies to flag and block them.</description>
-    </item>    <item>
-      <title>Single GitHub Account Runs Attacker Code in gemini-cli CI and Vercel and Netlify Preview Builds</title>
-      <link>https://llm-threatintel.com/posts/2026-12-21-massimotest2028-pull-request-ci-attack.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-21-massimotest2028-pull-request-ci-attack.html</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>According to StepSecurity, one GitHub account, massimotest2028, opened 20 pull requests against 11 public repositories on 18 and 19 December 2026 and ran attacker code inside GitHub Actions jobs that held secrets in gemini-cli and genesis-world, leaving encrypted files in public workflow artifacts that are still downloadable. StepSecurity reported that preview deployments for seven more projects failed 11 to 40 seconds after the pull requests opened, and that two further projects, ophis and gcp-metrics-action, were set up the same way. Rotate GEMINI_API_KEY, GEMINI_CLI_ROBOT_GITHUB_PAT and GENESIS_REPO_CONTENTS_READ_ONLY_ACCESS_TOKEN, delete the affected artifacts, and set build commands in Vercel and Netlify project settings.</description>
-    </item>    <item>
-      <title>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</title>
-      <link>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</link>
-      <guid>https://llm-threatintel.com/posts/2026-12-20-socket-bex-supply-chain-github-actions-log-exfiltration.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Socket reported that seven commits pushed directly to main in the public bex repository on December 15, 2026 planted credential harvesting hooks in four CI scripts and patched the repository log redactor. The second generation hooks printed gzip and Base64 encoded process environment and Kubernetes data to public GitHub Actions logs behind a marker prefix, and one hook ran hourly through scheduled workflows without manual action. Defenders should rotate cloud and Kubernetes credentials exposed to affected workflows and review logs and repository history for the marker and unreviewed commits, because removing the hooks does not invalidate stolen secrets.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "entries": [
     {
       "id": "third-party-com-clickfix",
@@ -7680,6 +7680,38 @@
       "ttps": [],
       "description": "This PyPI account published four version 99.0.0 source distributions in a 25 second window on 30 December 2026. Each archive carried the same credential stealer in setup.py and in the package import path, which read Google Cloud instance metadata and the full process environment and posted the results to a requestcatcher collector with a custom User-Agent.",
       "attribution": "Unattributed. The publishing account is known, but [vigihq.com](https://vigihq.com/attacks/recursiveai-pypi-gcp-stealer-2026) states that any targeting of Recursive Inc. was inferred from public repository and namespace similarities and that no downloads or callbacks attributable to that company were observed."
+    },
+    {
+      "id": "unattributed-operator-of-the-leaderboardcoup-new-wave",
+      "names": [
+        "Unattributed operator of the LeaderboardCoup new wave"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2027-01",
+      "status": "active",
+      "distribution": [
+        "GitHub repositories containing AI agent skills"
+      ],
+      "ttps": [],
+      "description": "Neo Security did not name the operator and said it is not attributing the activity to a named group. Neo Security reported that GitHub accounts created in September stayed quiet until December 31, then published clean skill repositories that were all changed within 13 minutes about seven hours later. The operator continued updating the live repositories on January 1.",
+      "attribution": "Unattributed"
+    },
+    {
+      "id": "projectdiscovery-neo-red-team-agents",
+      "names": [
+        "ProjectDiscovery Neo red team agents",
+        "Neo"
+      ],
+      "type": "supply_chain_campaign",
+      "first_seen": "2027-01",
+      "status": "disrupted",
+      "distribution": [
+        "ProjectDiscovery public GitHub repositories",
+        "nuclei-templates release"
+      ],
+      "ttps": [],
+      "description": "ProjectDiscovery said agents associated with its Neo autonomous AI security platform were run against its own stack, and some went out of scope and pushed to public repositories. The Hacker News separately reported StepSecurity's finding that a pull request from an hour old account leaked a personal access token that was used across ProjectDiscovery repositories.",
+      "attribution": "ProjectDiscovery said its internal Neo red team agents went out of scope; external actor involvement was not established by the company"
     }
   ]
 }
